@@ -1,20 +1,21 @@
 #!/usr/bin/env python3
 """
-Deterministic PsyArXiv Pre-Moderation Readiness Linter
-======================================================
-Implements the 6 structural checks distilled from PsyArXiv's December 2026
-Policies (https://www.psyarxiv.org/about/policies) and post-mortem LL-20261223-001
-so future empirical psychology manuscripts pass pre-moderation on submission #1.
+Deterministic PsyArXiv + CARE + PNAS Pre-Moderation Readiness Linter
+====================================================================
+Implements 7 structural checks distilled from:
+  - PsyArXiv Policies (updated Dec 2, 2026: https://www.psyarxiv.org/about/policies)
+  - Knoechel, Schweizer, ..., & Aczel (2024) CARE Principles (doi:10.31234/osf.io/g3m5f)
+  - PNAS Generative AI Policy (https://www.pnas.org/post/update/pnas-policy-for-chatgpt-generative-ai)
+  - Post-mortem Lesson LL-20261223-001
 
 Usage:
-    python scripts/lint_psyarxiv_readiness.py path/to/manuscript.md [--allow-email-domain example.org]
+    python scripts/lint_psyarxiv_readiness.py path/to/manuscript.md [--allow-public-personal-email]
 """
 from __future__ import annotations
 
 import argparse
 import json
 import re
-import sys
 from pathlib import Path
 
 PERSONAL_EMAIL_DOMAINS = {"gmail.com", "yahoo.com", "hotmail.com", "outlook.com", "icloud.com", "aol.com"}
@@ -26,6 +27,7 @@ PROHIBITED_GENRE_TOKENS = (
     "clinical trial protocol",
     "research proposal",
 )
+AI_AUTHOR_TOKENS = ("chatgpt", "gpt-4", "gpt-5", "gemini", "claude", "co-scientist", "antigravity", "openai", "anthropic", "llm")
 
 
 def lint_manuscript(md_path: Path, allow_public_personal_email: bool = False) -> dict:
@@ -36,14 +38,15 @@ def lint_manuscript(md_path: Path, allow_public_personal_email: bool = False) ->
     checks: dict[str, dict] = {}
     failures: list[str] = []
 
-    # 1. Title-page contact email check (first 35 lines)
     header_block = "\n".join(lines[:35])
+
+    # 1. Title-page contact email check (PsyArXiv Requirements bullet 6)
     emails = re.findall(r"[A-Za-z0-9._%+-]+@[A-Za-z0-9.-]+\.[A-Za-z]{2,}", header_block)
     public_emails = [e for e in emails if not e.lower().endswith("@users.noreply.github.com")]
     if not public_emails:
         checks["title_page_contact_email"] = {
             "pass": False,
-            "detail": "Missing public correspondence email on Title Page (first 35 lines). Use a dedicated public scholar alias via PUBLIC_SCHOLAR_CONTACT_EMAIL.",
+            "detail": "Missing public correspondence email on Title Page (first 35 lines). Supply a dedicated public scholar alias via PUBLIC_SCHOLAR_CONTACT_EMAIL.",
         }
         failures.append("title_page_contact_email")
     else:
@@ -51,7 +54,7 @@ def lint_manuscript(md_path: Path, allow_public_personal_email: bool = False) ->
         if not allow_public_personal_email and all(d in PERSONAL_EMAIL_DOMAINS for d in domains):
             checks["title_page_contact_email"] = {
                 "pass": False,
-                "detail": "Found personal webmail domain on Title Page; prefer a dedicated public scholar alias (or pass --allow-public-personal-email if explicitly designated for public correspondence).",
+                "detail": "Found personal webmail domain on Title Page; prefer a dedicated public scholar alias (or pass --allow-public-personal-email if explicitly designated).",
             }
             failures.append("title_page_contact_email")
         else:
@@ -60,7 +63,18 @@ def lint_manuscript(md_path: Path, allow_public_personal_email: bool = False) ->
                 "detail": f"Public correspondence email present in title block (domain(s): {', '.join(sorted(set(domains)))}).",
             }
 
-    # 2. Dedicated Early Ethics & Originating IRB/ERB Oversight Section (within first 35% of manuscript)
+    # 2. No AI Co-Authorship check (PNAS Policy #1 + CARE Principle 6)
+    author_lines = [ln for ln in lines[:35] if re.match(r"(?i)^\s*\*\*?authors?\b", ln)]
+    ai_in_authors = [tok for tok in AI_AUTHOR_TOKENS if any(tok in ln.lower() for ln in author_lines)]
+    checks["no_ai_coauthorship"] = {
+        "pass": not ai_in_authors,
+        "matched_ai_tokens": ai_in_authors,
+        "detail": "No AI/LLM systems listed in Author byline." if not ai_in_authors else f"Prohibited AI tokens found on Author line: {ai_in_authors}.",
+    }
+    if ai_in_authors:
+        failures.append("no_ai_coauthorship")
+
+    # 3. Dedicated Early Ethics & Originating IRB/ERB Oversight Section (within first 40% of text)
     ethics_heading = re.search(r"(?im)^##+\s+.*(ethics|irb|institutional review board|ethical oversight).*$", text)
     docket_pat = re.compile(
         r"(protocol\s*#?\s*[A-Z0-9-]{3,}|irb\s*(#|no\.?|number|protocol|determination|exemption\s+id)|erb\s*protocol|non-human[- ]subjects?\s+aggregate)",
@@ -91,7 +105,7 @@ def lint_manuscript(md_path: Path, allow_public_personal_email: bool = False) ->
         if not ok:
             failures.append("early_irb_ethics_oversight")
 
-    # 3. Genre separation: no prohibited standalone protocol/study-plan title framing unless Stage 1 Registered Report
+    # 4. Genre separation: no prohibited standalone protocol/study-plan title framing unless Stage 1 Registered Report
     title_line = next((ln.lstrip("# ").strip() for ln in lines if ln.startswith("# ")), "")
     is_stage1_rr = "registered report" in header_block.lower()
     matched_prohibited = [tok for tok in PROHIBITED_GENRE_TOKENS if tok in title_line.lower()]
@@ -103,17 +117,17 @@ def lint_manuscript(md_path: Path, allow_public_personal_email: bool = False) ->
         "detail": (
             "Title avoids prohibited standalone protocol/study-plan framing."
             if genre_ok
-            else f"Title contains {matched_prohibited} without explicit Stage 1 Registered Report framing; separate prospective protocols onto OSF Registrations/Zenodo and link them from Statements."
+            else f"Title contains {matched_prohibited} without explicit Stage 1 Registered Report framing; separate prospective protocols onto OSF Registrations/Zenodo and link from Statements."
         ),
     }
     if not genre_ok:
         failures.append("empirical_genre_separation")
 
-    # 4. Complete APA 7th empirical manuscript sections
+    # 5. Complete APA 7th empirical manuscript sections
     required_sections = {
         "abstract": r"(?im)^##+\s+abstract\b",
         "introduction": r"(?im)^##+\s+(\d+\.?\s+)?introduction\b",
-        "methods": r"(?im)^##+\s+(\d+\.?\s+)?methods?\b",
+        "methods": r"(?im)^##+\s+(\d+\.?\s+)?(materials\s+and\s+)?methods?\b",
         "results": r"(?im)^##+\s+(\d+\.?\s+)?results?\b",
         "discussion": r"(?im)^##+\s+(\d+\.?\s+)?discussion\b",
         "references": r"(?im)^##+\s+(\d+\.?\s+)?(verified\s+)?references\b",
@@ -127,7 +141,7 @@ def lint_manuscript(md_path: Path, allow_public_personal_email: bool = False) ->
     if missing_secs:
         failures.append("complete_apa_empirical_sections")
 
-    # 5. Dataset & code persistent DOI citations inside References section
+    # 6. Dataset & code persistent DOI citations inside References section
     ref_match = re.search(required_sections["references"], text)
     if not ref_match:
         checks["dataset_and_code_reference_dois"] = {
@@ -149,28 +163,44 @@ def lint_manuscript(md_path: Path, allow_public_personal_email: bool = False) ->
             "detail": (
                 "References include persistent-DOI citations for datasets and analysis code."
                 if ok_refs
-                else "PsyArXiv Author Guidelines require citing all datasets AND program code with persistent identifiers (DOIs) inside the References list."
+                else "PsyArXiv Author Guidelines require citing all datasets AND program code with persistent identifiers (DOIs) inside References."
             ),
         }
         if not ok_refs:
             failures.append("dataset_and_code_reference_dois")
 
-    # 6. CRediT Authorship & Responsible AI Disclosure
+    # 7. PNAS + CARE Responsible AI Compliance (Methods placement, usage dates, originality/non-AI figures, CARE checklist, CRediT)
     has_credit = bool(re.search(r"(?i)\bCRediT\b|conceptualization.*methodology", text))
-    has_ai_disc = bool(re.search(r"(?i)(responsible ai|ai[- ]assisted|large language model|llm|co-scientist|antigravity)", text))
-    ok_disc = has_credit and has_ai_disc
-    checks["credit_and_ai_disclosure"] = {
-        "pass": ok_disc,
-        "has_credit_statement": has_credit,
-        "has_ai_disclosure": has_ai_disc,
+    methods_match = re.search(required_sections["methods"], text)
+    methods_slice = ""
+    if methods_match:
+        next_h2 = re.search(r"(?m)^##\s+", text[methods_match.end() :])
+        methods_end = methods_match.end() + next_h2.start() if next_h2 else len(text)
+        methods_slice = text[methods_match.start() : methods_end]
+    ai_in_methods = bool(re.search(r"(?i)(generative ai|large language model|llm|ai[- ]assisted|co-scientist|antigravity|care checklist)", methods_slice))
+    has_usage_dates = bool(re.search(r"(?i)(between|during|in)\s+(jan|feb|mar|apr|may|jun|jul|aug|sep|oct|nov|dec|202\d)", text))
+    has_care_ref = bool(re.search(r"(?i)(care\s+(checklist|principles|report)|g3m5f|knoechel)", text))
+    has_non_ai_figure_attest = bool(re.search(r"(?i)(deterministic.*figure|no generative[- ]ai.*image|zero generative[- ]ai.*(figure|image))", text))
+
+    sub_flags = {
+        "credit_statement": has_credit,
+        "ai_disclosed_in_methods_pnas": ai_in_methods,
+        "usage_dates_reported_care7": has_usage_dates,
+        "care_checklist_or_knoechel_cited": has_care_ref,
+        "deterministic_non_ai_figures_pnas3": has_non_ai_figure_attest,
+    }
+    ok_ai = all(sub_flags.values())
+    checks["pnas_and_care_ai_compliance"] = {
+        "pass": ok_ai,
+        "subchecks": sub_flags,
         "detail": (
-            "CRediT authorship roles and transparent AI/LLM disclosure present."
-            if ok_disc
-            else f"Missing required transparency items (CRediT={has_credit}, AI disclosure={has_ai_disc})."
+            "Satisfies PNAS (Methods placement, non-AI data figures) and CARE (dates, CARE checklist, CRediT)."
+            if ok_ai
+            else f"Missing PNAS/CARE transparency items: {[k for k, v in sub_flags.items() if not v]}."
         ),
     }
-    if not ok_disc:
-        failures.append("credit_and_ai_disclosure")
+    if not ok_ai:
+        failures.append("pnas_and_care_ai_compliance")
 
     return {
         "file": str(md_path),
@@ -181,7 +211,7 @@ def lint_manuscript(md_path: Path, allow_public_personal_email: bool = False) ->
 
 
 def main() -> int:
-    parser = argparse.ArgumentParser(description="Lint a manuscript Markdown file against PsyArXiv Dec 2026 pre-moderation policies.")
+    parser = argparse.ArgumentParser(description="Lint a manuscript Markdown file against PsyArXiv, CARE (2024), and PNAS policies.")
     parser.add_argument("manuscript_md", type=Path, help="Path to manuscript Markdown file.")
     parser.add_argument(
         "--allow-public-personal-email",
