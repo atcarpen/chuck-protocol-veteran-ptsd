@@ -572,7 +572,7 @@ def build_manuscript_sections(res: dict, sens: dict, onet_df: pd.DataFrame, va_s
         )
         protocol_name = "The Chuck Protocol"
         ai_author_str = "the human author (Aaron Thomas Carpenter)"
-        repo_str = "https://github.com/atcarpen/chuck-protocol-veteran-ptsd (with permanent archival DOI on Zenodo / PsyArXiv)"
+        repo_str = "https://doi.org/10.5281/zenodo.25578259 and https://github.com/atcarpen/chuck-protocol-veteran-ptsd"
 
     # Extract concise CR1 sensitivity figures
     mil_w = va_sens_mil["completion_cr1_arm_n_weighted"]

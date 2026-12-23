@@ -2,6 +2,7 @@
 
 **Author:** Aaron Thomas Carpenter, MBA, PMP — Independent Researcher, Greenfield, Indiana, USA  
 **ORCID:** [0009-0006-0733-6414](https://orcid.org/0009-0006-0733-6414)  
+**Zenodo DOI:** [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25578259.svg)](https://doi.org/10.5281/zenodo.25578259) *(Concept DOI: https://doi.org/10.5281/zenodo.25578258)*  
 **Dedication:** Dedicated in honor of **Chuck Loukinas**, U.S. military veteran and master mechanic.  
 **Repository:** `https://github.com/atcarpen/chuck-protocol-veteran-ptsd`  
 **Licenses:** Code under [MIT](LICENSE) · Manuscript, processed datasets, and figures under [CC-BY-4.0](https://creativecommons.org/licenses/by/4.0/)

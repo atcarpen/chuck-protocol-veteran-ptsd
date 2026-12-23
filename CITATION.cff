@@ -14,6 +14,7 @@ authors:
     orcid: "https://orcid.org/0009-0006-0733-6414"
 repository-code: "https://github.com/atcarpen/chuck-protocol-veteran-ptsd"
 url: "https://github.com/atcarpen/chuck-protocol-veteran-ptsd"
+doi: "10.5281/zenodo.25578259"
 license: CC-BY-4.0
 date-released: "2026-12-23"
 keywords:
@@ -40,4 +41,5 @@ preferred-citation:
       affiliation: "Independent Researcher, Greenfield, Indiana, USA"
       orcid: "https://orcid.org/0009-0006-0733-6414"
   year: 2026
-  url: "https://github.com/atcarpen/chuck-protocol-veteran-ptsd"
+  doi: "10.5281/zenodo.25578259"
+  url: "https://doi.org/10.5281/zenodo.25578259"

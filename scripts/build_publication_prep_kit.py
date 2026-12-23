@@ -538,6 +538,7 @@ def build_zenodo_zip(pdf_path: Path, png_paths: list[Path]) -> Path:
 **Author:** Aaron Thomas Carpenter, MBA, PMP (Independent Researcher, Greenfield, Indiana, USA)
 **Dedication:** Dedicated in honor of Chuck Loukinas—U.S. military veteran, skilled mechanic, and friend.
 **ORCID:** https://orcid.org/0009-0006-0733-6414
+**Zenodo DOI:** https://doi.org/10.5281/zenodo.25578259 (Concept DOI: https://doi.org/10.5281/zenodo.25578258)
 **GitHub Repository:** https://github.com/atcarpen/chuck-protocol-veteran-ptsd
 **Licenses:** CC-BY 4.0 International (manuscript, processed tables, figures, audit trails) | MIT License (Python code).
 
@@ -652,7 +653,7 @@ def write_copy_paste_kit() -> Path:
 | :---: | :--- | :--- | :--- | :--- |
 | **0 (Configured)** | **GitHub (`atcarpen`)** (`https://github.com/atcarpen/chuck-protocol-veteran-ptsd`) | **None** (`Public` open-science repo) | Instant public repo | Profile optimized, repo created, `README.md` / `CITATION.cff` / `.zenodo.json` / `LICENSE` committed locally. Push `main` once via `gh auth login --web`. |
 | **1 (Active!)** | **ORCID** (`https://orcid.org/0009-0006-0733-6414`) | **None** (`Independent Researcher`) | Live (`0009-0006-0733-6414`) | Profile updated with Bio, Keywords, and GitHub links; ready for 1-click SSO on Zenodo, PsyArXiv & OSF! |
-| **2 (Instant DOI)** | **Zenodo** (`https://zenodo.org/signup/` -> GitHub OAuth) | **None** (Zero pre-moderation; **`Sign up with GitHub`** skips the manual institutional-email prompt!) | **Instant** (`10.5281/zenodo...`) | **1-click `Authorize`** on GitHub OAuth -> either flip the GitHub switch at `https://zenodo.org/account/settings/github/` (auto-reads `.zenodo.json` on Release `v1.0.0`) OR drag-and-drop the PDF + Replication ZIP. |
+| **2 (LIVE DOI!)** | **Zenodo** (`https://doi.org/10.5281/zenodo.25578259`) | **None** | **Minted (`10.5281/zenodo.25578259`)** | Auto-minted from GitHub Release `v1.0.0` via `.zenodo.json`! Concept DOI: `10.5281/zenodo.25578258`. |
 | **3 (Google Scholar)** | **PsyArXiv** (`https://www.psyarxiv.org/submit`) *(migrated from OSF to Knowledge Futures Dec 3, 2026)* | **None** (Volunteer scope/ethics check ~72 hrs; no peer-review obligation) | ~1–3 days (`DOI` + Google Scholar) | Click **`Continue with ORCID iD`** (or `Continue with GitHub`), upload `The_Chuck_Protocol_Manuscript.pdf`, and link both GitHub & Zenodo DOI. |
 | **3b (Optional Instant)** | **OSF Project / Registration** (`https://osf.io/register`) | **None** (Click **`Sign up through ORCID`** to skip manual reCAPTCHA) | **Instant** | Optional: connect GitHub add-on or upload `ADR-001_chuck_protocol_evaluation_contract.md` as a timestamped public pre-registration. |
 
@@ -719,7 +720,7 @@ gh auth login --hostname github.com --git-protocol https --web; if ($LASTEXITCOD
    ```text
    {JVS_SHORT_ABSTRACT}
    ```
-6. **Supplemental Materials / Data & Code Link:** Paste your **GitHub repository** (`https://github.com/atcarpen/chuck-protocol-veteran-ptsd`) and your minted **Zenodo DOI URL** (`https://doi.org/10.5281/zenodo.XXXXXXX`) once GitHub Release `v1.0.0` triggers Zenodo Auto-DOI! *(Tip: Once Zenodo mints your DOI, we can also stamp that exact `https://doi.org/10.5281/zenodo.XXXXXXX` onto Page 11 of `PsyArXiv_Preprint_Master.pdf` in 3 seconds before you click Submit on PsyArXiv.)*
+6. **Supplemental Materials / Data & Code Link:** Paste your **Zenodo DOI URL** (`https://doi.org/10.5281/zenodo.25578259`) and **GitHub repository** (`https://github.com/atcarpen/chuck-protocol-veteran-ptsd`) so PsyArXiv moderators immediately verify 100% open code, data, and provenance audits (already stamped onto Page 11 of `PsyArXiv_Preprint_Master.pdf`!).
 7. **Ethics / Conflict of Interest / Open Science Prompts:**
    - **Conflict of Interest:** `The author declares no competing financial or institutional interests.`
    - **IRB / Ethics Statement:** `Secondary analysis of publicly available, de-identified U.S. federal datasets (O*NET 29.1, CDC NHANES 2007-2014, VA PTSD-Repository, ClinicalTrials.gov), exempt under 45 CFR 46.104(d)(4). Proposed pilot RCT protocol involves zero human subjects prior to formal IRB approval.`
