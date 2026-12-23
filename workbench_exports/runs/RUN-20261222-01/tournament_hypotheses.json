@@ -1,0 +1,80 @@
+{
+  "run_id": "RUN-20261222-01",
+  "captured_at_utc": "2026-12-22T07:25:56Z",
+  "workbench_session": "quirky-slate-owl",
+  "workbench_run_folder": "cosci/run-1/",
+  "live_stage_at_capture": "Step 7: Idea ranking (32 ideas in session; Steps 1-6 completed)",
+  "compute_tier": "deep-tournament",
+  "hypotheses": [
+    {
+      "hypothesis_id": "b1db2ce4",
+      "title": "Test the Chuck Protocol using an 8-week 2x2 factorial pilot RCT",
+      "mechanism_class": "Effort-Driven Reward / Deterministic Fault-Tree Mastery",
+      "workbench_primary_mechanism": "Effort-Driven Reward",
+      "rank": 1,
+      "elo_score": 1700.0,
+      "tournament_record": "17W, 0L, 0D of 17",
+      "review_score": "4.0 / 5 (F&R 3, Corr 3, Nov 4, Feas 3)",
+      "proximity_cluster": "2x2 MOST Dry-212cc Benchtop Diagnostics + Buddy-Bench",
+      "target_dsm5_cluster": "Criterion D (Anhedonia/Mood) + Criterion C (EBP Engagement Bridge) + Criterion E (Non-Commercial Control)",
+      "reflection_critique": "Bimanual dose confound between paired (50% tool time) and solo (100% tool time) arms; morning-only scheduling friction; small-cell cluster estimation issues; lack of non-mechanical active comparator in Phase 1.",
+      "proposed_test": "N=64 (4 rolling cohorts x 16) 8-week 2x2 MOST pilot (16 x 75-min morning sessions) crossing Deterministic Fault-Tree Troubleshooting vs. Matched Linear SOP Reassembly and Rotating Buddy-Bench Pairing vs. Solo Work on quiet (<55-60 dBA) dry 212cc OHV engines (Helicoil-reinforced, no live fuel/combustion/pneumatics) + 12V SELV fault board; blinded CAPS-5, PCL-5 (D vs. E), DARS, Polar H10 ECG HRV, MDD-stratified diurnal saliva, EMA bursts, VA EHR warm handoff (gates: >=78.1% retention, D g>=0.25, DARS g>=0.15, >=50% consult acceptance, >=35% verified VA EBP intake by Wk 16)."
+    },
+    {
+      "hypothesis_id": "aa3b4520",
+      "title": "Test The Chuck Protocol Using an 8-Week Factorial Pilot RCT for Veterans",
+      "mechanism_class": "Effort-Driven Reward / Dual-Engine Fault-Panel Bridge",
+      "workbench_primary_mechanism": "Effort-Driven Reward",
+      "rank": 2,
+      "elo_score": 1620.0,
+      "tournament_record": "18W, 8L, 3D of 29",
+      "review_score": "4.0 / 5 (F&R 3, Corr 3, Nov 4, Feas 3)",
+      "proximity_cluster": "2x2 MOST Dry-212cc Fault-Insertion + Post-Wk-8 Warm Handoff",
+      "target_dsm5_cluster": "Criterion D (Reward Effort-Discounting) + Criterion C (VA EBP Retention Bridge)",
+      "reflection_critique": "Operational risks in mechanical fault verification steps and biomarker confounding control prior to scaling to a definitive trial.",
+      "proposed_test": "N=64 8-week 2x2 MOST factorial pilot using dry 212cc OHV engines + fault-insertion panels targeting Criterion-D anhedonia/reward effort-discounting and >80% VA EBP retention via structured post-Week-8 warm handoff."
+    },
+    {
+      "hypothesis_id": "20244d4d",
+      "title": "A 2x2 Factorial Pilot RCT of Small Engine Repair for Veteran PTSD",
+      "mechanism_class": "Effort-Driven Reward / Tightly Matched Mechanical Control",
+      "workbench_primary_mechanism": "Effort-Driven Reward",
+      "rank": 3,
+      "elo_score": 1590.0,
+      "tournament_record": "11W, 3L, 3D of 17",
+      "review_score": "4.0 / 5 (F&R 3, Corr 3, Nov 4, Feas 3)",
+      "proximity_cluster": "2x2 Factorial Matched-Mechanical Dismantling",
+      "target_dsm5_cluster": "Criterion D (Anhedonia) + Criterion B/E",
+      "reflection_critique": "Tightly matched active controls risk compressing incremental effect sizes; limited subgroup power; instructor allegiance biases; cohort grouping logistics.",
+      "proposed_test": "8-week 2x2 factorial pilot RCT comparing diagnostic small-engine repair vs. matched mechanical control and peer vs. solo bays positioned as an engagement bridge into VA EBP."
+    },
+    {
+      "hypothesis_id": "7da1b9ea",
+      "title": "Test The Chuck Protocol Using a 2x2 Factorial Pilot RCT",
+      "mechanism_class": "Effort-Driven Reward / Stratified Peer Co-Action",
+      "workbench_primary_mechanism": "Effort-Driven Reward",
+      "rank": 4,
+      "elo_score": 1560.0,
+      "tournament_record": "9W, 4L, 5D of 18",
+      "review_score": "4.0 / 5 (F&R 3, Corr 3, Nov 4, Feas 3)",
+      "proximity_cluster": "Stratified 2x2 Dry-Engine Restoration + Biomarker Architecture",
+      "target_dsm5_cluster": "Criterion D + Criterion E (Physiological Arousal)",
+      "reflection_critique": "Multi-layer individual stratification combined with small group clustering risks allocation imbalance and reduced power; technical validation of uncombusted engine tests and physiological biomarker controls needed.",
+      "proposed_test": "8-week 2x2 factorial pilot testing deterministic fault-tree troubleshooting and peer co-action on dry small engines with stratified randomization and physiological biomarkers."
+    },
+    {
+      "hypothesis_id": "e2e8a3e7",
+      "title": "Test The Chuck Protocol Small-Engine Repair to Improve Veteran PTSD Retention",
+      "mechanism_class": "Contingent-Mastery Behavioral Activation / Left Area PF Technical Reasoning",
+      "workbench_primary_mechanism": "Contingent-Mastery Behavioral Activation",
+      "rank": 5,
+      "elo_score": 1540.0,
+      "tournament_record": "6W, 3L, 9D of 18",
+      "review_score": "4.0 / 5 (F&R 3, Corr 3, Nov 4, Feas 3)",
+      "proximity_cluster": "MOST Preparation-Phase 3-Veteran Rotating Pod + Left Area PF / CYP17A1 Guardrails",
+      "target_dsm5_cluster": "Criterion D (D5-D7 Anhedonia vs. D1-D4) + Criterion C (EBP Bridge) + Criterion B (James 2015 boundary)",
+      "reflection_critique": "[MAJOR] Cohort n=4 cell size contradicts 3-veteran/3-role pod partitioning (4 % 3 != 0); 2x-3x bimanual dose confound between Peer pods and Solo bays; lacks Phase 1 non-mechanical active comparator; WET 5-session adequacy misclassified as >=8 in CDW; flywheel jaw-puller bang risk; Stalder wake-time objective verification missing; VA SPiRE $200k cap breach & Anti-Deficiency Act off-site indemnification issue.",
+      "proposed_test": "N=64 (4 rolling cohorts x 16; 16 x 75-min sessions) MOST Preparation-Phase 2x2 factorial pilot crossing Factor A (Deterministic Fault-Tree Diagnostics on pre-seeded 212cc OHV + 24V fault board) x Factor B (3-veteran rotating-role pod vs. partitioned solo bay); explicit James et al. (2015) visuospatial reconsolidation boundary & CYP17A1 rodent-vs-human DHEA divergence; blinded CAPS-5, PCL-5 D5-D7 vs D1-D4, DARS, TEPS-ANT, SHAPS, Polar H10 ECG HRV, Stalder CAR saliva, 7-day EMA bursts, VHA CDW EHR tracking through Week 24."
+    }
+  ]
+}

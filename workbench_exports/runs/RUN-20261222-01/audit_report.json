@@ -1,0 +1,205 @@
+{
+  "run_id": "RUN-20261222-01",
+  "audited_at_utc": "2026-12-22T07:45:00Z",
+  "hypotheses_audited": 5,
+  "verdict_counts": {
+    "verified": 16,
+    "unverified_identifier": 1,
+    "unsupported_leap": 4,
+    "fabricated_or_refuted": 3
+  },
+  "verdicts": [
+    {
+      "claim_id": "CLM-01",
+      "hypothesis_id": "b1db2ce4",
+      "verdict": "verified",
+      "resolved_identifier": "doi:10.3389/fnbeh.2014.00124 | PMID:24808837 | PMCID:PMC4009413",
+      "independent_primary_sources": 1,
+      "rationale": "Paper resolves via CrossRef, OpenAlex, and PubMed with exact title and 6 authors (Lambert, Hyer, Rzucidlo, Bergeron, Landis, Bardi). METADATA CORRECTION: Publication year is 2014 (not 2013 as cited in provenance_ledger.json). Abstract and full text (PMC4009413) directly entail contingency-trained male Long-Evans rats (n=12 per coping profile) showing more adaptive responses to uncertainty, elevated fecal DHEA/CORT ratios, reduced habenular fos-IR, and enhanced dentate gyrus neuroplasticity in flexible copers. Note: exact phrase 'neurobiological efficiency' derives from the authors' prior paper Bardi et al. (2013, Brain Res 1490:101-110) cited inside PMC4009413. Scope boundary: single rodent male-only lab; cannot extrapolate adrenal DHEA directly to humans (see CLM-09)."
+    },
+    {
+      "claim_id": "CLM-02",
+      "hypothesis_id": "b1db2ce4",
+      "verdict": "verified",
+      "resolved_identifier": "doi:10.3389/fpsyt.2021.559401 | PMID:34122157 | PMCID:PMC8193060",
+      "independent_primary_sources": 0,
+      "rationale": "Paper resolves via PubMed with exact title and 3 authors (Lokshina, Nickelsen, Liberzon). METADATA CORRECTION: Publication year is 2021 (not 2020 as cited in provenance_ledger.json). Full text (PMC8193060) directly discusses mesolimbic dopamine/reward pathways ('mesolimbic' 6 hits) and anhedonia/emotional numbing ('anhedonia' 22 hits) in PTSD, and mentions 'less effort expanded to view positive rewarding stimuli' (1 hit). Caveats: narrative review (0 primary empirical tables); exact terms 'effort-discounting' and 'Criterion D' have 0 hits ('discounting' 1 hit refers only to temporal discounting in references); authors explicitly emphasize limited empirical PTSD reward-neurocircuitry evidence."
+    },
+    {
+      "claim_id": "CLM-03",
+      "hypothesis_id": "e2e8a3e7",
+      "verdict": "verified",
+      "resolved_identifier": "doi:10.7554/eLife.94578 | PMID:40243287 | PMCID:PMC12005713",
+      "independent_primary_sources": 2,
+      "rationale": "Paper resolves via OpenAlex, PubMed, and CrossRef with exact title and 8 authors (Osiurak et al.). METADATA NOTE: Cited year 2023 corresponds to eLife submission date (sent-for-review 2023-12-01; preprint 2024-01-05; reviewed preprint 2024-03-07); final Version of Record (eLife.94578.3) published 2025-04-17. Abstract directly reports two distinct neuroimaging studies establishing left parietal area PF as central to technical reasoning in both tool-use and non-tool-use physical problem-solving. Scope boundary: healthy adult neuroimaging, not yet tested in veteran PTSD."
+    },
+    {
+      "claim_id": "CLM-04",
+      "hypothesis_id": "b1db2ce4",
+      "verdict": "unsupported_leap",
+      "resolved_identifier": "doi:10.3390/brainsci12111585 | PMID:36421908 | PMCID:PMC9688332",
+      "independent_primary_sources": 0,
+      "rationale": "QUARANTINE THRESHOLD: Paper resolves with exact metadata (Fagelson, 2022, Brain Sciences) and full text (PMC9688332, 48,389 chars) confirms '>90% of veterans with PTSD specified unexpected impulse noises as those most likely to trigger challenging aversive responses' (citing earlier clinical report). HOWEVER, full-text verification finds 0 occurrences of 'dBA', 0 occurrences of 'workshop', and NO '<55-60 dBA' safety threshold anywhere in Fagelson (2022) (all hits of '55', '60', '90', and 'dB' are reference years/pages/percentages). Attaching a specific '<55-60 dBA' benchtop workshop threshold to Fagelson (2022) is an unsubstantiated single-source quantitative leap; independent occupational acoustics standards are required."
+    },
+    {
+      "claim_id": "CLM-05",
+      "hypothesis_id": "b1db2ce4",
+      "verdict": "verified",
+      "resolved_identifier": "doi:10.3389/fnint.2012.00089 | PMID:23087624 | PMCID:PMC3466464",
+      "independent_primary_sources": 0,
+      "rationale": "Paper resolves via CrossRef, OpenAlex, PubMed, and EuropePMC with exact metadata (Hayes, VanElzakker, & Shin, 2012, Frontiers in Integrative Neuroscience). Full text (PMC3466464, 99,294 chars) directly documents disrupted dorsolateral prefrontal cortex function during emotion-cognition tasks ('dorsolateral' 6 hits, e.g., Morey et al. 2008; Pannu Hayes et al. 2009). Terminology note: exact strings 'central executive' and 'dlPFC' have 0 hits ('executive control' appears once in reference to Seeley et al. 2007). Narrative review (0 primary intervention tables); clinical extrapolation to structured cognitive-control interventions is indirect."
+    },
+    {
+      "claim_id": "CLM-06",
+      "hypothesis_id": "b1db2ce4",
+      "verdict": "unsupported_leap",
+      "resolved_identifier": "doi:10.1002/brb3.357 | PMID:26357590 | PMCID:PMC4559020",
+      "independent_primary_sources": 1,
+      "rationale": "QUARANTINE EXTRAPOLATION: Paper resolves with exact title and 9 authors (Kalebasi et al.). METADATA CORRECTION: Publication year is 2015 (not 2014 as cited). Abstract confirms blunted positive mood response to monetary reinforcement in n=13 Swiss civilian accident survivors with remitted PTSD vs. n=14 never-PTSD trauma controls and n=16 non-trauma controls. HOWEVER, authors explicitly caution: 'Further research is needed to investigate whether altered reward processing is a residual characteristic in PTSD after remission of symptoms or, alternatively, a preexisting risk factor.' Claiming reward blunting 'persists' and 'motivates ongoing contingent behavioral activation' in military veterans exceeds cross-sectional n=13 civilian accident data."
+    },
+    {
+      "claim_id": "CLM-07",
+      "hypothesis_id": "b1db2ce4",
+      "verdict": "unsupported_leap",
+      "resolved_identifier": "doi:10.3389/fpsyt.2024.1337847 | PMID:38380120 | PMCID:PMC10876889",
+      "independent_primary_sources": 1,
+      "rationale": "QUARANTINE POPULATION LEAP: Paper resolves with exact title and 6 authors (Kuan et al.). METADATA CORRECTION: Publication year is 2024 (not 2023 as cited; DOI explicitly contains '2024'). Abstract confirms DARS hedonic capacity (social, hobbies, sensory) mediates BIS/BAS -> depressive symptoms (CDI), BUT strictly in n=1,023 Chinese high-school adolescents aged 15-18 (n=916 at 3 months) — NOT adults, NOT military veterans, and NOT PTSD. Citing this finding in a veteran PTSD RCT hypothesis without population or diagnostic qualification is a cross-population/cross-diagnosis leap."
+    },
+    {
+      "claim_id": "CLM-08",
+      "hypothesis_id": "b1db2ce4",
+      "verdict": "unsupported_leap",
+      "resolved_identifier": "doi:10.3390/brainsci9020020 | PMID:30678071 | PMCID:PMC6406342",
+      "independent_primary_sources": 1,
+      "rationale": "QUARANTINE BIOMARKER/POPULATION LEAP: Paper resolves with exact title and 7 authors (Schindler et al.). METADATA CORRECTION: Publication year is 2019 (Brain Sciences Vol. 9 Issue 2, not 2018 as cited). Study measured chronic integrated HAIR DHEA (not acute diurnal saliva used in b1db2ce4) in n=92 female Palestinian adolescents aged 11-16 in the West Bank. Trauma-exposed adolescents had higher hair DHEA (p=0.013) and lower cortisol/DHEA ratio (p=0.036), BUT authors explicitly report associations were 'not with coping.' Generalizing adolescent-female hair DHEA findings to adult male-majority veteran salivary DHEA/cortisol protocols is unsupported without explicit qualification."
+    },
+    {
+      "claim_id": "CLM-09",
+      "hypothesis_id": "e2e8a3e7",
+      "verdict": "unverified_identifier",
+      "resolved_identifier": "UNLINKED_IN_LEDGER (externally corroborated by doi:10.1016/0024-3205(92)90204-3 / PMID:1312193 and doi:10.1016/j.ygcen.2025.114661 / PMID:39761705)",
+      "independent_primary_sources": 2,
+      "rationale": "MISSING LEDGER CITATION: provenance_ledger.json supplies no author, year, journal, DOI, or PMID (only generic text 'Comparative adrenal steroidogenesis / CYP17A1 species physiology'). Scientifically, the statement IS accurate for standard laboratory rats and mice, corroborated independently by van Weerden et al. (1992, Life Sci, PMID:1312193: rat/mouse adrenals lack 17-alpha-hydroxylase and do not synthesize DHEA under ACTH) and Ohtsuki et al. (2025, Gen Comp Endocrinol, PMID:39761705: repression of Cyp17a1 in rodent adrenal gland). Species exception note: spiny mouse (Acomys cahirinus) adrenal synthesizes DHEA (PMID:26501835). Backfill primary identifiers into provenance records before promotion."
+    },
+    {
+      "claim_id": "CLM-10",
+      "hypothesis_id": "e2e8a3e7",
+      "verdict": "verified",
+      "resolved_identifier": "doi:10.1177/0956797615583071 | PMID:26133572 | PMCID:PMC4526368",
+      "independent_primary_sources": 1,
+      "rationale": "Paper resolves via CrossRef and OpenAlex with exact metadata (James, Bonsall, Hoppitt, Tunbridge, Geddes, Milton, & Holmes, 2015, Psychological Science). OpenAlex abstract verbatim confirms Experiment 2 showed 'both memory reactivation and playing Tetris were required to reduce subsequent intrusions ... consistent with reconsolidation-update mechanisms' 24 hr after experimental trauma. Scope boundary: healthy adult trauma-film analogue, not chronic military PTSD."
+    },
+    {
+      "claim_id": "CLM-11",
+      "hypothesis_id": "b1db2ce4",
+      "verdict": "verified",
+      "resolved_identifier": "doi:10.15585/mmwr.mm6903a1 (PMID:31971929 / PMC7367035) & doi:10.15585/mmwr.mm7250a2 (PMID:38096122 / PMC10727139)",
+      "independent_primary_sources": 2,
+      "rationale": "Both CDC MMWR primary tables resolve and match every quoted rate and 95% CI verbatim: (1) Peterson et al. (2020, 2016 NVDRS, 32 states, PMC7367035 Table 2): IMR = 36.9 (34.6-39.3), Automotive service technicians & mechanics (code 7200) = 64.8 (57.4-72.3). (2) Sussell et al. (2023, 2021 NVSS, 49 states, PMC10727139): Automotive service technicians & mechanics = 80.6 (74.0-87.2); overall IMR males = 46.0 (44.0-48.1), females = 26.6 (18.0-38.2). IMPORTANT CAVEATS: (a) All three cited rates (36.9, 64.8, 80.6) are MALE-ONLY (female 2016 IMR = NC; female 2021 auto tech suppressed), not 'overall' sex-combined rates; (b) 2016 NVDRS (32 states) and 2021 NVSS (49 states) differ in surveillance system and state coverage, so 'rising to' is not a strictly matched panel trend; (c) 2023 MMWR first author is Sussell (not Peterson)."
+    },
+    {
+      "claim_id": "CLM-12",
+      "hypothesis_id": "b1db2ce4",
+      "verdict": "verified",
+      "resolved_identifier": "doi:10.1097/JOM.0000000000002789 | PMID:36727910 | PMCID:PMC10175102",
+      "independent_primary_sources": 1,
+      "rationale": "Ledger omitted author/title/DOI/PMID (listed only '[75][76]'). Resolved via OpenAlex/PubMed to Soupene, Davis, Fogner, et al. (2023, J Occup Environ Med, NVDRS 2013-2018). Abstract matches verbatim: PTSD diagnosis OR = 1.24 (95% CI 1.03-1.50); MH/SUD treatment receipt OR = 0.88 (95% CI 0.81-0.94; one body sentence prints 0.82-0.95). CRITICAL CONFOUNDING CAVEAT (PMC10175102 full text): 'When the model is adjusted for veteran status, PTSD diagnosis is no longer significant (Adjusted OR: 1.06, 95% CI: 0.87-1.28).' Thus excess IMR PTSD odds are explained by higher veteran representation in IMR rather than intrinsic mechanical trade risk. Backfill citation metadata and always report veteran-adjusted OR alongside unadjusted OR."
+    },
+    {
+      "claim_id": "CLM-13",
+      "hypothesis_id": "e2e8a3e7",
+      "verdict": "verified",
+      "resolved_identifier": "doi:10.1176/appi.ps.201800361 | PMID:30784379",
+      "independent_primary_sources": 1,
+      "rationale": "Ledger omitted author/title/DOI/PMID (listed only '[159]'). Resolved via EuropePMC/PubMed to Hale, Bohnert, Ganoczy, & Sripada (2019, Psychiatric Services). PubMed abstract matches verbatim: national sample of N=16,559 VA patients initiating CPT or PE during FY2015; treatment adequacy defined as 8 sessions within 14 weeks; 5,142 (31.1%) completed >=8 sessions. Backfill complete citation metadata."
+    },
+    {
+      "claim_id": "CLM-14",
+      "hypothesis_id": "e2e8a3e7",
+      "verdict": "verified",
+      "resolved_identifier": "doi:10.1001/jamanetworkopen.2021.36921 | PMID:35044471 | PMCID:PMC8771295",
+      "independent_primary_sources": 1,
+      "rationale": "Paper resolves via OpenAlex, PubMed, and EuropePMC with exact author/year/sample/outcome numbers. Full text (PMC8771295) matches verbatim: N=916 randomized veterans (455 PE, 461 CPT); dropout 254 (55.8%) PE vs. 215 (46.6%) CPT (chi-square=7.73, P=.005). METADATA CORRECTION: Journal is JAMA Network Open (NOT JAMA Psychiatry as cited in provenance_ledger.json)."
+    },
+    {
+      "claim_id": "CLM-15",
+      "hypothesis_id": "aa3b4520",
+      "verdict": "verified",
+      "resolved_identifier": "doi:10.1093/milmed/usae003 | PMID:38287778",
+      "independent_primary_sources": 5,
+      "rationale": "Ledger omitted author/title/DOI/PMID (listed only '[187][188]'). Resolved via CrossRef and PubMed to Kenemore, Benham, & Charak (2024, Military Medicine). Abstract matches verbatim: k=5 eligible studies (combined N=95 military service members); Hedges' g = -0.557 (95% CI -0.818 to -0.296, P<.001); cumulative attrition = 5.8% (i.e., 94.2% retention). Caveat: very small pooled sample (N=95 across 5 studies); backfill complete citation metadata."
+    },
+    {
+      "claim_id": "CLM-16",
+      "hypothesis_id": "aa3b4520",
+      "verdict": "fabricated_or_refuted",
+      "resolved_identifier": "doi:10.1136/bmjopen-2021-056609 (PMID:36008059 / PMC9422818) & doi:10.1002/jts.21936 (PMID:25158633 / PMC4309518)",
+      "independent_primary_sources": 2,
+      "rationale": "REFUTED RETENTION RANGE: While Bayley et al. (2022, BMJ Open, N=85) confirms SKY non-inferiority to CPT on PCL-C (-1.2, 95% CI -5.7 to 3.3; note SKY was inferior on BDI-II/PANAS at 1 yr) and Seppala et al. (2014, J Trauma Stress, N=21) confirms d=1.16 (95% CI [0.20, 2.04]) vs. waitlist with 10/11 (90.9%) active T2 completion (8/11=72.7% T3; 9/11=81.8% T4), the claimed '81%-95% retention' range DIRECTLY CONTRADICTS Bayley et al. (2022), which reports SKY dropout = 27% (i.e., 73.0% retention/completion — '81%' appears 0 times in PMC9422818 and PMC4309518; 84.9% in Bayley refers to homework completion during attended weeks). Quarantine the '81%-95% retention' benchmark; report exact per-study completion (73% in Bayley 2022; 90.9% T2 / 72.7% T3 / 81.8% T4 in Seppala 2014)."
+    },
+    {
+      "claim_id": "CLM-17",
+      "hypothesis_id": "20244d4d",
+      "verdict": "fabricated_or_refuted",
+      "resolved_identifier": "Cited: doi:10.1001/jamanetworkopen.2023.44862 (PMID:38064219 / PMC10709771) | Actual origin of n=104 & 60.3%/34.8%: doi:10.1089/acm.2020.0417 (PMID:33788599)",
+      "independent_primary_sources": 1,
+      "rationale": "CITATION-VALUE MISMATCH & REFUTED FIGURES IN CITED PAPER: The cited final multisite RCT Zaccari, Higgins [Melinda, NOT 'D. M.'!], Haywood, et al. (2023, JAMA Network Open, PMC10709771) reports N=131 ITT (72 TCTSY, 59 CPT), 65.3% (47/72) vs. 45.8% (27/59) completion (P=.03), and has 0 hits for '60.3', 0 hits for '34.8', and 0 hits for 'avoidance' ('104' appears only once as the planned post-attrition sample size). The quoted figures n=104 (58 TCTSY, 46 CPT) and 60.3% vs. 34.8% completion actually originate from the superseded interim single-site report Kelly, Haywood, Segell, & Higgins (2021, J Altern Complement Med, PMID:33788599, same NCT02640690) — and even Kelly (2021) reports earlier midpoint TOTAL symptom improvement, not isolated avoidance reduction. Quarantine and update to final Zaccari et al. (2023) multisite numbers."
+    },
+    {
+      "claim_id": "CLM-18",
+      "hypothesis_id": "20244d4d",
+      "verdict": "fabricated_or_refuted",
+      "resolved_identifier": "Actual study: doi:10.3389/fpsyg.2026.1768001 (PMID:42344989 / PMC13286912) [NOT Arnon 2020 PMID:32034416 or Fisher 2021 PMID:34464523]",
+      "independent_primary_sources": 1,
+      "rationale": "MISATTRIBUTED AUTHORS + OMITTED EXCLUSION + UNSUPPORTED PERSISTENCE/CLUSTER CLAIMS: Neither Arnon et al. (2020, Mil Med, PMID:32034416: 8 sessions, pilot, 'gains did not persist at follow-up') nor Fisher et al. (2021, J Clin Psychiatry, PMID:34464523: 8 sessions, n=63, ~8% withdrew, 3-mo follow-up) matches n=72, 12 weeks, or 8.33% dropout. Those exact specs come from Kapteijn, Vermetten, Rodenburg, & Endenburg (2026, Frontiers in Psychology, PMC13286912, Dutch veterans). Furthermore: (a) PMC13286912 reports 8.33% dropout (6/72) PLUS 11.11% (8/72) excluded for missing >2 sessions (n=58 analyzed, 19.44% total attrition/exclusion); (b) '6-month'/'6 months' has 0 hits — follow-up was strictly 3 months post-program (week 24 from intake), NOT '3-6 months'; (c) 'Criterion B/C/D/E', 'Cluster B', 'subscale', 'intrusion', 'alterations', and 're-experiencing' all have 0 hits — only total PCL-5, PSQI, and EQ-5D-5L were reported. Quarantine completely."
+    },
+    {
+      "claim_id": "CLM-19",
+      "hypothesis_id": "7da1b9ea",
+      "verdict": "verified",
+      "resolved_identifier": "doi:10.1037/pas0001098 | PMID:34941354 | PMCID:PMC9022599",
+      "independent_primary_sources": 3,
+      "rationale": "Paper resolves via CrossRef and PubMed with exact metadata (Marx, Lee, Norman, et al., 2022, Psychological Assessment). Abstract confirms RCI/CSC thresholds derived across 3 independent male military veteran samples (N=198, N=102, N=228): RCI CAPS-5 >=12-13, PCL-5 >=15-18; CSC CAPS-5 <=8, PCL-5 <=28. Scope caveat: male veterans only; female/diverse veteran thresholds not separately derived, and pilot feasibility trials should treat clinical RCI as secondary rather than powering definitive efficacy."
+    },
+    {
+      "claim_id": "CLM-20",
+      "hypothesis_id": "7da1b9ea",
+      "verdict": "verified",
+      "resolved_identifier": "doi:10.1136/bmj.i5239 (PMID:27777223 / PMC5076380) & doi:10.1186/s40814-016-0105-8 (PMID:27965879 / PMC5154046)",
+      "independent_primary_sources": 1,
+      "rationale": "Co-published identically in both BMJ and Pilot and Feasibility Studies (confirmed by PMC5154046 Editor's Note). Full text confirms CONSORT 2010 extension governs randomised pilot/feasibility trials rather than definitive efficacy testing and includes Item 22a prespecified progression criteria. Precision note: 'traffic light system' (1 hit in PMC5154046) is described as an increasingly common practice cited from external ref [41], rather than a mandatory CONSORT checklist requirement."
+    },
+    {
+      "claim_id": "CLM-21",
+      "hypothesis_id": "b1db2ce4",
+      "verdict": "verified",
+      "resolved_identifier": "local:data/processed/onet_22_occupations_mechanic_skill_signature.csv & results_summary.json",
+      "independent_primary_sources": 1,
+      "rationale": "Exact match to local O*NET 29.1 processed CSV (22 rows) and results_summary.json: Mechanics & Repair (occ_code=20, SOC 49) ranks #1 of 22 on diagnostic_troubleshooting_z = 2.4448 (+2.44), kinesthetic_visuospatial_z = 1.6348 (+1.63), and mechanic_composite_z = 2.0398 (+2.04), with gross_physical_labor_z = 1.0449 (+1.04) lower than Construction (occ_code=19: 1.5214 / +1.52) and Farming/Fishing/Forestry (occ_code=18: 1.2814 / +1.28)."
+    },
+    {
+      "claim_id": "CLM-22",
+      "hypothesis_id": "b1db2ce4",
+      "verdict": "verified",
+      "resolved_identifier": "local:data/processed/va_ptsd_repository_modality_summary.csv & clinicaltrials_veteran_hands_on_pilots.csv",
+      "independent_primary_sources": 2,
+      "rationale": "Exact match verified via DuckDB SQL and Python: VA PTSD-Repository contains 622 unique RCTs, 1,373 arms, and 0 (0.0%) skilled mechanical/craft arms (4 raw 'vehicle' hits audited as MVA/VR humvee trauma per NR-20261218-001). ClinicalTrials.gov curated file contains 24 hands-on veteran trials and 0 (0.0%) mechanical/craft trials (VA-CRAFT family training excluded). In the 'Military/Veteran (incl. Mixed)' scope, completion means match verbatim: Verbal TF = 63.51% (63.5%, n=88 completion arms), Visuospatial/Somatic = 87.08% (87.1%, n=26), Active Embodied = 80.34% (80.3%, n=20). Scope note: keep 'Military/Veteran (incl. Mixed)' explicit (Veteran-Only is 64.03% / 86.69% / 85.31%)."
+    },
+    {
+      "claim_id": "CLM-23",
+      "hypothesis_id": "b1db2ce4",
+      "verdict": "verified",
+      "resolved_identifier": "local:data/processed/nhanes_veterans_analytic_cohort_2007_2014.csv & results_summary.json",
+      "independent_primary_sources": 1,
+      "rationale": "Every numeric value matches local CSV/DuckDB/results_summary.json stdout verbatim: n=2,511 veterans, active mechanics (curr_occ=20) n=58 (n_eff=39.8), weighted mod_severe_distress = 0.0144 (1.44%; SE 0.0191, RSE 132.6%, only 2 unweighted cases), crit_d_anhedonia_mood = 0.2613 (0.26), func_impairment_any = 0.0936 (9.36%), crit_e_arousal_sleep_conc = 0.8462 (0.85); and results_summary.json model4_all_employed_adults_vet_x_mech.phq9_total_weighted reports curr_gross_physical_labor_z beta = +0.15226 (+0.152), SE = 0.04623, p = 0.000991 (0.001), 95% CI [0.06166, 0.24287] (unweighted beta = +0.10728, p = 0.003419). MANDATORY SCOPE WARNING: Model 4 is estimated on n=12,732 ALL employed adults (mostly non-veterans) predicting continuous PHQ-9 total — NOT n=2,511 veterans and NOT binary distress. In ALL veteran-only models, gross_physical_labor_z is NULL (Model 1 n=2,369: beta=+0.0193, p=0.873; Model 2 binary n=939: beta=-0.0034, p=0.982; Model 2 composite n=939: beta=-0.1465, p=0.741) and Model 4 vet_x_mech is null (+0.2983, p=0.570). Always label Model 4 explicitly as 'all employed adults (n=12,732); null in veteran-only models'."
+    },
+    {
+      "claim_id": "CLM-24",
+      "hypothesis_id": "e2e8a3e7",
+      "verdict": "verified",
+      "resolved_identifier": "local:data/processed/onet_22_occupations_mechanic_skill_signature.csv & nhanes_veterans_by_occupation_summary.csv",
+      "independent_primary_sources": 2,
+      "rationale": "Exact match verified via DuckDB SQL and Python: Architecture & Engineering (occ_code=4, SOC 17) has z_visualization = 1.8234 (+1.82), kinesthetic_visuospatial_z = 0.0710 (+0.07), gross_physical_labor_z = -0.8289, diagnostic_troubleshooting_z = 0.6239, and vet_active_n = 21 vs. Mechanics & Repair (occ_code=20) vet_active_n = 58. Properly framed as hypothesis-generating; note small-cell weight leverage in Code 4 (weighted mod-sev distress 12.25% rests on 1 unweighted case of 21 = 4.76%)."
+    }
+  ]
+}

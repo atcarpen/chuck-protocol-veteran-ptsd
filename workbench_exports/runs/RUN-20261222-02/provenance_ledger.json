@@ -1,0 +1,286 @@
+{
+  "run_id": "RUN-20261222-02",
+  "captured_at_utc": "2026-12-22T16:34:02Z",
+  "workbench_session": "quirky-slate-owl",
+  "source_artifacts": [
+    "cosci/run-1/summary.md",
+    "cosci/run-1/lineage_and_full_ranking.md",
+    "cosci/run-1/high-potential/component-dismantling-pilot-rct-of-small-engine-repair-for-v-f18805e8.md",
+    "cosci/run-1/high-potential/use-the-chuck-protocol-small-engine-repair-pilot-rct-for-vet-939c2375.md",
+    "cosci/run-1/high-potential/test-the-chuck-protocol-engine-restoration-to-ease-veteran-p-03c8ebf3.md",
+    "cosci/run-1/high-potential/test-the-chuck-protocol-using-a-2x2-factorial-pilot-rct-for-11acb928.md",
+    "cosci/run-1/high-potential/evaluating-the-chuck-protocol-through-a-factorial-pilot-rct-4cdc80d6.md"
+  ],
+  "claims": [
+    {
+      "claim_id": "CLM-01",
+      "hypothesis_id": "f18805e8",
+      "claim_text": "Kelly Lambert's preclinical Effort-Based Reward (EBR) paradigm shows rodents expending forelimb effort for contingent rewards display greater persistence and higher DHEA-to-corticosterone ratios.",
+      "source_citation": "Lambert et al. (2013/2014), Front Behav Neurosci [Ref 8]",
+      "doi_or_pmid": "10.3389/fnbeh.2014.00124",
+      "highlighted_span": "Kelly Lambert's preclinical Effort-Based Reward (EBR) paradigm—showing that rodents expending forelimb effort for contingent rewards display greater persistence and higher DHEA-to-corticosterone ratios [8]—provides translational inspiration rather than direct human proof.",
+      "quantitative_value": "Higher DHEA:corticosterone ratio in effort-trained rodents (year/DOI check: cited 2013 vs DOI 2014)"
+    },
+    {
+      "claim_id": "CLM-02",
+      "hypothesis_id": "f18805e8",
+      "claim_text": "Un-cued bimanual/visuospatial engagement produces acute in-session attentional absorption and rumination interruption rather than durable trauma-memory reconsolidation.",
+      "source_citation": "James et al. (2015), Psychol Sci [Ref 84] & Hayes, VanElzakker & Shin (2012), Front Integr Neurosci [Ref 576]",
+      "doi_or_pmid": "10.1177/0956797615583071; 10.3389/fnint.2012.00089",
+      "highlighted_span": "un-cued bimanual/visuospatial engagement produces acute in-session attentional absorption and rumination interruption, not durable trauma-memory reconsolidation",
+      "quantitative_value": "Requires deliberate trauma reactivation prior to visuospatial task for reconsolidation interference"
+    },
+    {
+      "claim_id": "CLM-03",
+      "hypothesis_id": "f18805e8",
+      "claim_text": "In one VA outpatient cohort, only 24% of preparatory-group attendees transitioned to PE/CPT, and direct EBP initiators achieved larger PTSD and depression reductions.",
+      "source_citation": "Dedert et al. (2020) inline citation",
+      "doi_or_pmid": "inline-unresolved (check PubMed/CrossRef for Dedert 2020 VA preparatory group)",
+      "highlighted_span": "in one VA outpatient cohort (Dedert et al., 2020), only 24% of preparatory-group attendees transitioned to PE/CPT, and direct EBP initiators achieved larger PTSD and depression reductions.",
+      "quantitative_value": "24% transition rate to PE/CPT"
+    },
+    {
+      "claim_id": "CLM-04",
+      "hypothesis_id": "f18805e8",
+      "claim_text": "Veteran peer motivational coaching (N = 272) did not increase overall mental-health treatment initiation over usual care (45% vs. 46%).",
+      "source_citation": "Seal et al. (2021) inline citation [Ref 868]",
+      "doi_or_pmid": "inline-unresolved (check PubMed/CrossRef for Seal 2021 N=272 veteran peer coaching)",
+      "highlighted_span": "veteran peer motivational coaching (Seal et al., 2021, N = 272) did not increase overall mental-health treatment initiation over usual care (45% vs. 46%)",
+      "quantitative_value": "N=272; 45% vs 46% initiation"
+    },
+    {
+      "claim_id": "CLM-05",
+      "hypothesis_id": "f18805e8",
+      "claim_text": "Wrist actigraphy has poor wake specificity in clinical insomnia (36%-63% vs. polysomnography), systematically misclassifying quiet wakefulness in bed as sleep.",
+      "source_citation": "Taibi et al. (2013) inline citation",
+      "doi_or_pmid": "inline-unresolved (check PubMed/CrossRef for Taibi 2013 actigraphy wake specificity)",
+      "highlighted_span": "wrist actigraphy has poor wake specificity in clinical insomnia (36%–63% vs. polysomnography; Taibi et al., 2013), systematically misclassifying quiet wakefulness in bed as sleep",
+      "quantitative_value": "36%-63% wake specificity vs PSG"
+    },
+    {
+      "claim_id": "CLM-06",
+      "hypothesis_id": "f18805e8",
+      "claim_text": "Expert consensus guidelines emphasize high day-to-day CAR variability requiring ~6 days for stable trait CAR increase versus 2 days for AUCg.",
+      "source_citation": "Stalder et al. (2016, 2022) inline citation [Ref 719]",
+      "doi_or_pmid": "inline-unresolved (check Stalder 2016 Psychoneuroendocrinology & 2022 CAR consensus)",
+      "highlighted_span": "Stalder et al. (2016, 2022) emphasize high day-to-day CAR variability (~6 days required for stable trait CAR increase vs. 2 days for AUCg)",
+      "quantitative_value": "~6 days trait CARi vs 2 days AUCg"
+    },
+    {
+      "claim_id": "CLM-07",
+      "hypothesis_id": "939c2375",
+      "claim_text": "DSM-5 PTSD Criterion D partitions into an Anhedonia sub-cluster (PCL-5 items D5-D7: loss of interest, social detachment, restricted positive affect) predicting psychosocial impairment vs. negative cognitions/mood (D1-D4).",
+      "source_citation": "PMC DSM-5 PTSD symptom dimensions [Ref 862]",
+      "doi_or_pmid": "Ref 862 (verify Liu et al. 2014 / Armour et al. 2015 6-factor anhedonia model)",
+      "highlighted_span": "DSM-5 PTSD Criterion D combines an Anhedonia sub-cluster (PCL-5 items D5–D7: loss of interest, social detachment, restricted positive affect) [862]—which longitudinally predicts veteran psychosocial impairment—with trauma-specific negative cognitions/mood (items D1–D4) [862].",
+      "quantitative_value": "PCL-5 items D5-D7 vs D1-D4"
+    },
+    {
+      "claim_id": "CLM-08",
+      "hypothesis_id": "939c2375",
+      "claim_text": "Reward studies in PTSD report reduced willingness to expend effort for rewards, quadratic effort discounting, and altered/blunted ventral striatal responses.",
+      "source_citation": "Jia et al. (2022/2023), Transl Psychiatry [Ref 620] & Hayes et al. (2012) [Ref 576]",
+      "doi_or_pmid": "10.1038/s41398-023-02388-4; 10.3389/fnint.2012.00089",
+      "highlighted_span": "Reward studies in PTSD report reduced willingness to expend effort for rewards and blunted ventral striatal responses [576][620]",
+      "quantitative_value": "Check Jia DOI 10.1038/s41398-023-02388-4 year & primary findings"
+    },
+    {
+      "claim_id": "CLM-09",
+      "hypothesis_id": "939c2375",
+      "claim_text": "Walter et al. (2023a) documented 3-month PCL-5 rebound after a 1-week adaptive sports clinic, while in a 6-week Surf/Hike Therapy RCT (Walter et al., 2023b) 38/96 (~40%) completed a second round of sessions.",
+      "source_citation": "Walter et al. (2023a/2023b), Front Psychol/Psychiatry [Ref 587/912/913]",
+      "doi_or_pmid": "10.3389/fpsyt.2023.1207633 (check fpsyt vs fpsyg mismatch!)",
+      "highlighted_span": "Walter et al. (2023a) documented 3-month PCL-5 rebound after a 1-week adaptive sports clinic [587][912], whereas 3-month symptom maintenance in a 6-week local Surf/Hike Therapy RCT (Walter et al., 2023b; Otis et al., 2024) [913] coincided with ~40% of participants (38/96) completing a second round of active sessions",
+      "quantitative_value": "38/96 (39.6%) second-round sessions; verify DOI fpsyt vs fpsyg"
+    },
+    {
+      "claim_id": "CLM-10",
+      "hypothesis_id": "939c2375",
+      "claim_text": "Reflection critique: Walter et al. (2023b) multilevel models found no significant effect of additional sessions on 3-month symptom maintenance (MADRS B=-0.42, p=.518; PHQ-9 B=-0.13, p=.702).",
+      "source_citation": "Walter et al. (2023b) Surf/Hike Therapy RCT critique",
+      "doi_or_pmid": "check Walter 2023 JAMA Network Open / Surf & Hike Therapy RCT",
+      "highlighted_span": "Walter et al.'s own multilevel models... found no significant effect on 3-month symptom maintenance (MADRS Time × Sessions Attended: B=−0.42, p=.518, main effect p=.276; PHQ-9: B=−0.13, p=.702)",
+      "quantitative_value": "MADRS B=-0.42 (p=.518), PHQ-9 B=-0.13 (p=.702)"
+    },
+    {
+      "claim_id": "CLM-11",
+      "hypothesis_id": "939c2375",
+      "claim_text": "Left area PF serves as a technical-cognition region engaged when shaping the physical world with tools.",
+      "source_citation": "F. Osiurak et al. (2024), bioRxiv [Ref 108]",
+      "doi_or_pmid": "10.1101/2024.01.02.573935",
+      "highlighted_span": "F. Osiurak et al., Shaping the physical world to our ends: The left PF technical-cognition area, bioRxiv, 2024. 10.1101/2024.01.02.573935",
+      "quantitative_value": "bioRxiv preprint DOI 10.1101/2024.01.02.573935"
+    },
+    {
+      "claim_id": "CLM-12",
+      "hypothesis_id": "939c2375",
+      "claim_text": "Hand-arm vibration (Tekavec et al., 2024) and occupational noise/NIHL (Jo & Baek, 2023; Heo et al., 2013) drive sleep disturbance more clearly than organic solvents (Sun et al., 2024), supporting manual-tool acoustic limits.",
+      "source_citation": "Tekavec et al. (2024) [1006]; Jo & Baek (2023/2024) [1005]; Heo et al. (2013) [79]; Sun et al. (2024) [1007]",
+      "doi_or_pmid": "10.1038/s41598-024-68846-1; 10.1016/j.heliyon.2024.e30861; 10.1186/2052-4374-25-41; 10.3390/toxics12030222",
+      "highlighted_span": "hand-arm vibration (Tekavec et al., 2024) and noise/NIHL (Jo & Baek, 2023; Heo et al., 2013) drive insomnia more clearly than organic solvents (Sun et al., 2024)",
+      "quantitative_value": "4 occupational sleep-stressor DOIs"
+    },
+    {
+      "claim_id": "CLM-13",
+      "hypothesis_id": "03c8ebf3",
+      "claim_text": "NVDRS/NVSS male-only working-age (16-64) suicide rates are elevated in Installation, Maintenance, and Repair (36.9/100k in 2016; 46.0/100k in 2021) and automotive technicians (64.8/100k in 2016; 80.6/100k in 2021), and Soupene et al. (2023) OR=1.24 is a decedent-only proportionate odds ratio rather than prospective population suicide risk.",
+      "source_citation": "Peterson et al. (2020) MMWR [826]; Sussell et al. (2023) MMWR [74]; Soupene et al. (2023)",
+      "doi_or_pmid": "10.15585/mmwr.mm6903a1; 10.15585/mmwr.mm7250a2",
+      "highlighted_span": "Both 64.8 (2016 NVDRS) and 80.6 (2021 NVSS) per 100,000 are male-only working-age (16–64) rates rather than general rates, and Soupene et al. (2023)'s OR = 1.24 is a decedent-only proportionate odds ratio rather than prospective population suicide risk.",
+      "quantitative_value": "IMR 36.9->46.0/100k; Auto techs 64.8->80.6/100k; Soupene OR=1.24 (compare local negative_results aOR=1.06)"
+    },
+    {
+      "claim_id": "CLM-14",
+      "hypothesis_id": "03c8ebf3",
+      "claim_text": "Adult laboratory rats lack adrenal CYP17A1 expression, preventing direct extrapolation of rodent effort-based reward DHEA findings to human adrenal DHEA physiology.",
+      "source_citation": "Ref [845] (Cyp17a1 and DHEA-S in late-pregnant rats)",
+      "doi_or_pmid": "Ref 845 (verify rodent adrenal Cyp17a1 absence literature)",
+      "highlighted_span": "It explicitly refrains from extrapolating Lambert's preclinical effort-based reward findings to a human adrenal DHEA mechanism (correctly citing the absence of adrenal CYP17A1 in adult laboratory rats)",
+      "quantitative_value": "Absence of adrenal CYP17A1 in adult rats"
+    },
+    {
+      "claim_id": "CLM-15",
+      "hypothesis_id": "03c8ebf3",
+      "claim_text": "Osiurak et al. (2025) reported only partial disengagement upon delegation (in left area PF, left IFG, and dlPFC, rather than dorsal premotor cortex).",
+      "source_citation": "Osiurak et al. (2024/2025) [Ref 108]",
+      "doi_or_pmid": "10.1101/2024.01.02.573935",
+      "highlighted_span": "Osiurak et al. (2025) reported only partial disengagement upon delegation (in left area PF, left IFG, and dorsolateral prefrontal cortex, rather than dorsal premotor cortex)",
+      "quantitative_value": "Left PF, left IFG, dlPFC vs dorsal premotor cortex"
+    },
+    {
+      "claim_id": "CLM-16",
+      "hypothesis_id": "03c8ebf3",
+      "claim_text": "Describing a salivary CAR protocol using self-reported wake logs without objective wake verification (actigraphy/EEG) as consensus-compliant contradicts Stalder et al. (2016, 2022) guidelines.",
+      "source_citation": "Stalder et al. (2016, 2022) [Ref 719]",
+      "doi_or_pmid": "10.1016/j.psyneuen.2015.10.010; 10.1016/j.psyneuen.2022.105946",
+      "highlighted_span": "Describing the salivary CAR protocol (0, +30, +45 min AUCi verified via MEMS caps/timestamped photos plus self-reported wake logs to flag >5–15 min delays) as 'consensus-compliant' is factually contradicted by the Stalder et al. (2016, 2022) expert consensus guidelines",
+      "quantitative_value": "Objective wake verification required; >5-15 min delay biases CAR"
+    },
+    {
+      "claim_id": "CLM-17",
+      "hypothesis_id": "03c8ebf3",
+      "claim_text": "Motor-learning M1 cortical map expansion (Kleim, Plautz) requires hundreds to thousands of task-specific repetitions across consecutive daily sessions (~10+ days), creating a dose mismatch with 16 once-weekly hours.",
+      "source_citation": "Kleim & Plautz (motor-learning M1 plasticity)",
+      "doi_or_pmid": "check Kleim et al. 1998/2004 & Plautz et al. 2000 M1 map reorganization",
+      "highlighted_span": "motor-learning M1 cortical map expansion (Kleim, Plautz), which empirically requires hundreds to thousands of task-specific repetitions across consecutive daily sessions (~10+ days), whereas Phase 1 delivers 16 total hours spaced once-weekly",
+      "quantitative_value": "~10+ consecutive daily sessions vs 16 once-weekly hours"
+    },
+    {
+      "claim_id": "CLM-18",
+      "hypothesis_id": "03c8ebf3",
+      "claim_text": "Probabilistic Reward Task (PRT) response bias shows mixed or null findings in veteran PTSD (Iturra-Mena et al., 2023), limiting its reliability as a primary behavioral assay.",
+      "source_citation": "Iturra-Mena et al. (2023) inline citation",
+      "doi_or_pmid": "check PubMed/CrossRef for Iturra-Mena 2023 PTSD Probabilistic Reward Task",
+      "highlighted_span": "PRT bias mixed/null in veteran PTSD (Iturra-Mena et al., 2023)",
+      "quantitative_value": "Mixed/null PRT response bias in veteran PTSD"
+    },
+    {
+      "claim_id": "CLM-19",
+      "hypothesis_id": "11acb928",
+      "claim_text": "Visuospatial working-memory interference trials (Holmes, James, Kessler, Agren) require brief trauma-memory reactivation immediately prior to the visuospatial task to open a reconsolidation window; summary.md cites -6.98 episodes/week across 5 RCTs (n=359).",
+      "source_citation": "James et al. (2015) [84]; Kessler et al. (2018); Singh et al. (2021/2022) [428]",
+      "doi_or_pmid": "10.1177/0956797615583071; 10.1016/j.conctc.2022.100884",
+      "highlighted_span": "Established visuospatial working-memory interference trials (e.g., Holmes et al., James et al., Kessler et al., Agren et al.) require brief, deliberate trauma-memory reactivation immediately prior to the visuospatial task to open a reconsolidation-updating window.",
+      "quantitative_value": "-6.98 episodes/week across 5 RCTs (n=359) in summary.md; verify Singh 2021/2022 DOI"
+    },
+    {
+      "claim_id": "CLM-20",
+      "hypothesis_id": "11acb928",
+      "claim_text": "Treatment-seeking veterans with PTSD exhibit behavioral and electrophysiological anhedonia and emotional numbing responses to reward.",
+      "source_citation": "K. Eskelund, K.-I. Karstoft, & S. B. Andersen (2017/2018), Eur J Psychotraumatol [Ref 14]",
+      "doi_or_pmid": "10.1080/20008198.2018.1446616",
+      "highlighted_span": "K. Eskelund, K.-I. Karstoft, and S. B. Andersen, Anhedonia and emotional numbing in treatment-seeking veterans: behavioural and electrophysiological responses to reward, European Journal of Psychotraumatology, 2017. 10.1080/20008198.2018.1446616",
+      "quantitative_value": "Verify Eskelund 2018 DOI & empirical findings"
+    },
+    {
+      "claim_id": "CLM-21",
+      "hypothesis_id": "11acb928",
+      "claim_text": "Disturbed sleep in PTSD extends beyond nightmares and frequently persists after standard daytime PTSD treatment.",
+      "source_citation": "M. Lancel et al. (2021), Frontiers in Psychiatry [Ref 39]",
+      "doi_or_pmid": "10.3389/fpsyt.2021.767760",
+      "highlighted_span": "M. Lancel, H. J. F. van Marle, M. M. Van Veen, and A. M. van Schagen, Disturbed Sleep in PTSD: Thinking Beyond Nightmares, Frontiers in Psychiatry, 2021. 10.3389/fpsyt.2021.767760",
+      "quantitative_value": "DOI 10.3389/fpsyt.2021.767760"
+    },
+    {
+      "claim_id": "CLM-22",
+      "hypothesis_id": "11acb928",
+      "claim_text": "Visual working memory and visual imagery alterations correlate with posttraumatic stress symptoms in military personnel.",
+      "source_citation": "B. Russell & A. J. Mussap (2023), Current Psychology [Ref 82]",
+      "doi_or_pmid": "10.1007/s12144-023-04338-1",
+      "highlighted_span": "B. Russell and A. J. Mussap, Posttraumatic stress, visual working memory, and visual imagery in military personnel, Current Psychology, 2023. 10.1007/s12144-023-04338-1",
+      "quantitative_value": "DOI 10.1007/s12144-023-04338-1"
+    },
+    {
+      "claim_id": "CLM-23",
+      "hypothesis_id": "11acb928",
+      "claim_text": "Sleep arousal lacks bilateral anterior insula overlap with reward/effort circuitry in human neuroimaging meta-analysis (Sabat et al., 2024, PNAS).",
+      "source_citation": "Sabat et al. (2024), PNAS [Ref 1004]",
+      "doi_or_pmid": "10.1073/pnas.2413808122",
+      "highlighted_span": "Sleep arousal lacks bilateral anterior insula overlap (Sabat et al., 2024, PNAS, 10.1073/pnas.2413808122)",
+      "quantitative_value": "Verify Sabat 2024 PNAS DOI 10.1073/pnas.2413808122 & exact anterior insula claim"
+    },
+    {
+      "claim_id": "CLM-24",
+      "hypothesis_id": "11acb928",
+      "claim_text": "Real-world and trial-based attrition among military and veteran populations in PE and CPT remains substantial, and Schnurr et al. (2022) compared PE vs. CPT in veterans.",
+      "source_citation": "Schnurr et al. (2022), JAMA Netw Open [Ref 161]",
+      "doi_or_pmid": "10.1001/jamanetworkopen.2021.36921",
+      "highlighted_span": "although first-line verbal trauma-focused psychotherapies such as Prolonged Exposure (PE) and Cognitive Processing Therapy (CPT) demonstrate established clinical efficacy, real-world and trial-based attrition among military and veteran populations remains substantial. [161]",
+      "quantitative_value": "Verify Schnurr 2022 JAMA Netw Open DOI 10.1001/jamanetworkopen.2021.36921 (PE vs CPT VA trial)"
+    },
+    {
+      "claim_id": "CLM-25",
+      "hypothesis_id": "4cdc80d6",
+      "claim_text": "A 16-week weekly 90-minute yoga RCT (N=209, predominantly veterans; Davis et al., 2020) lost its between-group PTSD advantage by the 7-month follow-up.",
+      "source_citation": "Davis et al. (2020) via Antos et al. (2024), Diseases [Ref 976]",
+      "doi_or_pmid": "10.3390/diseases12090216",
+      "highlighted_span": "a 16-week weekly 90-minute yoga RCT (N=209, predominantly veterans; Davis et al., 2020) lost its between-group PTSD advantage by the 7-month follow-up. [976]",
+      "quantitative_value": "N=209 yoga RCT; 7-month follow-up attenuation"
+    },
+    {
+      "claim_id": "CLM-26",
+      "hypothesis_id": "4cdc80d6",
+      "claim_text": "In Seal et al. (2021, N=272), four sessions of veteran peer telephone coaching improved 16-week PTSD/depression symptoms yet yielded a null effect on clinician-directed mental health treatment initiation (45% vs. 46%; HR=1.09, 95% CI 0.76-1.57).",
+      "source_citation": "Seal et al. (2021) [Ref 868]",
+      "doi_or_pmid": "verify Seal 2021 JGIM/JAMA Netw Open HR=1.09 (0.76-1.57)",
+      "highlighted_span": "In Seal et al. (2021, N=272), [868] four sessions of veteran peer telephone coaching significantly improved 16-week PTSD and depression symptoms yet yielded a null effect on clinician-directed mental health treatment initiation (45% vs. 46%; HR = 1.09, 95% CI 0.76–1.57)",
+      "quantitative_value": "N=272; 45% vs 46%; HR=1.09 (0.76-1.57)"
+    },
+    {
+      "claim_id": "CLM-27",
+      "hypothesis_id": "4cdc80d6",
+      "claim_text": "Crossing unblinded instructors across active and control arms carries risks of differential therapist allegiance and cross-arm contamination (Falkenstrom et al., 2013, 39 RCTs).",
+      "source_citation": "Falkenstrom et al. (2013) inline critique",
+      "doi_or_pmid": "verify Falkenstrom 2013 therapist allegiance 39 RCTs meta-analysis",
+      "highlighted_span": "crossing two unblinded technical instructors across both C+ (real diagnostic faults) and C− (fault-free scripted assembly) carries documented risks of differential provider allegiance and cross-arm technique contamination (Falkenström et al., 2013, 39 RCTs)",
+      "quantitative_value": "39 RCTs therapist allegiance meta-analysis"
+    },
+    {
+      "claim_id": "CLM-28",
+      "hypothesis_id": "4cdc80d6",
+      "claim_text": "With G=8 pods of m=4 leaving only 3 residual between-pod degrees of freedom, frequentist partially nested LMMs underestimate Type I error (Candlish et al., 2018).",
+      "source_citation": "Candlish et al. (2018), BMC Med Res Methodol [Ref 870]",
+      "doi_or_pmid": "10.1186/s12874-018-0559-x",
+      "highlighted_span": "With G=8, m=4 adjusted for 3 cohort df and 1 Factor C df, only 3 residual between-pod df remain for τ^2 (a regime where Candlish et al., 2018 showed frequentist partially nested LMMs underestimate Type I error)",
+      "quantitative_value": "G=8, m=4 -> 3 df; DOI 10.1186/s12874-018-0559-x"
+    },
+    {
+      "claim_id": "CLM-29",
+      "hypothesis_id": "4cdc80d6",
+      "claim_text": "Exercise-augmentation PTSD trials are mixed, with Voorendonk et al. (2023) and Young-McCaughan et al. (2022) reporting null between-group effects.",
+      "source_citation": "Voorendonk et al. (2023), Front Psychol [Ref 977] & Young-McCaughan et al. (2022)",
+      "doi_or_pmid": "10.3389/fpsyg.2023.1215250",
+      "highlighted_span": "exercise-augmentation literature is more mixed than cited (e.g., Voorendonk et al., 2023 and Young-McCaughan et al., 2022 reported null between-group effects)",
+      "quantitative_value": "Verify Voorendonk 2023 DOI 10.3389/fpsyg.2023.1215250 & Young-McCaughan 2022"
+    },
+    {
+      "claim_id": "CLM-30",
+      "hypothesis_id": "4cdc80d6",
+      "claim_text": "In local NHANES all-adult Model 4 (n=12,732, >92% non-veterans), gross physical labor predicts higher PHQ-9 (weighted beta=+0.152, p=0.001) and curr_mechanic predicts lower PHQ-9 (beta=-0.493, p=0.024) as the non-veteran simple slope, with a non-significant vet_x_mech interaction (+0.298, p=0.570).",
+      "source_citation": "Local empirical_priors_briefing.md / data/processed/results_summary.json (Model 4)",
+      "doi_or_pmid": "LOCAL:data/processed/results_summary.json",
+      "highlighted_span": "In all-adult Model 4 (n=12,732, >92% non-veterans), gross physical labor predicts higher PHQ-9 (weighted β=+0.152, p=0.001) and curr_mechanic predicts lower PHQ-9 (β=−0.493, p=0.024), but that coefficient is strictly the non-veteran simple slope; adding the non-significant positive vet_x_mech interaction (+0.298 weighted, p=0.570)",
+      "quantitative_value": "n=12,732; phys beta=+0.152 (p=0.001); curr_mech beta=-0.493 (p=0.024); vet_x_mech=+0.298 (p=0.570)"
+    }
+  ]
+}

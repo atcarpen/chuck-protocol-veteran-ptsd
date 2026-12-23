@@ -1,0 +1,29 @@
+record_id,table_domain,col1_metric_or_modality,col2_population_or_spec,col3_rate_or_retention,col4_outcome_or_cost,col5_source_ref
+LIT-T1-01,table1_imr_suicide_epidemiology,Overall IMR suicide rate (2016),32 U.S. states (NVDRS),"36.9 per 100,000 (95% CI, 34.6-39.3)",73,73
+LIT-T1-02,table1_imr_suicide_epidemiology,Automotive service technicians suicide rate (2016),32 U.S. states (NVDRS),"64.8 per 100,000 (95% CI, 57.4-72.3)",73,73
+LIT-T1-03,table1_imr_suicide_epidemiology,Automotive service technicians suicide rate (2021),49 U.S. states (NVSS),"80.6 per 100,000 (95% CI, 74.0-87.2)",74,74
+LIT-T1-04,table1_imr_suicide_epidemiology,Male IMR vs. all other male workers suicide rate,NVDRS circumstance analysis,"36.9 vs. 27.4 per 100,000",75-76,75-76
+LIT-T1-05,table1_imr_suicide_epidemiology,PTSD diagnosis contribution to IMR suicide,IMR vs. other occupations,"OR = 1.24 (95% CI, 1.03-1.50)",75-76,75-76
+LIT-T1-06,table1_imr_suicide_epidemiology,Mental health / SUD treatment receipt in IMR,IMR vs. other occupations,"OR = 0.88 (95% CI, 0.81-0.94)",75-76,75-76
+LIT-T2-01,table2_va_ebp_dropout_benchmarks,Routine VA PE / CPT (FY2015),"N = 16,559 VA patients",—,31.1% completed >=8 sessions in 14 weeks,159
+LIT-T2-02,table2_va_ebp_dropout_benchmarks,VHA outpatient PE vs. CPT,n = 351 initiators (of 427),38.5% overall; 25.9% before Session 3,50.6% completed (PE: 8.11 vs. CPT: 9.49 sessions),160
+LIT-T2-03,table2_va_ebp_dropout_benchmarks,VA multisite RCT (PE vs. CPT),N = 916 U.S. veterans,55.8% PE vs. 46.6% CPT (p = .005),—,161
+LIT-T2-04,table2_va_ebp_dropout_benchmarks,VHA Iraq/Afghanistan cohort,National PTSD cohort,—,23% initiated EBP; 9% completed,163
+LIT-T2-05,table2_va_ebp_dropout_benchmarks,VA CPT clinics,Routine clinical care,60-70% before Session 8,Mean ~4 sessions attended,164
+LIT-T2-06,table2_va_ebp_dropout_benchmarks,Military Sexual Trauma (PE),Veteran MST cohorts,40% to 60%,—,166
+LIT-T2-07,table2_va_ebp_dropout_benchmarks,Post-treatment nonresponse,Veterans with PTSD,—,Up to two-thirds retain PTSD diagnosis,167
+LIT-T3-01,table3_embodied_somatic_retention,Massed Prolonged Exposure (MPE),">1,300 US veterans and service members",96.3%,Large reductions in PTSD and depression symptoms,175
+LIT-T3-02,table3_embodied_somatic_retention,3-Week Veteran IOP (daily PE/CPT + BA/skills),N = 112 post-9/11 veterans,89.3% to 92% completion,d = 1.40 PTSD reduction; maintained at 6 months,178
+LIT-T3-03,table3_embodied_somatic_retention,Sudarshan Kriya Yoga (SKY),U.S. military veterans,81% to 95% retention,Non-inferior to CPT; d = 1.16 vs. waitlist,179
+LIT-T3-04,table3_embodied_somatic_retention,Trauma-Center Trauma-Sensitive Yoga (TCTSY),n = 104 MST veterans,60.3% vs. 34.8% CPT,Earlier midpoint avoidance reduction,182
+LIT-T3-05,table3_embodied_somatic_retention,Tai Chi Feasibility,n = 17 veterans (4 sessions),82.3% attended >=3; 94.1% post-assess,Zero adverse events; reduced arousal/intrusions,183
+LIT-T3-06,table3_embodied_somatic_retention,Equine-Assisted Intervention (EAI),n = 72 treatment-resistant vets (12 wks),8.33% dropout,Improvements across Clusters B-E; persisted 3-6 mos,184-185
+LIT-T3-07,table3_embodied_somatic_retention,Group Present-Centered Treatment (GPCT),N = 198 male veterans,79.8% vs. 61.6% GCBT (OR = 2.39),Present-centered coping skills,186
+LIT-T3-08,table3_embodied_somatic_retention,HRV Biofeedback (HRVB) meta-analysis,Military veterans,94.2% (5.8% cumulative attrition),Hedges' g = -0.557 PTSD reduction,187-188
+LIT-T3-09,table3_embodied_somatic_retention,CBT-I + PE Integrated,n = 94 veterans,86% to 90% (10-14% dropout),CAPS-5 d = 1.2; mean 11-12 sessions,189
+LIT-T3-10,table3_embodied_somatic_retention,IPS Supported Employment,N = 85 veterans with PTSD,84% 12-month follow-up,76% vs. 28% competitive employment,191
+LIT-T4-01,table4_equipment_cost_tiers,Introductory Certificate Tool Kit,"Safety glasses, gloves, wrenches, sockets, spark tester, screwdrivers",$100-$150 USD,309/333,309/333
+LIT-T4-02,table4_equipment_cost_tiers,Comprehensive College Tool Kit,"1/4 & 3/8 ratchets, wrenches, feeler gauges, DMM, lockable box",$500+ USD,334,334
+LIT-T4-03,table4_equipment_cost_tiers,Retail 212 cc OHV Engine,6.5 HP Harbor Freight Predator (Honda GX200 clone),$160 USD,316,316
+LIT-T4-04,table4_equipment_cost_tiers,EETC Home School OHV 725 Kit,"1 OHV engine, gaskets, manual, torque wrench, carb & piston labs",$1421.49 USD,335,335
+LIT-T4-05,table4_equipment_cost_tiers,Open-Source / Modular Kits,"UMIRobot (<$100); portable PLC ($200-$500); HOPPY (<$500)",$2-$500 USD,336-339,336-339

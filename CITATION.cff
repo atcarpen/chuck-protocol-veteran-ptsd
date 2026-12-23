@@ -1,0 +1,43 @@
+cff-version: 1.2.0
+title: >-
+  Skilled Mechanical and Kinesthetic Engagement as a High-Retention Behavioral
+  Bridge for U.S. Veterans with PTSD: Multi-Dataset Empirical Priors and the
+  Audit-Closed "Chuck Protocol" Pilot RCT Blueprint
+message: >-
+  If you use these datasets, analyses, figures, or the Chuck Protocol pilot RCT
+  blueprint, please cite this work as below.
+type: dataset
+authors:
+  - family-names: Carpenter
+    given-names: Aaron Thomas
+    affiliation: "Independent Researcher, Greenfield, Indiana, USA"
+    orcid: "https://orcid.org/0009-0006-0733-6414"
+repository-code: "https://github.com/atcarpen/chuck-protocol-veteran-ptsd"
+url: "https://github.com/atcarpen/chuck-protocol-veteran-ptsd"
+license: CC-BY-4.0
+date-released: "2026-12-23"
+keywords:
+  - veterans
+  - PTSD
+  - posttraumatic stress disorder
+  - anhedonia
+  - treatment retention
+  - mechanical skills
+  - kinesthetic behavioral activation
+  - VA PTSD-Repository
+  - O*NET
+  - NHANES
+  - pilot RCT protocol
+preferred-citation:
+  type: article
+  title: >-
+    Skilled Mechanical and Kinesthetic Engagement as a High-Retention Behavioral
+    Bridge for U.S. Veterans with PTSD: Multi-Dataset Empirical Priors and the
+    Audit-Closed "Chuck Protocol" Pilot RCT Blueprint
+  authors:
+    - family-names: Carpenter
+      given-names: Aaron Thomas
+      affiliation: "Independent Researcher, Greenfield, Indiana, USA"
+      orcid: "https://orcid.org/0009-0006-0733-6414"
+  year: 2026
+  url: "https://github.com/atcarpen/chuck-protocol-veteran-ptsd"

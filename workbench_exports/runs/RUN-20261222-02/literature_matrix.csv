@@ -1,0 +1,31 @@
+claim_id,hypothesis_id,source_citation,doi_or_pmid,quantitative_value,domain
+CLM-01,f18805e8,"Lambert et al. (2013/2014), Front Behav Neurosci [Ref 8]",10.3389/fnbeh.2014.00124,Higher DHEA:corticosterone ratio in effort-trained rodents (year/DOI check: cited 2013 vs DOI 2014),Preclinical_EBR_DHEA
+CLM-02,f18805e8,"James et al. (2015), Psychol Sci [Ref 84] & Hayes, VanElzakker & Shin (2012), Front Integr Neurosci [Ref 576]",10.1177/0956797615583071; 10.3389/fnint.2012.00089,Requires deliberate trauma reactivation prior to visuospatial task for reconsolidation interference,Visuospatial_Reconsolidation
+CLM-03,f18805e8,Dedert et al. (2020) inline citation,inline-unresolved (check PubMed/CrossRef for Dedert 2020 VA preparatory group),24% transition rate to PE/CPT,VA_Preparatory_Bridge
+CLM-04,f18805e8,Seal et al. (2021) inline citation [Ref 868],inline-unresolved (check PubMed/CrossRef for Seal 2021 N=272 veteran peer coaching),N=272; 45% vs 46% initiation,VA_Peer_Coaching_Bridge
+CLM-05,f18805e8,Taibi et al. (2013) inline citation,inline-unresolved (check PubMed/CrossRef for Taibi 2013 actigraphy wake specificity),36%-63% wake specificity vs PSG,Actigraphy_Insomnia
+CLM-06,f18805e8,"Stalder et al. (2016, 2022) inline citation [Ref 719]",inline-unresolved (check Stalder 2016 Psychoneuroendocrinology & 2022 CAR consensus),~6 days trait CARi vs 2 days AUCg,CAR_Biomarker_Consensus
+CLM-07,939c2375,PMC DSM-5 PTSD symptom dimensions [Ref 862],Ref 862 (verify Liu et al. 2014 / Armour et al. 2015 6-factor anhedonia model),PCL-5 items D5-D7 vs D1-D4,DSM5_Anhedonia_Factor
+CLM-08,939c2375,"Jia et al. (2022/2023), Transl Psychiatry [Ref 620] & Hayes et al. (2012) [Ref 576]",10.1038/s41398-023-02388-4; 10.3389/fnint.2012.00089,Check Jia DOI 10.1038/s41398-023-02388-4 year & primary findings,PTSD_Reward_Effort
+CLM-09,939c2375,"Walter et al. (2023a/2023b), Front Psychol/Psychiatry [Ref 587/912/913]",10.3389/fpsyt.2023.1207633 (check fpsyt vs fpsyg mismatch!),38/96 (39.6%) second-round sessions; verify DOI fpsyt vs fpsyg,Adaptive_Sports_Washout
+CLM-10,939c2375,Walter et al. (2023b) Surf/Hike Therapy RCT critique,check Walter 2023 JAMA Network Open / Surf & Hike Therapy RCT,"MADRS B=-0.42 (p=.518), PHQ-9 B=-0.13 (p=.702)",Surf_Hike_Washout_Critique
+CLM-11,939c2375,"F. Osiurak et al. (2024), bioRxiv [Ref 108]",10.1101/2024.01.02.573935,bioRxiv preprint DOI 10.1101/2024.01.02.573935,Tool_Cognition_LeftPF
+CLM-12,939c2375,Tekavec et al. (2024) [1006]; Jo & Baek (2023/2024) [1005]; Heo et al. (2013) [79]; Sun et al. (2024) [1007],10.1038/s41598-024-68846-1; 10.1016/j.heliyon.2024.e30861; 10.1186/2052-4374-25-41; 10.3390/toxics12030222,4 occupational sleep-stressor DOIs,Occupational_Vibration_Noise_Sleep
+CLM-13,03c8ebf3,Peterson et al. (2020) MMWR [826]; Sussell et al. (2023) MMWR [74]; Soupene et al. (2023),10.15585/mmwr.mm6903a1; 10.15585/mmwr.mm7250a2,IMR 36.9->46.0/100k; Auto techs 64.8->80.6/100k; Soupene OR=1.24 (compare local negative_results aOR=1.06),Trade_Suicide_Epidemiology
+CLM-14,03c8ebf3,Ref [845] (Cyp17a1 and DHEA-S in late-pregnant rats),Ref 845 (verify rodent adrenal Cyp17a1 absence literature),Absence of adrenal CYP17A1 in adult rats,Rodent_CYP17A1_Species_Limit
+CLM-15,03c8ebf3,Osiurak et al. (2024/2025) [Ref 108],10.1101/2024.01.02.573935,"Left PF, left IFG, dlPFC vs dorsal premotor cortex",Tool_Delegation_fMRI
+CLM-16,03c8ebf3,"Stalder et al. (2016, 2022) [Ref 719]",10.1016/j.psyneuen.2015.10.010; 10.1016/j.psyneuen.2022.105946,Objective wake verification required; >5-15 min delay biases CAR,CAR_Wake_Verification
+CLM-17,03c8ebf3,Kleim & Plautz (motor-learning M1 plasticity),check Kleim et al. 1998/2004 & Plautz et al. 2000 M1 map reorganization,~10+ consecutive daily sessions vs 16 once-weekly hours,M1_Plasticity_Dose
+CLM-18,03c8ebf3,Iturra-Mena et al. (2023) inline citation,check PubMed/CrossRef for Iturra-Mena 2023 PTSD Probabilistic Reward Task,Mixed/null PRT response bias in veteran PTSD,PRT_Veteran_PTSD
+CLM-19,11acb928,James et al. (2015) [84]; Kessler et al. (2018); Singh et al. (2021/2022) [428],10.1177/0956797615583071; 10.1016/j.conctc.2022.100884,-6.98 episodes/week across 5 RCTs (n=359) in summary.md; verify Singh 2021/2022 DOI,Visuospatial_RCT_Meta
+CLM-20,11acb928,"K. Eskelund, K.-I. Karstoft, & S. B. Andersen (2017/2018), Eur J Psychotraumatol [Ref 14]",10.1080/20008198.2018.1446616,Verify Eskelund 2018 DOI & empirical findings,Veteran_Anhedonia_ERP
+CLM-21,11acb928,"M. Lancel et al. (2021), Frontiers in Psychiatry [Ref 39]",10.3389/fpsyt.2021.767760,DOI 10.3389/fpsyt.2021.767760,PTSD_Sleep_Persistence
+CLM-22,11acb928,"B. Russell & A. J. Mussap (2023), Current Psychology [Ref 82]",10.1007/s12144-023-04338-1,DOI 10.1007/s12144-023-04338-1,Military_Visual_WM
+CLM-23,11acb928,"Sabat et al. (2024), PNAS [Ref 1004]",10.1073/pnas.2413808122,Verify Sabat 2024 PNAS DOI 10.1073/pnas.2413808122 & exact anterior insula claim,Insula_Sleep_Overlap
+CLM-24,11acb928,"Schnurr et al. (2022), JAMA Netw Open [Ref 161]",10.1001/jamanetworkopen.2021.36921,Verify Schnurr 2022 JAMA Netw Open DOI 10.1001/jamanetworkopen.2021.36921 (PE vs CPT VA trial),VA_PE_CPT_Attrition
+CLM-25,4cdc80d6,"Davis et al. (2020) via Antos et al. (2024), Diseases [Ref 976]",10.3390/diseases12090216,N=209 yoga RCT; 7-month follow-up attenuation,Veteran_Yoga_RCT_Followup
+CLM-26,4cdc80d6,Seal et al. (2021) [Ref 868],verify Seal 2021 JGIM/JAMA Netw Open HR=1.09 (0.76-1.57),N=272; 45% vs 46%; HR=1.09 (0.76-1.57),VA_Peer_Coaching_HR
+CLM-27,4cdc80d6,Falkenstrom et al. (2013) inline critique,verify Falkenstrom 2013 therapist allegiance 39 RCTs meta-analysis,39 RCTs therapist allegiance meta-analysis,Instructor_Allegiance_Bias
+CLM-28,4cdc80d6,"Candlish et al. (2018), BMC Med Res Methodol [Ref 870]",10.1186/s12874-018-0559-x,"G=8, m=4 -> 3 df; DOI 10.1186/s12874-018-0559-x",Partially_Nested_LMM_df
+CLM-29,4cdc80d6,"Voorendonk et al. (2023), Front Psychol [Ref 977] & Young-McCaughan et al. (2022)",10.3389/fpsyg.2023.1215250,Verify Voorendonk 2023 DOI 10.3389/fpsyg.2023.1215250 & Young-McCaughan 2022,Exercise_Augmentation_Null
+CLM-30,4cdc80d6,Local empirical_priors_briefing.md / data/processed/results_summary.json (Model 4),LOCAL:data/processed/results_summary.json,"n=12,732; phys beta=+0.152 (p=0.001); curr_mech beta=-0.493 (p=0.024); vet_x_mech=+0.298 (p=0.570)",Local_NHANES_Model4_Audit

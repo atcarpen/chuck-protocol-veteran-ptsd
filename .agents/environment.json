@@ -1,0 +1,15 @@
+{
+  "name": "chuck-honor-coscientist-workspace",
+  "description": "Zero-API-cost Antigravity x Co-Scientist Workbench environment with local Hybrid RAG (SQLite FTS5 + FastEmbed ONNX + sqlite-vec) and DuckDB SQL.",
+  "setupCommands": [
+    "uv sync --project tools/local_rag_mcp",
+    "uv run --project tools/local_rag_mcp python tools/local_rag_mcp/cli.py index",
+    "python scripts/validate_workspace_system.py"
+  ],
+  "environmentVariables": {
+    "RAG_VAULT_DB": "local/rag_index/science_vault.db",
+    "FASTEMBED_CACHE_PATH": "local/models_cache",
+    "TQDM_DISABLE": "1",
+    "HF_HUB_DISABLE_PROGRESS_BARS": "1"
+  }
+}

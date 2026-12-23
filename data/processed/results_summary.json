@@ -1,0 +1,6600 @@
+{
+  "project": "Chuck Honor \u2014 Kinesthetic & Mechanical Skills Training Potential for PTSD Easement in Veterans",
+  "generated_at_utc": "2026-12-18T03:46:52Z",
+  "onet_summary": {
+    "mechanic_code20_profile": {
+      "occ_code": 20,
+      "soc2": "49",
+      "occupation_group": "Installation, Maintenance, & Repair (Mechanics/Techs)",
+      "short_label": "Mechanics & Repair",
+      "raw_mechanical": 4.059,
+      "z_mechanical": 2.3824,
+      "raw_repairing": 3.5778,
+      "z_repairing": 3.1925,
+      "raw_troubleshooting": 3.495,
+      "z_troubleshooting": 2.6549,
+      "raw_equipment_maintenance": 3.3578,
+      "z_equipment_maintenance": 2.8709,
+      "raw_repairing_and_maintaining_mechanical_equipment": 3.7762,
+      "z_repairing_and_maintaining_mechanical_equipment": 2.2495,
+      "raw_inspecting_equipment,_structures,_or_materials": 4.0118,
+      "z_inspecting_equipment,_structures,_or_materials": 1.3185,
+      "raw_manual_dexterity": 3.5646,
+      "z_manual_dexterity": 1.6246,
+      "raw_finger_dexterity": 3.5498,
+      "z_finger_dexterity": 2.0066,
+      "raw_arm_hand_steadiness": 3.6186,
+      "z_arm_hand_steadiness": 1.6057,
+      "raw_control_precision": 3.42,
+      "z_control_precision": 1.6095,
+      "raw_multilimb_coordination": 3.2316,
+      "z_multilimb_coordination": 1.3643,
+      "raw_visualization": 3.2544,
+      "z_visualization": 1.5981,
+      "raw_performing_general_physical_activities": 3.6902,
+      "z_performing_general_physical_activities": 1.0641,
+      "raw_static_strength": 2.8572,
+      "z_static_strength": 1.1936,
+      "raw_stamina": 2.3974,
+      "z_stamina": 0.8771,
+      "diagnostic_troubleshooting_z": 2.4448,
+      "kinesthetic_visuospatial_z": 1.6348,
+      "gross_physical_labor_z": 1.0449,
+      "mechanic_composite_z": 2.0398,
+      "net_skill_over_brute_labor_z": 0.9949,
+      "rank_mechanic_composite": 1,
+      "rank_diagnostic": 1,
+      "rank_kinesthetic": 1
+    },
+    "top6_occupations_by_mechanic_composite": [
+      {
+        "occ_code": 20,
+        "short_label": "Mechanics & Repair",
+        "occupation_group": "Installation, Maintenance, & Repair (Mechanics/Techs)",
+        "mechanic_composite_z": 2.0398,
+        "diagnostic_troubleshooting_z": 2.4448,
+        "kinesthetic_visuospatial_z": 1.6348,
+        "gross_physical_labor_z": 1.0449,
+        "net_skill_over_brute_labor_z": 0.9949
+      },
+      {
+        "occ_code": 19,
+        "short_label": "Construction",
+        "occupation_group": "Construction & Extraction",
+        "mechanic_composite_z": 1.3978,
+        "diagnostic_troubleshooting_z": 1.398,
+        "kinesthetic_visuospatial_z": 1.3976,
+        "gross_physical_labor_z": 1.5214,
+        "net_skill_over_brute_labor_z": -0.1236
+      },
+      {
+        "occ_code": 21,
+        "short_label": "Production",
+        "occupation_group": "Production",
+        "mechanic_composite_z": 1.2583,
+        "diagnostic_troubleshooting_z": 1.2315,
+        "kinesthetic_visuospatial_z": 1.2851,
+        "gross_physical_labor_z": 0.793,
+        "net_skill_over_brute_labor_z": 0.4654
+      },
+      {
+        "occ_code": 22,
+        "short_label": "Transport/Moving",
+        "occupation_group": "Transportation & Material Moving",
+        "mechanic_composite_z": 0.9914,
+        "diagnostic_troubleshooting_z": 1.0279,
+        "kinesthetic_visuospatial_z": 0.9549,
+        "gross_physical_labor_z": 0.801,
+        "net_skill_over_brute_labor_z": 0.1904
+      },
+      {
+        "occ_code": 18,
+        "short_label": "Farm/Fish/Forest",
+        "occupation_group": "Farming, Fishing, & Forestry",
+        "mechanic_composite_z": 0.94,
+        "diagnostic_troubleshooting_z": 0.9368,
+        "kinesthetic_visuospatial_z": 0.9432,
+        "gross_physical_labor_z": 1.2814,
+        "net_skill_over_brute_labor_z": -0.3414
+      },
+      {
+        "occ_code": 14,
+        "short_label": "Bldg/Grounds",
+        "occupation_group": "Building & Grounds Cleaning/Maintenance",
+        "mechanic_composite_z": 0.8024,
+        "diagnostic_troubleshooting_z": 0.8477,
+        "kinesthetic_visuospatial_z": 0.7571,
+        "gross_physical_labor_z": 1.367,
+        "net_skill_over_brute_labor_z": -0.5646
+      }
+    ]
+  },
+  "nhanes_summary": {
+    "counts": {
+      "total_adults_valid_vet_status": 24729,
+      "total_veterans": 2630,
+      "veterans_complete_phq9_and_career_occ": 2511,
+      "veterans_civilian_career_occ_1_22": 2369,
+      "veterans_currently_employed_1_22": 939,
+      "veterans_career_mechanics_code20": 227,
+      "veterans_active_mechanics_code20": 58,
+      "veterans_former_nonworking_mechanics_code20": 144,
+      "veterans_active_other_blue_collar": 297
+    },
+    "cohort_stats": {
+      "Active Mechanics (Code 20)": {
+        "n": 58,
+        "unweighted": {
+          "phq9_total": {
+            "n": 58,
+            "mean": 2.3621,
+            "se": 0.4755,
+            "ci_low": 1.4301,
+            "ci_high": 3.294
+          },
+          "mod_severe_distress": {
+            "n": 58,
+            "mean": 0.0345,
+            "se": 0.0242,
+            "ci_low": -0.0129,
+            "ci_high": 0.0819
+          },
+          "crit_d_anhedonia_mood": {
+            "n": 58,
+            "mean": 0.3448,
+            "se": 0.097,
+            "ci_low": 0.1547,
+            "ci_high": 0.5349
+          },
+          "anhedonia_score": {
+            "n": 58,
+            "mean": 0.1552,
+            "se": 0.0539,
+            "ci_low": 0.0495,
+            "ci_high": 0.2608
+          },
+          "anhedonia_any": {
+            "n": 58,
+            "mean": 0.1379,
+            "se": 0.0457,
+            "ci_low": 0.0484,
+            "ci_high": 0.2275
+          },
+          "crit_e_arousal_sleep_conc": {
+            "n": 58,
+            "mean": 0.9828,
+            "se": 0.208,
+            "ci_low": 0.5751,
+            "ci_high": 1.3904
+          },
+          "sleep_disturbance": {
+            "n": 58,
+            "mean": 0.5517,
+            "se": 0.1132,
+            "ci_low": 0.3299,
+            "ci_high": 0.7735
+          },
+          "dpq100_clean": {
+            "n": 58,
+            "mean": 0.1379,
+            "se": 0.0519,
+            "ci_low": 0.0363,
+            "ci_high": 0.2396
+          },
+          "func_impairment_any": {
+            "n": 58,
+            "mean": 0.1207,
+            "se": 0.0431,
+            "ci_low": 0.0361,
+            "ci_high": 0.2053
+          },
+          "age": {
+            "n": 58,
+            "mean": 49.2759,
+            "se": 1.7657,
+            "ci_low": 45.815,
+            "ci_high": 52.7367
+          },
+          "pir": {
+            "n": 58,
+            "mean": 3.2043,
+            "se": 0.2303,
+            "ci_low": 2.753,
+            "ci_high": 3.6556
+          },
+          "male": {
+            "n": 58,
+            "mean": 0.9655,
+            "se": 0.0242,
+            "ci_low": 0.9181,
+            "ci_high": 1.0129
+          }
+        },
+        "weighted": {
+          "phq9_total": {
+            "n": 58,
+            "n_eff": 39.8,
+            "mean": 1.9269,
+            "se": 0.5014,
+            "ci_low": 0.9441,
+            "ci_high": 2.9096
+          },
+          "mod_severe_distress": {
+            "n": 58,
+            "n_eff": 39.8,
+            "mean": 0.0144,
+            "se": 0.0191,
+            "ci_low": -0.0231,
+            "ci_high": 0.0519
+          },
+          "crit_d_anhedonia_mood": {
+            "n": 58,
+            "n_eff": 39.8,
+            "mean": 0.2613,
+            "se": 0.1033,
+            "ci_low": 0.0587,
+            "ci_high": 0.4638
+          },
+          "anhedonia_score": {
+            "n": 58,
+            "n_eff": 39.8,
+            "mean": 0.1279,
+            "se": 0.0572,
+            "ci_low": 0.0158,
+            "ci_high": 0.2399
+          },
+          "anhedonia_any": {
+            "n": 58,
+            "n_eff": 39.8,
+            "mean": 0.1202,
+            "se": 0.0522,
+            "ci_low": 0.0179,
+            "ci_high": 0.2225
+          },
+          "crit_e_arousal_sleep_conc": {
+            "n": 58,
+            "n_eff": 39.8,
+            "mean": 0.8462,
+            "se": 0.2333,
+            "ci_low": 0.389,
+            "ci_high": 1.3034
+          },
+          "sleep_disturbance": {
+            "n": 58,
+            "n_eff": 39.8,
+            "mean": 0.5044,
+            "se": 0.1341,
+            "ci_low": 0.2416,
+            "ci_high": 0.7672
+          },
+          "dpq100_clean": {
+            "n": 58,
+            "n_eff": 39.8,
+            "mean": 0.1004,
+            "se": 0.0517,
+            "ci_low": -0.001,
+            "ci_high": 0.2018
+          },
+          "func_impairment_any": {
+            "n": 58,
+            "n_eff": 39.8,
+            "mean": 0.0936,
+            "se": 0.0468,
+            "ci_low": 0.002,
+            "ci_high": 0.1853
+          },
+          "age": {
+            "n": 58,
+            "n_eff": 39.8,
+            "mean": 47.562,
+            "se": 2.2065,
+            "ci_low": 43.2373,
+            "ci_high": 51.8868
+          },
+          "pir": {
+            "n": 58,
+            "n_eff": 39.8,
+            "mean": 3.5385,
+            "se": 0.2464,
+            "ci_low": 3.0556,
+            "ci_high": 4.0215
+          },
+          "male": {
+            "n": 58,
+            "n_eff": 39.8,
+            "mean": 0.9404,
+            "se": 0.038,
+            "ci_low": 0.866,
+            "ci_high": 1.0149
+          }
+        }
+      },
+      "Active Other Blue-Collar": {
+        "n": 297,
+        "unweighted": {
+          "phq9_total": {
+            "n": 297,
+            "mean": 1.9798,
+            "se": 0.1994,
+            "ci_low": 1.5891,
+            "ci_high": 2.3705
+          },
+          "mod_severe_distress": {
+            "n": 297,
+            "mean": 0.0404,
+            "se": 0.0114,
+            "ci_low": 0.018,
+            "ci_high": 0.0628
+          },
+          "crit_d_anhedonia_mood": {
+            "n": 297,
+            "mean": 0.468,
+            "se": 0.0582,
+            "ci_low": 0.3539,
+            "ci_high": 0.5821
+          },
+          "anhedonia_score": {
+            "n": 297,
+            "mean": 0.2357,
+            "se": 0.035,
+            "ci_low": 0.1672,
+            "ci_high": 0.3042
+          },
+          "anhedonia_any": {
+            "n": 297,
+            "mean": 0.1684,
+            "se": 0.0217,
+            "ci_low": 0.1257,
+            "ci_high": 0.211
+          },
+          "crit_e_arousal_sleep_conc": {
+            "n": 297,
+            "mean": 0.6902,
+            "se": 0.0793,
+            "ci_low": 0.5347,
+            "ci_high": 0.8458
+          },
+          "sleep_disturbance": {
+            "n": 297,
+            "mean": 0.4579,
+            "se": 0.0495,
+            "ci_low": 0.3608,
+            "ci_high": 0.555
+          },
+          "dpq100_clean": {
+            "n": 297,
+            "mean": 0.1313,
+            "se": 0.0243,
+            "ci_low": 0.0837,
+            "ci_high": 0.1789
+          },
+          "func_impairment_any": {
+            "n": 297,
+            "mean": 0.1044,
+            "se": 0.0178,
+            "ci_low": 0.0695,
+            "ci_high": 0.1392
+          },
+          "age": {
+            "n": 297,
+            "mean": 52.6162,
+            "se": 0.8073,
+            "ci_low": 51.0338,
+            "ci_high": 54.1985
+          },
+          "pir": {
+            "n": 297,
+            "mean": 2.7034,
+            "se": 0.0973,
+            "ci_low": 2.5128,
+            "ci_high": 2.8941
+          },
+          "male": {
+            "n": 297,
+            "mean": 0.9832,
+            "se": 0.0075,
+            "ci_low": 0.9685,
+            "ci_high": 0.9978
+          }
+        },
+        "weighted": {
+          "phq9_total": {
+            "n": 297,
+            "n_eff": 168.5,
+            "mean": 1.8705,
+            "se": 0.2484,
+            "ci_low": 1.3836,
+            "ci_high": 2.3575
+          },
+          "mod_severe_distress": {
+            "n": 297,
+            "n_eff": 168.5,
+            "mean": 0.03,
+            "se": 0.0132,
+            "ci_low": 0.0042,
+            "ci_high": 0.0559
+          },
+          "crit_d_anhedonia_mood": {
+            "n": 297,
+            "n_eff": 168.5,
+            "mean": 0.4036,
+            "se": 0.071,
+            "ci_low": 0.2645,
+            "ci_high": 0.5428
+          },
+          "anhedonia_score": {
+            "n": 297,
+            "n_eff": 168.5,
+            "mean": 0.1916,
+            "se": 0.04,
+            "ci_low": 0.1131,
+            "ci_high": 0.27
+          },
+          "anhedonia_any": {
+            "n": 297,
+            "n_eff": 168.5,
+            "mean": 0.1487,
+            "se": 0.0275,
+            "ci_low": 0.0948,
+            "ci_high": 0.2025
+          },
+          "crit_e_arousal_sleep_conc": {
+            "n": 297,
+            "n_eff": 168.5,
+            "mean": 0.6659,
+            "se": 0.0991,
+            "ci_low": 0.4717,
+            "ci_high": 0.8601
+          },
+          "sleep_disturbance": {
+            "n": 297,
+            "n_eff": 168.5,
+            "mean": 0.4561,
+            "se": 0.064,
+            "ci_low": 0.3306,
+            "ci_high": 0.5816
+          },
+          "dpq100_clean": {
+            "n": 297,
+            "n_eff": 168.5,
+            "mean": 0.1379,
+            "se": 0.0322,
+            "ci_low": 0.0748,
+            "ci_high": 0.2009
+          },
+          "func_impairment_any": {
+            "n": 297,
+            "n_eff": 168.5,
+            "mean": 0.1132,
+            "se": 0.0245,
+            "ci_low": 0.0652,
+            "ci_high": 0.1611
+          },
+          "age": {
+            "n": 297,
+            "n_eff": 168.5,
+            "mean": 49.9848,
+            "se": 1.0762,
+            "ci_low": 47.8755,
+            "ci_high": 52.0941
+          },
+          "pir": {
+            "n": 297,
+            "n_eff": 168.5,
+            "mean": 2.935,
+            "se": 0.1254,
+            "ci_low": 2.6892,
+            "ci_high": 3.1807
+          },
+          "male": {
+            "n": 297,
+            "n_eff": 168.5,
+            "mean": 0.9795,
+            "se": 0.0109,
+            "ci_low": 0.9581,
+            "ci_high": 1.001
+          }
+        }
+      },
+      "Active Protective Service": {
+        "n": 51,
+        "unweighted": {
+          "phq9_total": {
+            "n": 51,
+            "mean": 2.2353,
+            "se": 0.4416,
+            "ci_low": 1.3698,
+            "ci_high": 3.1007
+          },
+          "mod_severe_distress": {
+            "n": 51,
+            "mean": 0.0392,
+            "se": 0.0275,
+            "ci_low": -0.0146,
+            "ci_high": 0.093
+          },
+          "crit_d_anhedonia_mood": {
+            "n": 51,
+            "mean": 0.4706,
+            "se": 0.1263,
+            "ci_low": 0.223,
+            "ci_high": 0.7182
+          },
+          "anhedonia_score": {
+            "n": 51,
+            "mean": 0.2941,
+            "se": 0.0982,
+            "ci_low": 0.1017,
+            "ci_high": 0.4866
+          },
+          "anhedonia_any": {
+            "n": 51,
+            "mean": 0.1765,
+            "se": 0.0539,
+            "ci_low": 0.0708,
+            "ci_high": 0.2821
+          },
+          "crit_e_arousal_sleep_conc": {
+            "n": 51,
+            "mean": 0.8431,
+            "se": 0.1866,
+            "ci_low": 0.4775,
+            "ci_high": 1.2088
+          },
+          "sleep_disturbance": {
+            "n": 51,
+            "mean": 0.5882,
+            "se": 0.1289,
+            "ci_low": 0.3356,
+            "ci_high": 0.8408
+          },
+          "dpq100_clean": {
+            "n": 51,
+            "mean": 0.1765,
+            "se": 0.0608,
+            "ci_low": 0.0574,
+            "ci_high": 0.2955
+          },
+          "func_impairment_any": {
+            "n": 51,
+            "mean": 0.1569,
+            "se": 0.0514,
+            "ci_low": 0.0561,
+            "ci_high": 0.2577
+          },
+          "age": {
+            "n": 51,
+            "mean": 47.2157,
+            "se": 1.6609,
+            "ci_low": 43.9603,
+            "ci_high": 50.4711
+          },
+          "pir": {
+            "n": 51,
+            "mean": 3.3647,
+            "se": 0.2177,
+            "ci_low": 2.9381,
+            "ci_high": 3.7913
+          },
+          "male": {
+            "n": 51,
+            "mean": 0.8627,
+            "se": 0.0487,
+            "ci_low": 0.7674,
+            "ci_high": 0.9581
+          }
+        },
+        "weighted": {
+          "phq9_total": {
+            "n": 51,
+            "n_eff": 33.2,
+            "mean": 2.4463,
+            "se": 0.6114,
+            "ci_low": 1.248,
+            "ci_high": 3.6445
+          },
+          "mod_severe_distress": {
+            "n": 51,
+            "n_eff": 33.2,
+            "mean": 0.0543,
+            "se": 0.0399,
+            "ci_low": -0.024,
+            "ci_high": 0.1325
+          },
+          "crit_d_anhedonia_mood": {
+            "n": 51,
+            "n_eff": 33.2,
+            "mean": 0.4527,
+            "se": 0.1624,
+            "ci_low": 0.1343,
+            "ci_high": 0.7711
+          },
+          "anhedonia_score": {
+            "n": 51,
+            "n_eff": 33.2,
+            "mean": 0.2605,
+            "se": 0.1214,
+            "ci_low": 0.0224,
+            "ci_high": 0.4985
+          },
+          "anhedonia_any": {
+            "n": 51,
+            "n_eff": 33.2,
+            "mean": 0.1449,
+            "se": 0.062,
+            "ci_low": 0.0233,
+            "ci_high": 0.2664
+          },
+          "crit_e_arousal_sleep_conc": {
+            "n": 51,
+            "n_eff": 33.2,
+            "mean": 0.9393,
+            "se": 0.2576,
+            "ci_low": 0.4345,
+            "ci_high": 1.4441
+          },
+          "sleep_disturbance": {
+            "n": 51,
+            "n_eff": 33.2,
+            "mean": 0.6281,
+            "se": 0.1692,
+            "ci_low": 0.2965,
+            "ci_high": 0.9596
+          },
+          "dpq100_clean": {
+            "n": 51,
+            "n_eff": 33.2,
+            "mean": 0.2427,
+            "se": 0.0854,
+            "ci_low": 0.0753,
+            "ci_high": 0.4102
+          },
+          "func_impairment_any": {
+            "n": 51,
+            "n_eff": 33.2,
+            "mean": 0.217,
+            "se": 0.0726,
+            "ci_low": 0.0747,
+            "ci_high": 0.3594
+          },
+          "age": {
+            "n": 51,
+            "n_eff": 33.2,
+            "mean": 46.1414,
+            "se": 1.8594,
+            "ci_low": 42.4969,
+            "ci_high": 49.786
+          },
+          "pir": {
+            "n": 51,
+            "n_eff": 33.2,
+            "mean": 3.7118,
+            "se": 0.2627,
+            "ci_low": 3.1969,
+            "ci_high": 4.2268
+          },
+          "male": {
+            "n": 51,
+            "n_eff": 33.2,
+            "mean": 0.8844,
+            "se": 0.0563,
+            "ci_low": 0.774,
+            "ci_high": 0.9948
+          }
+        }
+      },
+      "Active White-Collar/Service": {
+        "n": 533,
+        "unweighted": {
+          "phq9_total": {
+            "n": 533,
+            "mean": 1.8799,
+            "se": 0.1356,
+            "ci_low": 1.6141,
+            "ci_high": 2.1458
+          },
+          "mod_severe_distress": {
+            "n": 533,
+            "mean": 0.0413,
+            "se": 0.0086,
+            "ci_low": 0.0244,
+            "ci_high": 0.0582
+          },
+          "crit_d_anhedonia_mood": {
+            "n": 533,
+            "mean": 0.3809,
+            "se": 0.0408,
+            "ci_low": 0.3009,
+            "ci_high": 0.4608
+          },
+          "anhedonia_score": {
+            "n": 533,
+            "mean": 0.1876,
+            "se": 0.0228,
+            "ci_low": 0.143,
+            "ci_high": 0.2323
+          },
+          "anhedonia_any": {
+            "n": 533,
+            "mean": 0.1426,
+            "se": 0.0152,
+            "ci_low": 0.1129,
+            "ci_high": 0.1723
+          },
+          "crit_e_arousal_sleep_conc": {
+            "n": 533,
+            "mean": 0.6004,
+            "se": 0.0507,
+            "ci_low": 0.5009,
+            "ci_high": 0.6998
+          },
+          "sleep_disturbance": {
+            "n": 533,
+            "mean": 0.4109,
+            "se": 0.033,
+            "ci_low": 0.3462,
+            "ci_high": 0.4756
+          },
+          "dpq100_clean": {
+            "n": 533,
+            "mean": 0.1276,
+            "se": 0.0173,
+            "ci_low": 0.0936,
+            "ci_high": 0.1616
+          },
+          "func_impairment_any": {
+            "n": 533,
+            "mean": 0.1088,
+            "se": 0.0135,
+            "ci_low": 0.0824,
+            "ci_high": 0.1353
+          },
+          "age": {
+            "n": 533,
+            "mean": 52.3996,
+            "se": 0.6366,
+            "ci_low": 51.1518,
+            "ci_high": 53.6474
+          },
+          "pir": {
+            "n": 533,
+            "mean": 3.3585,
+            "se": 0.0739,
+            "ci_low": 3.2137,
+            "ci_high": 3.5033
+          },
+          "male": {
+            "n": 533,
+            "mean": 0.8518,
+            "se": 0.0154,
+            "ci_low": 0.8216,
+            "ci_high": 0.882
+          }
+        },
+        "weighted": {
+          "phq9_total": {
+            "n": 533,
+            "n_eff": 327.1,
+            "mean": 2.0235,
+            "se": 0.1808,
+            "ci_low": 1.6692,
+            "ci_high": 2.3778
+          },
+          "mod_severe_distress": {
+            "n": 533,
+            "n_eff": 327.1,
+            "mean": 0.0384,
+            "se": 0.0106,
+            "ci_low": 0.0175,
+            "ci_high": 0.0592
+          },
+          "crit_d_anhedonia_mood": {
+            "n": 533,
+            "n_eff": 327.1,
+            "mean": 0.3801,
+            "se": 0.0528,
+            "ci_low": 0.2767,
+            "ci_high": 0.4835
+          },
+          "anhedonia_score": {
+            "n": 533,
+            "n_eff": 327.1,
+            "mean": 0.1733,
+            "se": 0.0277,
+            "ci_low": 0.1189,
+            "ci_high": 0.2277
+          },
+          "anhedonia_any": {
+            "n": 533,
+            "n_eff": 327.1,
+            "mean": 0.1357,
+            "se": 0.019,
+            "ci_low": 0.0985,
+            "ci_high": 0.1728
+          },
+          "crit_e_arousal_sleep_conc": {
+            "n": 533,
+            "n_eff": 327.1,
+            "mean": 0.6765,
+            "se": 0.0697,
+            "ci_low": 0.5399,
+            "ci_high": 0.8131
+          },
+          "sleep_disturbance": {
+            "n": 533,
+            "n_eff": 327.1,
+            "mean": 0.4702,
+            "se": 0.0457,
+            "ci_low": 0.3805,
+            "ci_high": 0.5598
+          },
+          "dpq100_clean": {
+            "n": 533,
+            "n_eff": 327.1,
+            "mean": 0.1261,
+            "se": 0.021,
+            "ci_low": 0.0849,
+            "ci_high": 0.1673
+          },
+          "func_impairment_any": {
+            "n": 533,
+            "n_eff": 327.1,
+            "mean": 0.1119,
+            "se": 0.0175,
+            "ci_low": 0.0777,
+            "ci_high": 0.1461
+          },
+          "age": {
+            "n": 533,
+            "n_eff": 327.1,
+            "mean": 51.231,
+            "se": 0.753,
+            "ci_low": 49.7551,
+            "ci_high": 52.7069
+          },
+          "pir": {
+            "n": 533,
+            "n_eff": 327.1,
+            "mean": 3.589,
+            "se": 0.0912,
+            "ci_low": 3.4103,
+            "ci_high": 3.7677
+          },
+          "male": {
+            "n": 533,
+            "n_eff": 327.1,
+            "mean": 0.8359,
+            "se": 0.0205,
+            "ci_low": 0.7957,
+            "ci_high": 0.8761
+          }
+        }
+      },
+      "Former/Non-Working Mechanics": {
+        "n": 144,
+        "unweighted": {
+          "phq9_total": {
+            "n": 144,
+            "mean": 3.2847,
+            "se": 0.4127,
+            "ci_low": 2.4758,
+            "ci_high": 4.0936
+          },
+          "mod_severe_distress": {
+            "n": 144,
+            "mean": 0.1042,
+            "se": 0.0255,
+            "ci_low": 0.0541,
+            "ci_high": 0.1542
+          },
+          "crit_d_anhedonia_mood": {
+            "n": 144,
+            "mean": 0.7708,
+            "se": 0.1157,
+            "ci_low": 0.5442,
+            "ci_high": 0.9975
+          },
+          "anhedonia_score": {
+            "n": 144,
+            "mean": 0.4097,
+            "se": 0.0634,
+            "ci_low": 0.2854,
+            "ci_high": 0.534
+          },
+          "anhedonia_any": {
+            "n": 144,
+            "mean": 0.2847,
+            "se": 0.0377,
+            "ci_low": 0.2108,
+            "ci_high": 0.3587
+          },
+          "crit_e_arousal_sleep_conc": {
+            "n": 144,
+            "mean": 1.1736,
+            "se": 0.1644,
+            "ci_low": 0.8514,
+            "ci_high": 1.4959
+          },
+          "sleep_disturbance": {
+            "n": 144,
+            "mean": 0.6806,
+            "se": 0.0901,
+            "ci_low": 0.5039,
+            "ci_high": 0.8572
+          },
+          "dpq100_clean": {
+            "n": 144,
+            "mean": 0.3056,
+            "se": 0.0505,
+            "ci_low": 0.2065,
+            "ci_high": 0.4046
+          },
+          "func_impairment_any": {
+            "n": 144,
+            "mean": 0.2431,
+            "se": 0.0359,
+            "ci_low": 0.1728,
+            "ci_high": 0.3134
+          },
+          "age": {
+            "n": 144,
+            "mean": 67.4236,
+            "se": 1.0418,
+            "ci_low": 65.3816,
+            "ci_high": 69.4656
+          },
+          "pir": {
+            "n": 144,
+            "mean": 2.195,
+            "se": 0.1147,
+            "ci_low": 1.9701,
+            "ci_high": 2.4199
+          },
+          "male": {
+            "n": 144,
+            "mean": 0.9931,
+            "se": 0.0069,
+            "ci_low": 0.9794,
+            "ci_high": 1.0067
+          }
+        },
+        "weighted": {
+          "phq9_total": {
+            "n": 144,
+            "n_eff": 87.6,
+            "mean": 2.9282,
+            "se": 0.4495,
+            "ci_low": 2.0472,
+            "ci_high": 3.8091
+          },
+          "mod_severe_distress": {
+            "n": 144,
+            "n_eff": 87.6,
+            "mean": 0.0681,
+            "se": 0.0271,
+            "ci_low": 0.0151,
+            "ci_high": 0.1212
+          },
+          "crit_d_anhedonia_mood": {
+            "n": 144,
+            "n_eff": 87.6,
+            "mean": 0.6681,
+            "se": 0.1295,
+            "ci_low": 0.4142,
+            "ci_high": 0.922
+          },
+          "anhedonia_score": {
+            "n": 144,
+            "n_eff": 87.6,
+            "mean": 0.38,
+            "se": 0.0711,
+            "ci_low": 0.2407,
+            "ci_high": 0.5193
+          },
+          "anhedonia_any": {
+            "n": 144,
+            "n_eff": 87.6,
+            "mean": 0.3019,
+            "se": 0.0493,
+            "ci_low": 0.2052,
+            "ci_high": 0.3986
+          },
+          "crit_e_arousal_sleep_conc": {
+            "n": 144,
+            "n_eff": 87.6,
+            "mean": 1.0935,
+            "se": 0.188,
+            "ci_low": 0.7251,
+            "ci_high": 1.4619
+          },
+          "sleep_disturbance": {
+            "n": 144,
+            "n_eff": 87.6,
+            "mean": 0.6907,
+            "se": 0.1168,
+            "ci_low": 0.4617,
+            "ci_high": 0.9197
+          },
+          "dpq100_clean": {
+            "n": 144,
+            "n_eff": 87.6,
+            "mean": 0.3113,
+            "se": 0.0632,
+            "ci_low": 0.1874,
+            "ci_high": 0.4351
+          },
+          "func_impairment_any": {
+            "n": 144,
+            "n_eff": 87.6,
+            "mean": 0.2564,
+            "se": 0.0469,
+            "ci_low": 0.1645,
+            "ci_high": 0.3484
+          },
+          "age": {
+            "n": 144,
+            "n_eff": 87.6,
+            "mean": 64.9223,
+            "se": 1.4902,
+            "ci_low": 62.0016,
+            "ci_high": 67.8431
+          },
+          "pir": {
+            "n": 144,
+            "n_eff": 87.6,
+            "mean": 2.4948,
+            "se": 0.1553,
+            "ci_low": 2.1905,
+            "ci_high": 2.7992
+          },
+          "male": {
+            "n": 144,
+            "n_eff": 87.6,
+            "mean": 0.9974,
+            "se": 0.0055,
+            "ci_low": 0.9866,
+            "ci_high": 1.0082
+          }
+        }
+      },
+      "Former/Non-Working Other Blue-Collar": {
+        "n": 586,
+        "unweighted": {
+          "phq9_total": {
+            "n": 586,
+            "mean": 3.1092,
+            "se": 0.1971,
+            "ci_low": 2.723,
+            "ci_high": 3.4955
+          },
+          "mod_severe_distress": {
+            "n": 586,
+            "mean": 0.1007,
+            "se": 0.0124,
+            "ci_low": 0.0763,
+            "ci_high": 0.1251
+          },
+          "crit_d_anhedonia_mood": {
+            "n": 586,
+            "mean": 0.7167,
+            "se": 0.0565,
+            "ci_low": 0.606,
+            "ci_high": 0.8275
+          },
+          "anhedonia_score": {
+            "n": 586,
+            "mean": 0.3771,
+            "se": 0.0336,
+            "ci_low": 0.3112,
+            "ci_high": 0.443
+          },
+          "anhedonia_any": {
+            "n": 586,
+            "mean": 0.2167,
+            "se": 0.017,
+            "ci_low": 0.1833,
+            "ci_high": 0.2501
+          },
+          "crit_e_arousal_sleep_conc": {
+            "n": 586,
+            "mean": 1.0273,
+            "se": 0.0721,
+            "ci_low": 0.886,
+            "ci_high": 1.1686
+          },
+          "sleep_disturbance": {
+            "n": 586,
+            "mean": 0.6177,
+            "se": 0.0424,
+            "ci_low": 0.5346,
+            "ci_high": 0.7009
+          },
+          "dpq100_clean": {
+            "n": 586,
+            "mean": 0.2406,
+            "se": 0.0249,
+            "ci_low": 0.1917,
+            "ci_high": 0.2895
+          },
+          "func_impairment_any": {
+            "n": 586,
+            "mean": 0.1724,
+            "se": 0.0156,
+            "ci_low": 0.1417,
+            "ci_high": 0.203
+          },
+          "age": {
+            "n": 586,
+            "mean": 69.0546,
+            "se": 0.4705,
+            "ci_low": 68.1324,
+            "ci_high": 69.9768
+          },
+          "pir": {
+            "n": 586,
+            "mean": 2.0229,
+            "se": 0.057,
+            "ci_low": 1.9113,
+            "ci_high": 2.1346
+          },
+          "male": {
+            "n": 586,
+            "mean": 0.9915,
+            "se": 0.0038,
+            "ci_low": 0.984,
+            "ci_high": 0.9989
+          }
+        },
+        "weighted": {
+          "phq9_total": {
+            "n": 586,
+            "n_eff": 325.7,
+            "mean": 3.2694,
+            "se": 0.2855,
+            "ci_low": 2.7097,
+            "ci_high": 3.8291
+          },
+          "mod_severe_distress": {
+            "n": 586,
+            "n_eff": 325.7,
+            "mean": 0.1141,
+            "se": 0.0176,
+            "ci_low": 0.0795,
+            "ci_high": 0.1487
+          },
+          "crit_d_anhedonia_mood": {
+            "n": 586,
+            "n_eff": 325.7,
+            "mean": 0.7846,
+            "se": 0.081,
+            "ci_low": 0.6259,
+            "ci_high": 0.9433
+          },
+          "anhedonia_score": {
+            "n": 586,
+            "n_eff": 325.7,
+            "mean": 0.4153,
+            "se": 0.0478,
+            "ci_low": 0.3216,
+            "ci_high": 0.5091
+          },
+          "anhedonia_any": {
+            "n": 586,
+            "n_eff": 325.7,
+            "mean": 0.2312,
+            "se": 0.0234,
+            "ci_low": 0.1853,
+            "ci_high": 0.277
+          },
+          "crit_e_arousal_sleep_conc": {
+            "n": 586,
+            "n_eff": 325.7,
+            "mean": 1.0807,
+            "se": 0.1026,
+            "ci_low": 0.8797,
+            "ci_high": 1.2817
+          },
+          "sleep_disturbance": {
+            "n": 586,
+            "n_eff": 325.7,
+            "mean": 0.6261,
+            "se": 0.056,
+            "ci_low": 0.5164,
+            "ci_high": 0.7359
+          },
+          "dpq100_clean": {
+            "n": 586,
+            "n_eff": 325.7,
+            "mean": 0.2685,
+            "se": 0.0347,
+            "ci_low": 0.2005,
+            "ci_high": 0.3364
+          },
+          "func_impairment_any": {
+            "n": 586,
+            "n_eff": 325.7,
+            "mean": 0.1931,
+            "se": 0.0219,
+            "ci_low": 0.1502,
+            "ci_high": 0.236
+          },
+          "age": {
+            "n": 586,
+            "n_eff": 325.7,
+            "mean": 67.1944,
+            "se": 0.6808,
+            "ci_low": 65.8601,
+            "ci_high": 68.5287
+          },
+          "pir": {
+            "n": 586,
+            "n_eff": 325.7,
+            "mean": 2.3178,
+            "se": 0.0818,
+            "ci_low": 2.1574,
+            "ci_high": 2.4782
+          },
+          "male": {
+            "n": 586,
+            "n_eff": 325.7,
+            "mean": 0.9916,
+            "se": 0.0051,
+            "ci_low": 0.9817,
+            "ci_high": 1.0015
+          }
+        }
+      },
+      "Former/Non-Working White-Collar/Svc": {
+        "n": 701,
+        "unweighted": {
+          "phq9_total": {
+            "n": 701,
+            "mean": 2.5492,
+            "se": 0.1506,
+            "ci_low": 2.2541,
+            "ci_high": 2.8443
+          },
+          "mod_severe_distress": {
+            "n": 701,
+            "mean": 0.067,
+            "se": 0.0095,
+            "ci_low": 0.0485,
+            "ci_high": 0.0856
+          },
+          "crit_d_anhedonia_mood": {
+            "n": 701,
+            "mean": 0.5492,
+            "se": 0.0437,
+            "ci_low": 0.4635,
+            "ci_high": 0.6349
+          },
+          "anhedonia_score": {
+            "n": 701,
+            "mean": 0.3039,
+            "se": 0.0269,
+            "ci_low": 0.251,
+            "ci_high": 0.3567
+          },
+          "anhedonia_any": {
+            "n": 701,
+            "mean": 0.194,
+            "se": 0.0149,
+            "ci_low": 0.1647,
+            "ci_high": 0.2233
+          },
+          "crit_e_arousal_sleep_conc": {
+            "n": 701,
+            "mean": 0.8987,
+            "se": 0.0598,
+            "ci_low": 0.7815,
+            "ci_high": 1.0159
+          },
+          "sleep_disturbance": {
+            "n": 701,
+            "mean": 0.5278,
+            "se": 0.0353,
+            "ci_low": 0.4587,
+            "ci_high": 0.597
+          },
+          "dpq100_clean": {
+            "n": 700,
+            "mean": 0.1886,
+            "se": 0.0189,
+            "ci_low": 0.1515,
+            "ci_high": 0.2256
+          },
+          "func_impairment_any": {
+            "n": 700,
+            "mean": 0.15,
+            "se": 0.0135,
+            "ci_low": 0.1235,
+            "ci_high": 0.1765
+          },
+          "age": {
+            "n": 701,
+            "mean": 71.1213,
+            "se": 0.4392,
+            "ci_low": 70.2604,
+            "ci_high": 71.9822
+          },
+          "pir": {
+            "n": 701,
+            "mean": 2.8272,
+            "se": 0.062,
+            "ci_low": 2.7057,
+            "ci_high": 2.9486
+          },
+          "male": {
+            "n": 701,
+            "mean": 0.9272,
+            "se": 0.0098,
+            "ci_low": 0.908,
+            "ci_high": 0.9465
+          }
+        },
+        "weighted": {
+          "phq9_total": {
+            "n": 701,
+            "n_eff": 445.3,
+            "mean": 2.602,
+            "se": 0.1881,
+            "ci_low": 2.2332,
+            "ci_high": 2.9707
+          },
+          "mod_severe_distress": {
+            "n": 701,
+            "n_eff": 445.3,
+            "mean": 0.0643,
+            "se": 0.0116,
+            "ci_low": 0.0415,
+            "ci_high": 0.0871
+          },
+          "crit_d_anhedonia_mood": {
+            "n": 701,
+            "n_eff": 445.3,
+            "mean": 0.5351,
+            "se": 0.0538,
+            "ci_low": 0.4296,
+            "ci_high": 0.6407
+          },
+          "anhedonia_score": {
+            "n": 701,
+            "n_eff": 445.3,
+            "mean": 0.3078,
+            "se": 0.0337,
+            "ci_low": 0.2418,
+            "ci_high": 0.3737
+          },
+          "anhedonia_any": {
+            "n": 701,
+            "n_eff": 445.3,
+            "mean": 0.1999,
+            "se": 0.019,
+            "ci_low": 0.1628,
+            "ci_high": 0.2371
+          },
+          "crit_e_arousal_sleep_conc": {
+            "n": 701,
+            "n_eff": 445.3,
+            "mean": 0.9299,
+            "se": 0.0765,
+            "ci_low": 0.7799,
+            "ci_high": 1.0798
+          },
+          "sleep_disturbance": {
+            "n": 701,
+            "n_eff": 445.3,
+            "mean": 0.5437,
+            "se": 0.0444,
+            "ci_low": 0.4566,
+            "ci_high": 0.6307
+          },
+          "dpq100_clean": {
+            "n": 700,
+            "n_eff": 444.7,
+            "mean": 0.2009,
+            "se": 0.0248,
+            "ci_low": 0.1522,
+            "ci_high": 0.2496
+          },
+          "func_impairment_any": {
+            "n": 700,
+            "n_eff": 444.7,
+            "mean": 0.1554,
+            "se": 0.0172,
+            "ci_low": 0.1217,
+            "ci_high": 0.1891
+          },
+          "age": {
+            "n": 701,
+            "n_eff": 445.3,
+            "mean": 69.8828,
+            "se": 0.5487,
+            "ci_low": 68.8075,
+            "ci_high": 70.9582
+          },
+          "pir": {
+            "n": 701,
+            "n_eff": 445.3,
+            "mean": 3.102,
+            "se": 0.0765,
+            "ci_low": 2.9521,
+            "ci_high": 3.2519
+          },
+          "male": {
+            "n": 701,
+            "n_eff": 445.3,
+            "mean": 0.8939,
+            "se": 0.0146,
+            "ci_low": 0.8653,
+            "ci_high": 0.9226
+          }
+        }
+      },
+      "All Career Mechanics (Active + Former)": {
+        "n": 227,
+        "unweighted": {
+          "phq9_total": {
+            "n": 227,
+            "mean": 2.9427,
+            "se": 0.298,
+            "ci_low": 2.3586,
+            "ci_high": 3.5268
+          },
+          "mod_severe_distress": {
+            "n": 227,
+            "mean": 0.0837,
+            "se": 0.0184,
+            "ci_low": 0.0476,
+            "ci_high": 0.1198
+          },
+          "crit_d_anhedonia_mood": {
+            "n": 227,
+            "mean": 0.6388,
+            "se": 0.0829,
+            "ci_low": 0.4763,
+            "ci_high": 0.8012
+          },
+          "anhedonia_score": {
+            "n": 227,
+            "mean": 0.3436,
+            "se": 0.0474,
+            "ci_low": 0.2507,
+            "ci_high": 0.4365
+          },
+          "anhedonia_any": {
+            "n": 227,
+            "mean": 0.2379,
+            "se": 0.0283,
+            "ci_low": 0.1824,
+            "ci_high": 0.2934
+          },
+          "crit_e_arousal_sleep_conc": {
+            "n": 227,
+            "mean": 1.0749,
+            "se": 0.1198,
+            "ci_low": 0.8402,
+            "ci_high": 1.3096
+          },
+          "sleep_disturbance": {
+            "n": 227,
+            "mean": 0.652,
+            "se": 0.0686,
+            "ci_low": 0.5175,
+            "ci_high": 0.7865
+          },
+          "dpq100_clean": {
+            "n": 227,
+            "mean": 0.2467,
+            "se": 0.0365,
+            "ci_low": 0.1752,
+            "ci_high": 0.3182
+          },
+          "func_impairment_any": {
+            "n": 227,
+            "mean": 0.1982,
+            "se": 0.0265,
+            "ci_low": 0.1463,
+            "ci_high": 0.2502
+          },
+          "age": {
+            "n": 227,
+            "mean": 61.4758,
+            "se": 0.991,
+            "ci_low": 59.5335,
+            "ci_high": 63.4181
+          },
+          "pir": {
+            "n": 227,
+            "mean": 2.5361,
+            "se": 0.1048,
+            "ci_low": 2.3308,
+            "ci_high": 2.7414
+          },
+          "male": {
+            "n": 227,
+            "mean": 0.978,
+            "se": 0.0098,
+            "ci_low": 0.9588,
+            "ci_high": 0.9971
+          }
+        },
+        "weighted": {
+          "phq9_total": {
+            "n": 227,
+            "n_eff": 137.8,
+            "mean": 2.4913,
+            "se": 0.3169,
+            "ci_low": 1.8702,
+            "ci_high": 3.1124
+          },
+          "mod_severe_distress": {
+            "n": 227,
+            "n_eff": 137.8,
+            "mean": 0.0464,
+            "se": 0.018,
+            "ci_low": 0.0111,
+            "ci_high": 0.0816
+          },
+          "crit_d_anhedonia_mood": {
+            "n": 227,
+            "n_eff": 137.8,
+            "mean": 0.5226,
+            "se": 0.0889,
+            "ci_low": 0.3483,
+            "ci_high": 0.6969
+          },
+          "anhedonia_score": {
+            "n": 227,
+            "n_eff": 137.8,
+            "mean": 0.2877,
+            "se": 0.051,
+            "ci_low": 0.1877,
+            "ci_high": 0.3877
+          },
+          "anhedonia_any": {
+            "n": 227,
+            "n_eff": 137.8,
+            "mean": 0.2299,
+            "se": 0.036,
+            "ci_low": 0.1594,
+            "ci_high": 0.3005
+          },
+          "crit_e_arousal_sleep_conc": {
+            "n": 227,
+            "n_eff": 137.8,
+            "mean": 0.9536,
+            "se": 0.1346,
+            "ci_low": 0.6897,
+            "ci_high": 1.2175
+          },
+          "sleep_disturbance": {
+            "n": 227,
+            "n_eff": 137.8,
+            "mean": 0.6117,
+            "se": 0.0842,
+            "ci_low": 0.4467,
+            "ci_high": 0.7766
+          },
+          "dpq100_clean": {
+            "n": 227,
+            "n_eff": 137.8,
+            "mean": 0.2181,
+            "se": 0.0428,
+            "ci_low": 0.1343,
+            "ci_high": 0.302
+          },
+          "func_impairment_any": {
+            "n": 227,
+            "n_eff": 137.8,
+            "mean": 0.1838,
+            "se": 0.0331,
+            "ci_low": 0.1189,
+            "ci_high": 0.2487
+          },
+          "age": {
+            "n": 227,
+            "n_eff": 137.8,
+            "mean": 57.312,
+            "se": 1.3312,
+            "ci_low": 54.7028,
+            "ci_high": 59.9213
+          },
+          "pir": {
+            "n": 227,
+            "n_eff": 137.8,
+            "mean": 3.0162,
+            "se": 0.1334,
+            "ci_low": 2.7547,
+            "ci_high": 3.2777
+          },
+          "male": {
+            "n": 227,
+            "n_eff": 137.8,
+            "mean": 0.9663,
+            "se": 0.0154,
+            "ci_low": 0.9361,
+            "ci_high": 0.9966
+          }
+        }
+      },
+      "All Employed Veterans (Codes 1-22)": {
+        "n": 939,
+        "unweighted": {
+          "phq9_total": {
+            "n": 939,
+            "mean": 1.9606,
+            "se": 0.1064,
+            "ci_low": 1.752,
+            "ci_high": 2.1691
+          },
+          "mod_severe_distress": {
+            "n": 939,
+            "mean": 0.0405,
+            "se": 0.0064,
+            "ci_low": 0.0279,
+            "ci_high": 0.0531
+          },
+          "crit_d_anhedonia_mood": {
+            "n": 939,
+            "mean": 0.4111,
+            "se": 0.0309,
+            "ci_low": 0.3504,
+            "ci_high": 0.4717
+          },
+          "anhedonia_score": {
+            "n": 939,
+            "mean": 0.2066,
+            "se": 0.0181,
+            "ci_low": 0.171,
+            "ci_high": 0.2422
+          },
+          "anhedonia_any": {
+            "n": 939,
+            "mean": 0.1523,
+            "se": 0.0117,
+            "ci_low": 0.1293,
+            "ci_high": 0.1753
+          },
+          "crit_e_arousal_sleep_conc": {
+            "n": 939,
+            "mean": 0.6656,
+            "se": 0.0416,
+            "ci_low": 0.584,
+            "ci_high": 0.7472
+          },
+          "sleep_disturbance": {
+            "n": 939,
+            "mean": 0.4441,
+            "se": 0.0264,
+            "ci_low": 0.3924,
+            "ci_high": 0.4957
+          },
+          "dpq100_clean": {
+            "n": 939,
+            "mean": 0.1321,
+            "se": 0.0133,
+            "ci_low": 0.106,
+            "ci_high": 0.1581
+          },
+          "func_impairment_any": {
+            "n": 939,
+            "mean": 0.1108,
+            "se": 0.0102,
+            "ci_low": 0.0907,
+            "ci_high": 0.1308
+          },
+          "age": {
+            "n": 939,
+            "mean": 51.9936,
+            "se": 0.4661,
+            "ci_low": 51.08,
+            "ci_high": 52.9072
+          },
+          "pir": {
+            "n": 939,
+            "mean": 3.1421,
+            "se": 0.056,
+            "ci_low": 3.0324,
+            "ci_high": 3.2518
+          },
+          "male": {
+            "n": 939,
+            "mean": 0.901,
+            "se": 0.0098,
+            "ci_low": 0.8818,
+            "ci_high": 0.9201
+          }
+        },
+        "weighted": {
+          "phq9_total": {
+            "n": 939,
+            "n_eff": 568.0,
+            "mean": 1.9997,
+            "se": 0.1368,
+            "ci_low": 1.7317,
+            "ci_high": 2.2678
+          },
+          "mod_severe_distress": {
+            "n": 939,
+            "n_eff": 568.0,
+            "mean": 0.0353,
+            "se": 0.0077,
+            "ci_low": 0.0201,
+            "ci_high": 0.0505
+          },
+          "crit_d_anhedonia_mood": {
+            "n": 939,
+            "n_eff": 568.0,
+            "mean": 0.3826,
+            "se": 0.0388,
+            "ci_low": 0.3066,
+            "ci_high": 0.4586
+          },
+          "anhedonia_score": {
+            "n": 939,
+            "n_eff": 568.0,
+            "mean": 0.1806,
+            "se": 0.0215,
+            "ci_low": 0.1385,
+            "ci_high": 0.2227
+          },
+          "anhedonia_any": {
+            "n": 939,
+            "n_eff": 568.0,
+            "mean": 0.1388,
+            "se": 0.0145,
+            "ci_low": 0.1103,
+            "ci_high": 0.1672
+          },
+          "crit_e_arousal_sleep_conc": {
+            "n": 939,
+            "n_eff": 568.0,
+            "mean": 0.7022,
+            "se": 0.0544,
+            "ci_low": 0.5956,
+            "ci_high": 0.8089
+          },
+          "sleep_disturbance": {
+            "n": 939,
+            "n_eff": 568.0,
+            "mean": 0.4785,
+            "se": 0.0352,
+            "ci_low": 0.4096,
+            "ci_high": 0.5474
+          },
+          "dpq100_clean": {
+            "n": 939,
+            "n_eff": 568.0,
+            "mean": 0.1348,
+            "se": 0.0166,
+            "ci_low": 0.1023,
+            "ci_high": 0.1673
+          },
+          "func_impairment_any": {
+            "n": 939,
+            "n_eff": 568.0,
+            "mean": 0.1175,
+            "se": 0.0135,
+            "ci_low": 0.091,
+            "ci_high": 0.144
+          },
+          "age": {
+            "n": 939,
+            "n_eff": 568.0,
+            "mean": 50.296,
+            "se": 0.5717,
+            "ci_low": 49.1754,
+            "ci_high": 51.4166
+          },
+          "pir": {
+            "n": 939,
+            "n_eff": 568.0,
+            "mean": 3.4087,
+            "se": 0.0693,
+            "ci_low": 3.2729,
+            "ci_high": 3.5445
+          },
+          "male": {
+            "n": 939,
+            "n_eff": 568.0,
+            "mean": 0.887,
+            "se": 0.0133,
+            "ci_low": 0.8609,
+            "ci_high": 0.913
+          }
+        }
+      },
+      "All Non-Working Veterans (Codes 1-22)": {
+        "n": 1489,
+        "unweighted": {
+          "phq9_total": {
+            "n": 1489,
+            "mean": 2.8435,
+            "se": 0.1138,
+            "ci_low": 2.6205,
+            "ci_high": 3.0666
+          },
+          "mod_severe_distress": {
+            "n": 1489,
+            "mean": 0.0826,
+            "se": 0.0071,
+            "ci_low": 0.0686,
+            "ci_high": 0.0966
+          },
+          "crit_d_anhedonia_mood": {
+            "n": 1489,
+            "mean": 0.642,
+            "se": 0.0329,
+            "ci_low": 0.5776,
+            "ci_high": 0.7065
+          },
+          "anhedonia_score": {
+            "n": 1489,
+            "mean": 0.3452,
+            "se": 0.0197,
+            "ci_low": 0.3067,
+            "ci_high": 0.3837
+          },
+          "anhedonia_any": {
+            "n": 1489,
+            "mean": 0.2136,
+            "se": 0.0106,
+            "ci_low": 0.1927,
+            "ci_high": 0.2344
+          },
+          "crit_e_arousal_sleep_conc": {
+            "n": 1489,
+            "mean": 0.9799,
+            "se": 0.0436,
+            "ci_low": 0.8943,
+            "ci_high": 1.0654
+          },
+          "sleep_disturbance": {
+            "n": 1489,
+            "mean": 0.5856,
+            "se": 0.0256,
+            "ci_low": 0.5354,
+            "ci_high": 0.6359
+          },
+          "dpq100_clean": {
+            "n": 1488,
+            "mean": 0.2292,
+            "se": 0.0148,
+            "ci_low": 0.2002,
+            "ci_high": 0.2582
+          },
+          "func_impairment_any": {
+            "n": 1488,
+            "mean": 0.1714,
+            "se": 0.0098,
+            "ci_low": 0.1522,
+            "ci_high": 0.1905
+          },
+          "age": {
+            "n": 1489,
+            "mean": 69.6642,
+            "se": 0.3055,
+            "ci_low": 69.0653,
+            "ci_high": 70.2631
+          },
+          "pir": {
+            "n": 1489,
+            "mean": 2.4621,
+            "se": 0.0406,
+            "ci_low": 2.3826,
+            "ci_high": 2.5417
+          },
+          "male": {
+            "n": 1489,
+            "mean": 0.9617,
+            "se": 0.005,
+            "ci_low": 0.952,
+            "ci_high": 0.9715
+          }
+        },
+        "weighted": {
+          "phq9_total": {
+            "n": 1489,
+            "n_eff": 887.8,
+            "mean": 2.8644,
+            "se": 0.148,
+            "ci_low": 2.5743,
+            "ci_high": 3.1545
+          },
+          "mod_severe_distress": {
+            "n": 1489,
+            "n_eff": 887.8,
+            "mean": 0.08,
+            "se": 0.0091,
+            "ci_low": 0.0621,
+            "ci_high": 0.0978
+          },
+          "crit_d_anhedonia_mood": {
+            "n": 1489,
+            "n_eff": 887.8,
+            "mean": 0.6408,
+            "se": 0.0425,
+            "ci_low": 0.5574,
+            "ci_high": 0.7241
+          },
+          "anhedonia_score": {
+            "n": 1489,
+            "n_eff": 887.8,
+            "mean": 0.3525,
+            "se": 0.0256,
+            "ci_low": 0.3023,
+            "ci_high": 0.4027
+          },
+          "anhedonia_any": {
+            "n": 1489,
+            "n_eff": 887.8,
+            "mean": 0.2207,
+            "se": 0.0139,
+            "ci_low": 0.1934,
+            "ci_high": 0.248
+          },
+          "crit_e_arousal_sleep_conc": {
+            "n": 1489,
+            "n_eff": 887.8,
+            "mean": 0.9998,
+            "se": 0.0571,
+            "ci_low": 0.8879,
+            "ci_high": 1.1117
+          },
+          "sleep_disturbance": {
+            "n": 1489,
+            "n_eff": 887.8,
+            "mean": 0.5938,
+            "se": 0.0328,
+            "ci_low": 0.5295,
+            "ci_high": 0.6581
+          },
+          "dpq100_clean": {
+            "n": 1488,
+            "n_eff": 887.3,
+            "mean": 0.2468,
+            "se": 0.0197,
+            "ci_low": 0.2082,
+            "ci_high": 0.2854
+          },
+          "func_impairment_any": {
+            "n": 1488,
+            "n_eff": 887.3,
+            "mean": 0.1835,
+            "se": 0.013,
+            "ci_low": 0.158,
+            "ci_high": 0.209
+          },
+          "age": {
+            "n": 1489,
+            "n_eff": 887.8,
+            "mean": 68.0328,
+            "se": 0.417,
+            "ci_low": 67.2154,
+            "ci_high": 68.8501
+          },
+          "pir": {
+            "n": 1489,
+            "n_eff": 887.8,
+            "mean": 2.7706,
+            "se": 0.0533,
+            "ci_low": 2.6661,
+            "ci_high": 2.8751
+          },
+          "male": {
+            "n": 1489,
+            "n_eff": 887.8,
+            "mean": 0.9436,
+            "se": 0.0077,
+            "ci_low": 0.9285,
+            "ci_high": 0.9588
+          }
+        }
+      }
+    },
+    "pairwise_tests": {
+      "phq9_total": {
+        "active_mech_vs_former_mech": {
+          "n1": 58,
+          "n2": 144,
+          "mean1": 2.3621,
+          "mean2": 3.2847,
+          "diff": -0.9227,
+          "se": 0.6296,
+          "t": -1.4655,
+          "df": 142.91,
+          "p": 0.144993
+        },
+        "active_mech_vs_active_other_blue_collar": {
+          "n1": 58,
+          "n2": 297,
+          "mean1": 2.3621,
+          "mean2": 1.9798,
+          "diff": 0.3823,
+          "se": 0.5156,
+          "t": 0.7414,
+          "df": 78.34,
+          "p": 0.460639
+        },
+        "active_mech_vs_all_other_employed_vets": {
+          "n1": 58,
+          "n2": 881,
+          "mean1": 2.3621,
+          "mean2": 1.9342,
+          "diff": 0.4279,
+          "se": 0.4878,
+          "t": 0.8772,
+          "df": 63.14,
+          "p": 0.383707
+        }
+      },
+      "crit_d_anhedonia_mood": {
+        "active_mech_vs_former_mech": {
+          "n1": 58,
+          "n2": 144,
+          "mean1": 0.3448,
+          "mean2": 0.7708,
+          "diff": -0.426,
+          "se": 0.1509,
+          "t": -2.8223,
+          "df": 185.13,
+          "p": 0.00529
+        },
+        "active_mech_vs_active_other_blue_collar": {
+          "n1": 58,
+          "n2": 297,
+          "mean1": 0.3448,
+          "mean2": 0.468,
+          "diff": -0.1232,
+          "se": 0.1131,
+          "t": -1.0889,
+          "df": 102.89,
+          "p": 0.278727
+        },
+        "active_mech_vs_all_other_employed_vets": {
+          "n1": 58,
+          "n2": 881,
+          "mean1": 0.3448,
+          "mean2": 0.4154,
+          "diff": -0.0706,
+          "se": 0.1023,
+          "t": -0.6905,
+          "df": 70.34,
+          "p": 0.492125
+        }
+      },
+      "anhedonia_score": {
+        "active_mech_vs_former_mech": {
+          "n1": 58,
+          "n2": 144,
+          "mean1": 0.1552,
+          "mean2": 0.4097,
+          "diff": -0.2545,
+          "se": 0.0832,
+          "t": -3.0584,
+          "df": 183.73,
+          "p": 0.002558
+        },
+        "active_mech_vs_active_other_blue_collar": {
+          "n1": 58,
+          "n2": 297,
+          "mean1": 0.1552,
+          "mean2": 0.2357,
+          "diff": -0.0805,
+          "se": 0.0642,
+          "t": -1.2533,
+          "df": 111.29,
+          "p": 0.21274
+        },
+        "active_mech_vs_all_other_employed_vets": {
+          "n1": 58,
+          "n2": 881,
+          "mean1": 0.1552,
+          "mean2": 0.21,
+          "diff": -0.0548,
+          "se": 0.0572,
+          "t": -0.9592,
+          "df": 71.99,
+          "p": 0.340693
+        }
+      },
+      "crit_e_arousal_sleep_conc": {
+        "active_mech_vs_former_mech": {
+          "n1": 58,
+          "n2": 144,
+          "mean1": 0.9828,
+          "mean2": 1.1736,
+          "diff": -0.1909,
+          "se": 0.2651,
+          "t": -0.7199,
+          "df": 130.24,
+          "p": 0.472874
+        },
+        "active_mech_vs_active_other_blue_collar": {
+          "n1": 58,
+          "n2": 297,
+          "mean1": 0.9828,
+          "mean2": 0.6902,
+          "diff": 0.2925,
+          "se": 0.2226,
+          "t": 1.3142,
+          "df": 74.5,
+          "p": 0.192815
+        },
+        "active_mech_vs_all_other_employed_vets": {
+          "n1": 58,
+          "n2": 881,
+          "mean1": 0.9828,
+          "mean2": 0.6447,
+          "diff": 0.338,
+          "se": 0.2122,
+          "t": 1.5931,
+          "df": 61.77,
+          "p": 0.116244
+        }
+      },
+      "dpq100_clean": {
+        "active_mech_vs_former_mech": {
+          "n1": 58,
+          "n2": 144,
+          "mean1": 0.1379,
+          "mean2": 0.3056,
+          "diff": -0.1676,
+          "se": 0.0724,
+          "t": -2.3149,
+          "df": 159.28,
+          "p": 0.021894
+        },
+        "active_mech_vs_active_other_blue_collar": {
+          "n1": 58,
+          "n2": 297,
+          "mean1": 0.1379,
+          "mean2": 0.1313,
+          "diff": 0.0066,
+          "se": 0.0573,
+          "t": 0.1155,
+          "df": 83.96,
+          "p": 0.908298
+        },
+        "active_mech_vs_all_other_employed_vets": {
+          "n1": 58,
+          "n2": 881,
+          "mean1": 0.1379,
+          "mean2": 0.1317,
+          "diff": 0.0063,
+          "se": 0.0537,
+          "t": 0.1167,
+          "df": 65.28,
+          "p": 0.907465
+        }
+      },
+      "mod_severe_distress": {
+        "active_mech_vs_former_mech": {
+          "n1": 58,
+          "n2": 144,
+          "mean1": 0.0345,
+          "mean2": 0.1042,
+          "diff": -0.0697,
+          "se": 0.0352,
+          "t": -1.9816,
+          "df": 170.62,
+          "p": 0.049135
+        },
+        "active_mech_vs_active_other_blue_collar": {
+          "n1": 58,
+          "n2": 297,
+          "mean1": 0.0345,
+          "mean2": 0.0404,
+          "diff": -0.0059,
+          "se": 0.0267,
+          "t": -0.2214,
+          "df": 84.61,
+          "p": 0.825291
+        },
+        "active_mech_vs_all_other_employed_vets": {
+          "n1": 58,
+          "n2": 881,
+          "mean1": 0.0345,
+          "mean2": 0.0409,
+          "diff": -0.0064,
+          "se": 0.0251,
+          "t": -0.2545,
+          "df": 66.0,
+          "p": 0.799934
+        }
+      },
+      "func_impairment_any": {
+        "active_mech_vs_former_mech": {
+          "n1": 58,
+          "n2": 144,
+          "mean1": 0.1207,
+          "mean2": 0.2431,
+          "diff": -0.1224,
+          "se": 0.0561,
+          "t": -2.1808,
+          "df": 136.93,
+          "p": 0.030906
+        },
+        "active_mech_vs_active_other_blue_collar": {
+          "n1": 58,
+          "n2": 297,
+          "mean1": 0.1207,
+          "mean2": 0.1044,
+          "diff": 0.0163,
+          "se": 0.0467,
+          "t": 0.3496,
+          "df": 77.55,
+          "p": 0.727612
+        },
+        "active_mech_vs_all_other_employed_vets": {
+          "n1": 58,
+          "n2": 881,
+          "mean1": 0.1207,
+          "mean2": 0.1101,
+          "diff": 0.0106,
+          "se": 0.0444,
+          "t": 0.2383,
+          "df": 64.01,
+          "p": 0.812372
+        }
+      }
+    },
+    "model1_all_veterans_active_vs_former": {
+      "unweighted": {
+        "phq9_total": {
+          "n": 2369,
+          "df": 2361,
+          "r2": 0.06641,
+          "terms": {
+            "Intercept": {
+              "beta": 8.33357,
+              "se": 0.66237,
+              "t": 12.5815,
+              "p": 0.0,
+              "ci_low": 7.03533,
+              "ci_high": 9.63181
+            },
+            "active_mechanic": {
+              "beta": 0.29981,
+              "se": 0.55202,
+              "t": 0.5431,
+              "p": 0.587097,
+              "ci_low": -0.78215,
+              "ci_high": 1.38177
+            },
+            "former_mechanic": {
+              "beta": 0.22623,
+              "se": 0.42834,
+              "t": 0.5282,
+              "p": 0.597444,
+              "ci_low": -0.61332,
+              "ci_high": 1.06577
+            },
+            "currently_working": {
+              "beta": -1.73249,
+              "se": 0.22241,
+              "t": -7.7896,
+              "p": 0.0,
+              "ci_low": -2.16842,
+              "ci_high": -1.29657
+            },
+            "age": {
+              "beta": -0.05918,
+              "se": 0.00755,
+              "t": -7.8407,
+              "p": 0.0,
+              "ci_low": -0.07398,
+              "ci_high": -0.04439
+            },
+            "male": {
+              "beta": -0.84418,
+              "se": 0.40284,
+              "t": -2.0956,
+              "p": 0.036227,
+              "ci_low": -1.63375,
+              "ci_high": -0.05461
+            },
+            "pir": {
+              "beta": -0.24143,
+              "se": 0.0479,
+              "t": -5.0409,
+              "p": 0.0,
+              "ci_low": -0.33531,
+              "ci_high": -0.14756
+            },
+            "career_gross_physical_labor_z": {
+              "beta": 0.07987,
+              "se": 0.08436,
+              "t": 0.9467,
+              "p": 0.343887,
+              "ci_low": -0.08548,
+              "ci_high": 0.24521
+            }
+          }
+        },
+        "crit_d_anhedonia_mood": {
+          "n": 2369,
+          "df": 2361,
+          "r2": 0.0469,
+          "terms": {
+            "Intercept": {
+              "beta": 1.9112,
+              "se": 0.19173,
+              "t": 9.9682,
+              "p": 0.0,
+              "ci_low": 1.53541,
+              "ci_high": 2.28699
+            },
+            "active_mechanic": {
+              "beta": -0.10979,
+              "se": 0.11759,
+              "t": -0.9336,
+              "p": 0.350598,
+              "ci_low": -0.34027,
+              "ci_high": 0.1207
+            },
+            "former_mechanic": {
+              "beta": 0.06027,
+              "se": 0.12079,
+              "t": 0.499,
+              "p": 0.617853,
+              "ci_low": -0.17649,
+              "ci_high": 0.29703
+            },
+            "currently_working": {
+              "beta": -0.39342,
+              "se": 0.06485,
+              "t": -6.0671,
+              "p": 0.0,
+              "ci_low": -0.52052,
+              "ci_high": -0.26633
+            },
+            "age": {
+              "beta": -0.01229,
+              "se": 0.00208,
+              "t": -5.9036,
+              "p": 0.0,
+              "ci_low": -0.01637,
+              "ci_high": -0.00821
+            },
+            "male": {
+              "beta": -0.2854,
+              "se": 0.12625,
+              "t": -2.2605,
+              "p": 0.023878,
+              "ci_low": -0.53285,
+              "ci_high": -0.03794
+            },
+            "pir": {
+              "beta": -0.06266,
+              "se": 0.01397,
+              "t": -4.486,
+              "p": 8e-06,
+              "ci_low": -0.09004,
+              "ci_high": -0.03528
+            },
+            "career_gross_physical_labor_z": {
+              "beta": 0.04705,
+              "se": 0.0254,
+              "t": 1.8529,
+              "p": 0.064026,
+              "ci_low": -0.00272,
+              "ci_high": 0.09683
+            }
+          }
+        },
+        "crit_e_arousal_sleep_conc": {
+          "n": 2369,
+          "df": 2361,
+          "r2": 0.0544,
+          "terms": {
+            "Intercept": {
+              "beta": 2.80363,
+              "se": 0.24489,
+              "t": 11.4487,
+              "p": 0.0,
+              "ci_low": 2.32365,
+              "ci_high": 3.2836
+            },
+            "active_mechanic": {
+              "beta": 0.26733,
+              "se": 0.23314,
+              "t": 1.1467,
+              "p": 0.251633,
+              "ci_low": -0.18962,
+              "ci_high": 0.72428
+            },
+            "former_mechanic": {
+              "beta": 0.12473,
+              "se": 0.17171,
+              "t": 0.7264,
+              "p": 0.467685,
+              "ci_low": -0.21183,
+              "ci_high": 0.46128
+            },
+            "currently_working": {
+              "beta": -0.65585,
+              "se": 0.0848,
+              "t": -7.734,
+              "p": 0.0,
+              "ci_low": -0.82206,
+              "ci_high": -0.48964
+            },
+            "age": {
+              "beta": -0.02249,
+              "se": 0.00296,
+              "t": -7.5965,
+              "p": 0.0,
+              "ci_low": -0.02829,
+              "ci_high": -0.01669
+            },
+            "male": {
+              "beta": -0.12007,
+              "se": 0.13833,
+              "t": -0.868,
+              "p": 0.385482,
+              "ci_low": -0.3912,
+              "ci_high": 0.15106
+            },
+            "pir": {
+              "beta": -0.06422,
+              "se": 0.01895,
+              "t": -3.3894,
+              "p": 0.000712,
+              "ci_low": -0.10135,
+              "ci_high": -0.02708
+            },
+            "career_gross_physical_labor_z": {
+              "beta": 0.02088,
+              "se": 0.03301,
+              "t": 0.6326,
+              "p": 0.527084,
+              "ci_low": -0.04382,
+              "ci_high": 0.08559
+            }
+          }
+        },
+        "mod_severe_distress": {
+          "n": 2369,
+          "df": 2361,
+          "r2": 0.04737,
+          "terms": {
+            "Intercept": {
+              "beta": 0.37932,
+              "se": 0.04703,
+              "t": 8.0652,
+              "p": 0.0,
+              "ci_low": 0.28714,
+              "ci_high": 0.4715
+            },
+            "active_mechanic": {
+              "beta": -0.01319,
+              "se": 0.02884,
+              "t": -0.4572,
+              "p": 0.647584,
+              "ci_low": -0.06972,
+              "ci_high": 0.04335
+            },
+            "former_mechanic": {
+              "beta": 0.0101,
+              "se": 0.02718,
+              "t": 0.3714,
+              "p": 0.710384,
+              "ci_low": -0.04318,
+              "ci_high": 0.06337
+            },
+            "currently_working": {
+              "beta": -0.08314,
+              "se": 0.01448,
+              "t": -5.74,
+              "p": 0.0,
+              "ci_low": -0.11153,
+              "ci_high": -0.05475
+            },
+            "age": {
+              "beta": -0.00284,
+              "se": 0.00048,
+              "t": -5.8637,
+              "p": 0.0,
+              "ci_low": -0.00379,
+              "ci_high": -0.00189
+            },
+            "male": {
+              "beta": -0.07085,
+              "se": 0.02995,
+              "t": -2.3659,
+              "p": 0.018064,
+              "ci_low": -0.12954,
+              "ci_high": -0.01216
+            },
+            "pir": {
+              "beta": -0.01333,
+              "se": 0.00289,
+              "t": -4.6048,
+              "p": 4e-06,
+              "ci_low": -0.019,
+              "ci_high": -0.00766
+            },
+            "career_gross_physical_labor_z": {
+              "beta": 0.00571,
+              "se": 0.00519,
+              "t": 1.1,
+              "p": 0.271425,
+              "ci_low": -0.00446,
+              "ci_high": 0.01589
+            }
+          }
+        },
+        "func_impairment_any": {
+          "n": 2368,
+          "df": 2360,
+          "r2": 0.05299,
+          "terms": {
+            "Intercept": {
+              "beta": 0.59337,
+              "se": 0.05609,
+              "t": 10.578,
+              "p": 0.0,
+              "ci_low": 0.48342,
+              "ci_high": 0.70331
+            },
+            "active_mechanic": {
+              "beta": 0.00254,
+              "se": 0.05083,
+              "t": 0.05,
+              "p": 0.960166,
+              "ci_low": -0.0971,
+              "ci_high": 0.10217
+            },
+            "former_mechanic": {
+              "beta": 0.06447,
+              "se": 0.0365,
+              "t": 1.7664,
+              "p": 0.077452,
+              "ci_low": -0.00706,
+              "ci_high": 0.136
+            },
+            "currently_working": {
+              "beta": -0.12901,
+              "se": 0.01947,
+              "t": -6.626,
+              "p": 0.0,
+              "ci_low": -0.16717,
+              "ci_high": -0.09085
+            },
+            "age": {
+              "beta": -0.00529,
+              "se": 0.00066,
+              "t": -8.0185,
+              "p": 0.0,
+              "ci_low": -0.00658,
+              "ci_high": -0.004
+            },
+            "male": {
+              "beta": -0.01632,
+              "se": 0.0343,
+              "t": -0.4759,
+              "p": 0.634222,
+              "ci_low": -0.08356,
+              "ci_high": 0.05091
+            },
+            "pir": {
+              "beta": -0.01765,
+              "se": 0.00449,
+              "t": -3.934,
+              "p": 8.6e-05,
+              "ci_low": -0.02644,
+              "ci_high": -0.00885
+            },
+            "career_gross_physical_labor_z": {
+              "beta": -0.00319,
+              "se": 0.00788,
+              "t": -0.4052,
+              "p": 0.685346,
+              "ci_low": -0.01864,
+              "ci_high": 0.01225
+            }
+          }
+        }
+      },
+      "weighted": {
+        "phq9_total": {
+          "n": 2369,
+          "df": 2361,
+          "r2": 0.04831,
+          "terms": {
+            "Intercept": {
+              "beta": 7.2829,
+              "se": 0.76875,
+              "t": 9.4737,
+              "p": 0.0,
+              "ci_low": 5.77616,
+              "ci_high": 8.78965
+            },
+            "active_mechanic": {
+              "beta": -0.17608,
+              "se": 0.51788,
+              "t": -0.34,
+              "p": 0.733892,
+              "ci_low": -1.19112,
+              "ci_high": 0.83897
+            },
+            "former_mechanic": {
+              "beta": -0.11494,
+              "se": 0.4313,
+              "t": -0.2665,
+              "p": 0.789888,
+              "ci_low": -0.96029,
+              "ci_high": 0.73042
+            },
+            "currently_working": {
+              "beta": -1.50792,
+              "se": 0.29555,
+              "t": -5.102,
+              "p": 0.0,
+              "ci_low": -2.08721,
+              "ci_high": -0.92864
+            },
+            "age": {
+              "beta": -0.04494,
+              "se": 0.00861,
+              "t": -5.2218,
+              "p": 0.0,
+              "ci_low": -0.0618,
+              "ci_high": -0.02807
+            },
+            "male": {
+              "beta": -0.84133,
+              "se": 0.44054,
+              "t": -1.9098,
+              "p": 0.056283,
+              "ci_low": -1.70479,
+              "ci_high": 0.02213
+            },
+            "pir": {
+              "beta": -0.20179,
+              "se": 0.05738,
+              "t": -3.5166,
+              "p": 0.000445,
+              "ci_low": -0.31426,
+              "ci_high": -0.08932
+            },
+            "career_gross_physical_labor_z": {
+              "beta": 0.01931,
+              "se": 0.12034,
+              "t": 0.1605,
+              "p": 0.87251,
+              "ci_low": -0.21656,
+              "ci_high": 0.25519
+            }
+          }
+        },
+        "crit_d_anhedonia_mood": {
+          "n": 2369,
+          "df": 2361,
+          "r2": 0.04051,
+          "terms": {
+            "Intercept": {
+              "beta": 1.64862,
+              "se": 0.21242,
+              "t": 7.7613,
+              "p": 0.0,
+              "ci_low": 1.23228,
+              "ci_high": 2.06495
+            },
+            "active_mechanic": {
+              "beta": -0.18078,
+              "se": 0.11477,
+              "t": -1.5751,
+              "p": 0.115372,
+              "ci_low": -0.40573,
+              "ci_high": 0.04418
+            },
+            "former_mechanic": {
+              "beta": -0.04656,
+              "se": 0.1252,
+              "t": -0.3719,
+              "p": 0.710023,
+              "ci_low": -0.29196,
+              "ci_high": 0.19884
+            },
+            "currently_working": {
+              "beta": -0.36797,
+              "se": 0.08284,
+              "t": -4.4419,
+              "p": 9e-06,
+              "ci_low": -0.53033,
+              "ci_high": -0.2056
+            },
+            "age": {
+              "beta": -0.00872,
+              "se": 0.00225,
+              "t": -3.8666,
+              "p": 0.000113,
+              "ci_low": -0.01314,
+              "ci_high": -0.0043
+            },
+            "male": {
+              "beta": -0.2755,
+              "se": 0.13023,
+              "t": -2.1155,
+              "p": 0.034488,
+              "ci_low": -0.53074,
+              "ci_high": -0.02026
+            },
+            "pir": {
+              "beta": -0.05675,
+              "se": 0.01684,
+              "t": -3.3704,
+              "p": 0.000763,
+              "ci_low": -0.08975,
+              "ci_high": -0.02375
+            },
+            "career_gross_physical_labor_z": {
+              "beta": 0.04633,
+              "se": 0.03398,
+              "t": 1.3633,
+              "p": 0.172908,
+              "ci_low": -0.02028,
+              "ci_high": 0.11294
+            }
+          }
+        },
+        "crit_e_arousal_sleep_conc": {
+          "n": 2369,
+          "df": 2361,
+          "r2": 0.03829,
+          "terms": {
+            "Intercept": {
+              "beta": 2.48133,
+              "se": 0.3103,
+              "t": 7.9967,
+              "p": 0.0,
+              "ci_low": 1.87315,
+              "ci_high": 3.08951
+            },
+            "active_mechanic": {
+              "beta": 0.13067,
+              "se": 0.24198,
+              "t": 0.54,
+              "p": 0.589254,
+              "ci_low": -0.34361,
+              "ci_high": 0.60494
+            },
+            "former_mechanic": {
+              "beta": 0.04246,
+              "se": 0.18674,
+              "t": 0.2274,
+              "p": 0.820148,
+              "ci_low": -0.32356,
+              "ci_high": 0.40848
+            },
+            "currently_working": {
+              "beta": -0.57105,
+              "se": 0.1159,
+              "t": -4.9271,
+              "p": 1e-06,
+              "ci_low": -0.79821,
+              "ci_high": -0.34389
+            },
+            "age": {
+              "beta": -0.01775,
+              "se": 0.00358,
+              "t": -4.9579,
+              "p": 1e-06,
+              "ci_low": -0.02477,
+              "ci_high": -0.01074
+            },
+            "male": {
+              "beta": -0.13777,
+              "se": 0.17262,
+              "t": -0.7981,
+              "p": 0.424892,
+              "ci_low": -0.47611,
+              "ci_high": 0.20057
+            },
+            "pir": {
+              "beta": -0.05291,
+              "se": 0.02252,
+              "t": -2.3496,
+              "p": 0.018877,
+              "ci_low": -0.09705,
+              "ci_high": -0.00877
+            },
+            "career_gross_physical_labor_z": {
+              "beta": -0.00789,
+              "se": 0.0461,
+              "t": -0.1711,
+              "p": 0.864163,
+              "ci_low": -0.09825,
+              "ci_high": 0.08247
+            }
+          }
+        },
+        "mod_severe_distress": {
+          "n": 2369,
+          "df": 2361,
+          "r2": 0.03269,
+          "terms": {
+            "Intercept": {
+              "beta": 0.28845,
+              "se": 0.04995,
+              "t": 5.7744,
+              "p": 0.0,
+              "ci_low": 0.19054,
+              "ci_high": 0.38635
+            },
+            "active_mechanic": {
+              "beta": -0.0291,
+              "se": 0.01574,
+              "t": -1.8492,
+              "p": 0.064557,
+              "ci_low": -0.05995,
+              "ci_high": 0.00174
+            },
+            "former_mechanic": {
+              "beta": -0.02344,
+              "se": 0.02488,
+              "t": -0.9419,
+              "p": 0.346363,
+              "ci_low": -0.07221,
+              "ci_high": 0.02533
+            },
+            "currently_working": {
+              "beta": -0.0727,
+              "se": 0.01797,
+              "t": -4.045,
+              "p": 5.4e-05,
+              "ci_low": -0.10792,
+              "ci_high": -0.03747
+            },
+            "age": {
+              "beta": -0.00195,
+              "se": 0.0005,
+              "t": -3.907,
+              "p": 9.6e-05,
+              "ci_low": -0.00293,
+              "ci_high": -0.00097
+            },
+            "male": {
+              "beta": -0.04734,
+              "se": 0.029,
+              "t": -1.6322,
+              "p": 0.102771,
+              "ci_low": -0.10419,
+              "ci_high": 0.00951
+            },
+            "pir": {
+              "beta": -0.01061,
+              "se": 0.00303,
+              "t": -3.5039,
+              "p": 0.000467,
+              "ci_low": -0.01655,
+              "ci_high": -0.00468
+            },
+            "career_gross_physical_labor_z": {
+              "beta": 0.0032,
+              "se": 0.00683,
+              "t": 0.4689,
+              "p": 0.639172,
+              "ci_low": -0.01018,
+              "ci_high": 0.01658
+            }
+          }
+        },
+        "func_impairment_any": {
+          "n": 2368,
+          "df": 2360,
+          "r2": 0.03758,
+          "terms": {
+            "Intercept": {
+              "beta": 0.50168,
+              "se": 0.06987,
+              "t": 7.1804,
+              "p": 0.0,
+              "ci_low": 0.36474,
+              "ci_high": 0.63863
+            },
+            "active_mechanic": {
+              "beta": -0.04311,
+              "se": 0.05049,
+              "t": -0.8538,
+              "p": 0.393315,
+              "ci_low": -0.14208,
+              "ci_high": 0.05586
+            },
+            "former_mechanic": {
+              "beta": 0.05723,
+              "se": 0.05087,
+              "t": 1.125,
+              "p": 0.26069,
+              "ci_low": -0.04247,
+              "ci_high": 0.15693
+            },
+            "currently_working": {
+              "beta": -0.11209,
+              "se": 0.02639,
+              "t": -4.2478,
+              "p": 2.2e-05,
+              "ci_low": -0.16381,
+              "ci_high": -0.06037
+            },
+            "age": {
+              "beta": -0.00394,
+              "se": 0.0008,
+              "t": -4.9271,
+              "p": 1e-06,
+              "ci_low": -0.00551,
+              "ci_high": -0.00237
+            },
+            "male": {
+              "beta": -0.01777,
+              "se": 0.04006,
+              "t": -0.4436,
+              "p": 0.657343,
+              "ci_low": -0.09628,
+              "ci_high": 0.06074
+            },
+            "pir": {
+              "beta": -0.01445,
+              "se": 0.0061,
+              "t": -2.3672,
+              "p": 0.018001,
+              "ci_low": -0.02641,
+              "ci_high": -0.00249
+            },
+            "career_gross_physical_labor_z": {
+              "beta": 0.00668,
+              "se": 0.01176,
+              "t": 0.5685,
+              "p": 0.569748,
+              "ci_low": -0.01636,
+              "ci_high": 0.02973
+            }
+          }
+        }
+      }
+    },
+    "model2_employed_veterans_binary_mechanic": {
+      "unweighted": {
+        "phq9_total": {
+          "n": 939,
+          "df": 933,
+          "r2": 0.01941,
+          "terms": {
+            "Intercept": {
+              "beta": 3.88918,
+              "se": 0.57326,
+              "t": 6.7844,
+              "p": 0.0,
+              "ci_low": 2.7656,
+              "ci_high": 5.01276
+            },
+            "curr_mechanic": {
+              "beta": 0.398,
+              "se": 0.51564,
+              "t": 0.7719,
+              "p": 0.440393,
+              "ci_low": -0.61265,
+              "ci_high": 1.40865
+            },
+            "age": {
+              "beta": -0.01472,
+              "se": 0.00759,
+              "t": -1.9386,
+              "p": 0.052856,
+              "ci_low": -0.0296,
+              "ci_high": 0.00016
+            },
+            "male": {
+              "beta": -0.90596,
+              "se": 0.41845,
+              "t": -2.165,
+              "p": 0.030638,
+              "ci_low": -1.72612,
+              "ci_high": -0.0858
+            },
+            "pir": {
+              "beta": -0.11995,
+              "se": 0.06287,
+              "t": -1.9079,
+              "p": 0.056708,
+              "ci_low": -0.24317,
+              "ci_high": 0.00327
+            },
+            "curr_gross_physical_labor_z": {
+              "beta": 0.05656,
+              "se": 0.11155,
+              "t": 0.507,
+              "p": 0.612262,
+              "ci_low": -0.16208,
+              "ci_high": 0.2752
+            }
+          }
+        },
+        "crit_d_anhedonia_mood": {
+          "n": 939,
+          "df": 933,
+          "r2": 0.0153,
+          "terms": {
+            "Intercept": {
+              "beta": 0.73323,
+              "se": 0.15951,
+              "t": 4.5969,
+              "p": 5e-06,
+              "ci_low": 0.4206,
+              "ci_high": 1.04587
+            },
+            "curr_mechanic": {
+              "beta": -0.09921,
+              "se": 0.11241,
+              "t": -0.8826,
+              "p": 0.377699,
+              "ci_low": -0.31952,
+              "ci_high": 0.12111
+            },
+            "age": {
+              "beta": 0.00022,
+              "se": 0.00216,
+              "t": 0.1011,
+              "p": 0.919515,
+              "ci_low": -0.00401,
+              "ci_high": 0.00445
+            },
+            "male": {
+              "beta": -0.1883,
+              "se": 0.11792,
+              "t": -1.5968,
+              "p": 0.11064,
+              "ci_low": -0.41943,
+              "ci_high": 0.04282
+            },
+            "pir": {
+              "beta": -0.05148,
+              "se": 0.01861,
+              "t": -2.7656,
+              "p": 0.005793,
+              "ci_low": -0.08796,
+              "ci_high": -0.015
+            },
+            "curr_gross_physical_labor_z": {
+              "beta": 0.0448,
+              "se": 0.03483,
+              "t": 1.2863,
+              "p": 0.198651,
+              "ci_low": -0.02346,
+              "ci_high": 0.11306
+            }
+          }
+        },
+        "anhedonia_score": {
+          "n": 939,
+          "df": 933,
+          "r2": 0.01984,
+          "terms": {
+            "Intercept": {
+              "beta": 0.34484,
+              "se": 0.09496,
+              "t": 3.6314,
+              "p": 0.000297,
+              "ci_low": 0.15872,
+              "ci_high": 0.53096
+            },
+            "curr_mechanic": {
+              "beta": -0.07182,
+              "se": 0.06426,
+              "t": -1.1177,
+              "p": 0.26399,
+              "ci_low": -0.19776,
+              "ci_high": 0.05413
+            },
+            "age": {
+              "beta": 0.00173,
+              "se": 0.00129,
+              "t": 1.3436,
+              "p": 0.179405,
+              "ci_low": -0.00079,
+              "ci_high": 0.00426
+            },
+            "male": {
+              "beta": -0.13951,
+              "se": 0.07393,
+              "t": -1.8871,
+              "p": 0.05946,
+              "ci_low": -0.28442,
+              "ci_high": 0.00539
+            },
+            "pir": {
+              "beta": -0.0322,
+              "se": 0.01116,
+              "t": -2.8851,
+              "p": 0.004003,
+              "ci_low": -0.05407,
+              "ci_high": -0.01032
+            },
+            "curr_gross_physical_labor_z": {
+              "beta": 0.03317,
+              "se": 0.02094,
+              "t": 1.5836,
+              "p": 0.113618,
+              "ci_low": -0.00788,
+              "ci_high": 0.07421
+            }
+          }
+        },
+        "crit_e_arousal_sleep_conc": {
+          "n": 939,
+          "df": 933,
+          "r2": 0.01922,
+          "terms": {
+            "Intercept": {
+              "beta": 1.32013,
+              "se": 0.2186,
+              "t": 6.039,
+              "p": 0.0,
+              "ci_low": 0.89167,
+              "ci_high": 1.74858
+            },
+            "curr_mechanic": {
+              "beta": 0.28173,
+              "se": 0.22279,
+              "t": 1.2646,
+              "p": 0.206346,
+              "ci_low": -0.15494,
+              "ci_high": 0.7184
+            },
+            "age": {
+              "beta": -0.00826,
+              "se": 0.00306,
+              "t": -2.6989,
+              "p": 0.007083,
+              "ci_low": -0.01426,
+              "ci_high": -0.00226
+            },
+            "male": {
+              "beta": -0.21042,
+              "se": 0.14934,
+              "t": -1.409,
+              "p": 0.159161,
+              "ci_low": -0.50313,
+              "ci_high": 0.08228
+            },
+            "pir": {
+              "beta": -0.01816,
+              "se": 0.02458,
+              "t": -0.7388,
+              "p": 0.460198,
+              "ci_low": -0.06633,
+              "ci_high": 0.03001
+            },
+            "curr_gross_physical_labor_z": {
+              "beta": 0.04722,
+              "se": 0.04335,
+              "t": 1.0893,
+              "p": 0.276303,
+              "ci_low": -0.03774,
+              "ci_high": 0.13218
+            }
+          }
+        },
+        "dpq100_clean": {
+          "n": 939,
+          "df": 933,
+          "r2": 0.01076,
+          "terms": {
+            "Intercept": {
+              "beta": 0.28117,
+              "se": 0.06662,
+              "t": 4.2206,
+              "p": 2.7e-05,
+              "ci_low": 0.1506,
+              "ci_high": 0.41175
+            },
+            "curr_mechanic": {
+              "beta": 0.01091,
+              "se": 0.05654,
+              "t": 0.1929,
+              "p": 0.847086,
+              "ci_low": -0.09992,
+              "ci_high": 0.12173
+            },
+            "age": {
+              "beta": -0.00076,
+              "se": 0.00085,
+              "t": -0.8843,
+              "p": 0.376766,
+              "ci_low": -0.00243,
+              "ci_high": 0.00092
+            },
+            "male": {
+              "beta": -0.04863,
+              "se": 0.04845,
+              "t": -1.0037,
+              "p": 0.315795,
+              "ci_low": -0.14359,
+              "ci_high": 0.04633
+            },
+            "pir": {
+              "beta": -0.02117,
+              "se": 0.00832,
+              "t": -2.5436,
+              "p": 0.011132,
+              "ci_low": -0.03749,
+              "ci_high": -0.00486
+            },
+            "curr_gross_physical_labor_z": {
+              "beta": -0.00205,
+              "se": 0.01455,
+              "t": -0.1405,
+              "p": 0.888258,
+              "ci_low": -0.03057,
+              "ci_high": 0.02648
+            }
+          }
+        },
+        "mod_severe_distress": {
+          "n": 939,
+          "df": 933,
+          "r2": 0.01323,
+          "terms": {
+            "Intercept": {
+              "beta": 0.13283,
+              "se": 0.03993,
+              "t": 3.3267,
+              "p": 0.000913,
+              "ci_low": 0.05457,
+              "ci_high": 0.21108
+            },
+            "curr_mechanic": {
+              "beta": -0.00625,
+              "se": 0.02677,
+              "t": -0.2335,
+              "p": 0.815454,
+              "ci_low": -0.05871,
+              "ci_high": 0.04621
+            },
+            "age": {
+              "beta": -0.00046,
+              "se": 0.00047,
+              "t": -0.9668,
+              "p": 0.333914,
+              "ci_low": -0.00138,
+              "ci_high": 0.00047
+            },
+            "male": {
+              "beta": -0.04686,
+              "se": 0.03026,
+              "t": -1.5488,
+              "p": 0.12177,
+              "ci_low": -0.10616,
+              "ci_high": 0.01244
+            },
+            "pir": {
+              "beta": -0.00836,
+              "se": 0.00377,
+              "t": -2.2171,
+              "p": 0.026855,
+              "ci_low": -0.01574,
+              "ci_high": -0.00097
+            },
+            "curr_gross_physical_labor_z": {
+              "beta": 0.00229,
+              "se": 0.00622,
+              "t": 0.3678,
+              "p": 0.713103,
+              "ci_low": -0.0099,
+              "ci_high": 0.01447
+            }
+          }
+        },
+        "func_impairment_any": {
+          "n": 939,
+          "df": 933,
+          "r2": 0.0133,
+          "terms": {
+            "Intercept": {
+              "beta": 0.25488,
+              "se": 0.05682,
+              "t": 4.4856,
+              "p": 8e-06,
+              "ci_low": 0.14351,
+              "ci_high": 0.36625
+            },
+            "curr_mechanic": {
+              "beta": 0.0152,
+              "se": 0.04687,
+              "t": 0.3244,
+              "p": 0.74571,
+              "ci_low": -0.07666,
+              "ci_high": 0.10707
+            },
+            "age": {
+              "beta": -0.00102,
+              "se": 0.00072,
+              "t": -1.4171,
+              "p": 0.156776,
+              "ci_low": -0.00244,
+              "ci_high": 0.00039
+            },
+            "male": {
+              "beta": -0.04606,
+              "se": 0.03993,
+              "t": -1.1535,
+              "p": 0.249019,
+              "ci_low": -0.12433,
+              "ci_high": 0.03221
+            },
+            "pir": {
+              "beta": -0.01596,
+              "se": 0.00629,
+              "t": -2.5382,
+              "p": 0.011303,
+              "ci_low": -0.02828,
+              "ci_high": -0.00363
+            },
+            "curr_gross_physical_labor_z": {
+              "beta": -0.00329,
+              "se": 0.01113,
+              "t": -0.2956,
+              "p": 0.767595,
+              "ci_low": -0.02511,
+              "ci_high": 0.01853
+            }
+          }
+        }
+      },
+      "weighted": {
+        "phq9_total": {
+          "n": 939,
+          "df": 933,
+          "r2": 0.00675,
+          "terms": {
+            "Intercept": {
+              "beta": 3.11132,
+              "se": 0.62769,
+              "t": 4.9567,
+              "p": 1e-06,
+              "ci_low": 1.88104,
+              "ci_high": 4.3416
+            },
+            "curr_mechanic": {
+              "beta": -0.04447,
+              "se": 0.49546,
+              "t": -0.0898,
+              "p": 0.928496,
+              "ci_low": -1.01557,
+              "ci_high": 0.92662
+            },
+            "age": {
+              "beta": -0.00595,
+              "se": 0.00825,
+              "t": -0.7214,
+              "p": 0.470868,
+              "ci_low": -0.02212,
+              "ci_high": 0.01022
+            },
+            "male": {
+              "beta": -0.69531,
+              "se": 0.45463,
+              "t": -1.5294,
+              "p": 0.126502,
+              "ci_low": -1.58638,
+              "ci_high": 0.19576
+            },
+            "pir": {
+              "beta": -0.05638,
+              "se": 0.07772,
+              "t": -0.7253,
+              "p": 0.46843,
+              "ci_low": -0.20871,
+              "ci_high": 0.09596
+            },
+            "curr_gross_physical_labor_z": {
+              "beta": -0.00344,
+              "se": 0.15038,
+              "t": -0.0229,
+              "p": 0.98175,
+              "ci_low": -0.29819,
+              "ci_high": 0.29131
+            }
+          }
+        },
+        "crit_d_anhedonia_mood": {
+          "n": 939,
+          "df": 933,
+          "r2": 0.0086,
+          "terms": {
+            "Intercept": {
+              "beta": 0.59242,
+              "se": 0.16058,
+              "t": 3.6893,
+              "p": 0.000238,
+              "ci_low": 0.27769,
+              "ci_high": 0.90715
+            },
+            "curr_mechanic": {
+              "beta": -0.13967,
+              "se": 0.11099,
+              "t": -1.2584,
+              "p": 0.20857,
+              "ci_low": -0.35722,
+              "ci_high": 0.07788
+            },
+            "age": {
+              "beta": 0.00085,
+              "se": 0.00223,
+              "t": 0.3829,
+              "p": 0.701859,
+              "ci_low": -0.00351,
+              "ci_high": 0.00522
+            },
+            "male": {
+              "beta": -0.12133,
+              "se": 0.12165,
+              "t": -0.9974,
+              "p": 0.318819,
+              "ci_low": -0.35976,
+              "ci_high": 0.11709
+            },
+            "pir": {
+              "beta": -0.03994,
+              "se": 0.02135,
+              "t": -1.8708,
+              "p": 0.061691,
+              "ci_low": -0.08178,
+              "ci_high": 0.00191
+            },
+            "curr_gross_physical_labor_z": {
+              "beta": 0.02234,
+              "se": 0.04349,
+              "t": 0.5137,
+              "p": 0.607565,
+              "ci_low": -0.06289,
+              "ci_high": 0.10758
+            }
+          }
+        },
+        "anhedonia_score": {
+          "n": 939,
+          "df": 933,
+          "r2": 0.01793,
+          "terms": {
+            "Intercept": {
+              "beta": 0.28033,
+              "se": 0.0934,
+              "t": 3.0015,
+              "p": 0.002758,
+              "ci_low": 0.09727,
+              "ci_high": 0.46339
+            },
+            "curr_mechanic": {
+              "beta": -0.06342,
+              "se": 0.0627,
+              "t": -1.0114,
+              "p": 0.312085,
+              "ci_low": -0.18631,
+              "ci_high": 0.05948
+            },
+            "age": {
+              "beta": 0.00209,
+              "se": 0.00125,
+              "t": 1.6704,
+              "p": 0.095181,
+              "ci_low": -0.00036,
+              "ci_high": 0.00453
+            },
+            "male": {
+              "beta": -0.10085,
+              "se": 0.07074,
+              "t": -1.4256,
+              "p": 0.154306,
+              "ci_low": -0.2395,
+              "ci_high": 0.0378
+            },
+            "pir": {
+              "beta": -0.03279,
+              "se": 0.01224,
+              "t": -2.679,
+              "p": 0.007515,
+              "ci_low": -0.05678,
+              "ci_high": -0.0088
+            },
+            "curr_gross_physical_labor_z": {
+              "beta": 0.02161,
+              "se": 0.02395,
+              "t": 0.9024,
+              "p": 0.367103,
+              "ci_low": -0.02533,
+              "ci_high": 0.06855
+            }
+          }
+        },
+        "crit_e_arousal_sleep_conc": {
+          "n": 939,
+          "df": 933,
+          "r2": 0.00601,
+          "terms": {
+            "Intercept": {
+              "beta": 1.0608,
+              "se": 0.25375,
+              "t": 4.1805,
+              "p": 3.2e-05,
+              "ci_low": 0.56345,
+              "ci_high": 1.55814
+            },
+            "curr_mechanic": {
+              "beta": 0.11819,
+              "se": 0.23696,
+              "t": 0.4988,
+              "p": 0.618052,
+              "ci_low": -0.34625,
+              "ci_high": 0.58263
+            },
+            "age": {
+              "beta": -0.00511,
+              "se": 0.00376,
+              "t": -1.3579,
+              "p": 0.174816,
+              "ci_low": -0.01249,
+              "ci_high": 0.00227
+            },
+            "male": {
+              "beta": -0.14735,
+              "se": 0.17541,
+              "t": -0.84,
+              "p": 0.401127,
+              "ci_low": -0.49116,
+              "ci_high": 0.19646
+            },
+            "pir": {
+              "beta": 0.00562,
+              "se": 0.03217,
+              "t": 0.1747,
+              "p": 0.861315,
+              "ci_low": -0.05742,
+              "ci_high": 0.06867
+            },
+            "curr_gross_physical_labor_z": {
+              "beta": 0.02776,
+              "se": 0.05952,
+              "t": 0.4663,
+              "p": 0.641077,
+              "ci_low": -0.08891,
+              "ci_high": 0.14443
+            }
+          }
+        },
+        "dpq100_clean": {
+          "n": 939,
+          "df": 933,
+          "r2": 0.00504,
+          "terms": {
+            "Intercept": {
+              "beta": 0.21784,
+              "se": 0.07959,
+              "t": 2.737,
+              "p": 0.006318,
+              "ci_low": 0.06184,
+              "ci_high": 0.37384
+            },
+            "curr_mechanic": {
+              "beta": -0.03868,
+              "se": 0.05102,
+              "t": -0.7581,
+              "p": 0.448555,
+              "ci_low": -0.13868,
+              "ci_high": 0.06132
+            },
+            "age": {
+              "beta": 2e-05,
+              "se": 0.00097,
+              "t": 0.0189,
+              "p": 0.984952,
+              "ci_low": -0.00189,
+              "ci_high": 0.00193
+            },
+            "male": {
+              "beta": -0.04004,
+              "se": 0.05949,
+              "t": -0.6732,
+              "p": 0.500996,
+              "ci_low": -0.15664,
+              "ci_high": 0.07655
+            },
+            "pir": {
+              "beta": -0.01346,
+              "se": 0.00987,
+              "t": -1.3638,
+              "p": 0.172958,
+              "ci_low": -0.03282,
+              "ci_high": 0.00589
+            },
+            "curr_gross_physical_labor_z": {
+              "beta": 0.00545,
+              "se": 0.01871,
+              "t": 0.2912,
+              "p": 0.770936,
+              "ci_low": -0.03122,
+              "ci_high": 0.04212
+            }
+          }
+        },
+        "mod_severe_distress": {
+          "n": 939,
+          "df": 933,
+          "r2": 0.00395,
+          "terms": {
+            "Intercept": {
+              "beta": 0.06123,
+              "se": 0.03264,
+              "t": 1.876,
+              "p": 0.060969,
+              "ci_low": -0.00274,
+              "ci_high": 0.1252
+            },
+            "curr_mechanic": {
+              "beta": -0.02066,
+              "se": 0.01509,
+              "t": -1.3689,
+              "p": 0.171355,
+              "ci_low": -0.05025,
+              "ci_high": 0.00892
+            },
+            "age": {
+              "beta": 0.00022,
+              "se": 0.00039,
+              "t": 0.5669,
+              "p": 0.570901,
+              "ci_low": -0.00054,
+              "ci_high": 0.00098
+            },
+            "male": {
+              "beta": -0.02394,
+              "se": 0.02389,
+              "t": -1.002,
+              "p": 0.316598,
+              "ci_low": -0.07077,
+              "ci_high": 0.02289
+            },
+            "pir": {
+              "beta": -0.0042,
+              "se": 0.00362,
+              "t": -1.1596,
+              "p": 0.246491,
+              "ci_low": -0.01131,
+              "ci_high": 0.0029
+            },
+            "curr_gross_physical_labor_z": {
+              "beta": 0.00076,
+              "se": 0.00756,
+              "t": 0.1,
+              "p": 0.920374,
+              "ci_low": -0.01407,
+              "ci_high": 0.01558
+            }
+          }
+        },
+        "func_impairment_any": {
+          "n": 939,
+          "df": 933,
+          "r2": 0.00444,
+          "terms": {
+            "Intercept": {
+              "beta": 0.20006,
+              "se": 0.06705,
+              "t": 2.9838,
+              "p": 0.002921,
+              "ci_low": 0.06865,
+              "ci_high": 0.33148
+            },
+            "curr_mechanic": {
+              "beta": -0.02521,
+              "se": 0.04811,
+              "t": -0.5239,
+              "p": 0.600458,
+              "ci_low": -0.1195,
+              "ci_high": 0.06909
+            },
+            "age": {
+              "beta": -0.00049,
+              "se": 0.00087,
+              "t": -0.5571,
+              "p": 0.577625,
+              "ci_low": -0.0022,
+              "ci_high": 0.00123
+            },
+            "male": {
+              "beta": -0.02676,
+              "se": 0.04607,
+              "t": -0.5808,
+              "p": 0.561533,
+              "ci_low": -0.11706,
+              "ci_high": 0.06354
+            },
+            "pir": {
+              "beta": -0.00956,
+              "se": 0.00812,
+              "t": -1.1769,
+              "p": 0.239546,
+              "ci_low": -0.02548,
+              "ci_high": 0.00636
+            },
+            "curr_gross_physical_labor_z": {
+              "beta": 0.0009,
+              "se": 0.01558,
+              "t": 0.0578,
+              "p": 0.953953,
+              "ci_low": -0.02964,
+              "ci_high": 0.03144
+            }
+          }
+        }
+      }
+    },
+    "model2_employed_veterans_onet_composite": {
+      "unweighted": {
+        "phq9_total": {
+          "n": 939,
+          "df": 933,
+          "r2": 0.01963,
+          "terms": {
+            "Intercept": {
+              "beta": 3.93985,
+              "se": 0.56726,
+              "t": 6.9454,
+              "p": 0.0,
+              "ci_low": 2.82802,
+              "ci_high": 5.05168
+            },
+            "curr_mechanic_composite_z": {
+              "beta": 0.23065,
+              "se": 0.25434,
+              "t": 0.9069,
+              "p": 0.36471,
+              "ci_low": -0.26785,
+              "ci_high": 0.72915
+            },
+            "curr_gross_physical_labor_z": {
+              "beta": -0.12364,
+              "se": 0.25383,
+              "t": -0.4871,
+              "p": 0.626304,
+              "ci_low": -0.62114,
+              "ci_high": 0.37387
+            },
+            "age": {
+              "beta": -0.0148,
+              "se": 0.00755,
+              "t": -1.9594,
+              "p": 0.050369,
+              "ci_low": -0.02961,
+              "ci_high": 0.0
+            },
+            "male": {
+              "beta": -0.95059,
+              "se": 0.42273,
+              "t": -2.2487,
+              "p": 0.024763,
+              "ci_low": -1.77913,
+              "ci_high": -0.12205
+            },
+            "pir": {
+              "beta": -0.1208,
+              "se": 0.06255,
+              "t": -1.9314,
+              "p": 0.053737,
+              "ci_low": -0.2434,
+              "ci_high": 0.00179
+            }
+          }
+        },
+        "crit_d_anhedonia_mood": {
+          "n": 939,
+          "df": 933,
+          "r2": 0.01471,
+          "terms": {
+            "Intercept": {
+              "beta": 0.72866,
+              "se": 0.15897,
+              "t": 4.5836,
+              "p": 5e-06,
+              "ci_low": 0.41708,
+              "ci_high": 1.04025
+            },
+            "curr_mechanic_composite_z": {
+              "beta": 0.00029,
+              "se": 0.06846,
+              "t": 0.0043,
+              "p": 0.996596,
+              "ci_low": -0.1339,
+              "ci_high": 0.13448
+            },
+            "curr_gross_physical_labor_z": {
+              "beta": 0.03788,
+              "se": 0.07403,
+              "t": 0.5116,
+              "p": 0.609035,
+              "ci_low": -0.10722,
+              "ci_high": 0.18297
+            },
+            "age": {
+              "beta": 0.0003,
+              "se": 0.00215,
+              "t": 0.1386,
+              "p": 0.889795,
+              "ci_low": -0.00392,
+              "ci_high": 0.00452
+            },
+            "male": {
+              "beta": -0.19095,
+              "se": 0.1193,
+              "t": -1.6006,
+              "p": 0.109801,
+              "ci_low": -0.42477,
+              "ci_high": 0.04287
+            },
+            "pir": {
+              "beta": -0.05236,
+              "se": 0.01839,
+              "t": -2.8477,
+              "p": 0.0045,
+              "ci_low": -0.0884,
+              "ci_high": -0.01632
+            }
+          }
+        },
+        "anhedonia_score": {
+          "n": 939,
+          "df": 933,
+          "r2": 0.01908,
+          "terms": {
+            "Intercept": {
+              "beta": 0.33952,
+              "se": 0.09499,
+              "t": 3.5741,
+              "p": 0.000369,
+              "ci_low": 0.15333,
+              "ci_high": 0.52571
+            },
+            "curr_mechanic_composite_z": {
+              "beta": -0.01421,
+              "se": 0.04072,
+              "t": -0.349,
+              "p": 0.72719,
+              "ci_low": -0.09401,
+              "ci_high": 0.0656
+            },
+            "curr_gross_physical_labor_z": {
+              "beta": 0.04109,
+              "se": 0.04547,
+              "t": 0.9037,
+              "p": 0.36639,
+              "ci_low": -0.04803,
+              "ci_high": 0.13021
+            },
+            "age": {
+              "beta": 0.00178,
+              "se": 0.00129,
+              "t": 1.3744,
+              "p": 0.169634,
+              "ci_low": -0.00076,
+              "ci_high": 0.00431
+            },
+            "male": {
+              "beta": -0.13799,
+              "se": 0.07493,
+              "t": -1.8418,
+              "p": 0.065827,
+              "ci_low": -0.28485,
+              "ci_high": 0.00886
+            },
+            "pir": {
+              "beta": -0.03256,
+              "se": 0.0111,
+              "t": -2.9324,
+              "p": 0.003446,
+              "ci_low": -0.05432,
+              "ci_high": -0.0108
+            }
+          }
+        },
+        "crit_e_arousal_sleep_conc": {
+          "n": 939,
+          "df": 933,
+          "r2": 0.0177,
+          "terms": {
+            "Intercept": {
+              "beta": 1.34636,
+              "se": 0.21571,
+              "t": 6.2415,
+              "p": 0.0,
+              "ci_low": 0.92356,
+              "ci_high": 1.76915
+            },
+            "curr_mechanic_composite_z": {
+              "beta": 0.09417,
+              "se": 0.10038,
+              "t": 0.9382,
+              "p": 0.348396,
+              "ci_low": -0.10257,
+              "ci_high": 0.29091
+            },
+            "curr_gross_physical_labor_z": {
+              "beta": -0.01835,
+              "se": 0.09413,
+              "t": -0.1949,
+              "p": 0.84549,
+              "ci_low": -0.20284,
+              "ci_high": 0.16614
+            },
+            "age": {
+              "beta": -0.00839,
+              "se": 0.00305,
+              "t": -2.7479,
+              "p": 0.006113,
+              "ci_low": -0.01438,
+              "ci_high": -0.00241
+            },
+            "male": {
+              "beta": -0.22555,
+              "se": 0.15234,
+              "t": -1.4806,
+              "p": 0.139058,
+              "ci_low": -0.52413,
+              "ci_high": 0.07303
+            },
+            "pir": {
+              "beta": -0.01746,
+              "se": 0.0246,
+              "t": -0.7096,
+              "p": 0.478128,
+              "ci_low": -0.06567,
+              "ci_high": 0.03076
+            }
+          }
+        },
+        "dpq100_clean": {
+          "n": 939,
+          "df": 933,
+          "r2": 0.01147,
+          "terms": {
+            "Intercept": {
+              "beta": 0.27824,
+              "se": 0.0656,
+              "t": 4.2411,
+              "p": 2.4e-05,
+              "ci_low": 0.14965,
+              "ci_high": 0.40682
+            },
+            "curr_mechanic_composite_z": {
+              "beta": -0.02468,
+              "se": 0.03034,
+              "t": -0.8133,
+              "p": 0.416238,
+              "ci_low": -0.08415,
+              "ci_high": 0.03479
+            },
+            "curr_gross_physical_labor_z": {
+              "beta": 0.02083,
+              "se": 0.03057,
+              "t": 0.6814,
+              "p": 0.495765,
+              "ci_low": -0.03908,
+              "ci_high": 0.08074
+            },
+            "age": {
+              "beta": -0.00079,
+              "se": 0.00085,
+              "t": -0.9278,
+              "p": 0.353751,
+              "ci_low": -0.00246,
+              "ci_high": 0.00088
+            },
+            "male": {
+              "beta": -0.04246,
+              "se": 0.04891,
+              "t": -0.8682,
+              "p": 0.385502,
+              "ci_low": -0.13832,
+              "ci_high": 0.0534
+            },
+            "pir": {
+              "beta": -0.02061,
+              "se": 0.00829,
+              "t": -2.4866,
+              "p": 0.013071,
+              "ci_low": -0.03685,
+              "ci_high": -0.00436
+            }
+          }
+        },
+        "mod_severe_distress": {
+          "n": 939,
+          "df": 933,
+          "r2": 0.01365,
+          "terms": {
+            "Intercept": {
+              "beta": 0.1312,
+              "se": 0.03963,
+              "t": 3.3108,
+              "p": 0.000966,
+              "ci_low": 0.05353,
+              "ci_high": 0.20887
+            },
+            "curr_mechanic_composite_z": {
+              "beta": -0.00958,
+              "se": 0.01529,
+              "t": -0.6266,
+              "p": 0.531065,
+              "ci_low": -0.03956,
+              "ci_high": 0.02039
+            },
+            "curr_gross_physical_labor_z": {
+              "beta": 0.01046,
+              "se": 0.01531,
+              "t": 0.6833,
+              "p": 0.49461,
+              "ci_low": -0.01955,
+              "ci_high": 0.04048
+            },
+            "age": {
+              "beta": -0.00046,
+              "se": 0.00047,
+              "t": -0.9842,
+              "p": 0.325276,
+              "ci_low": -0.00138,
+              "ci_high": 0.00046
+            },
+            "male": {
+              "beta": -0.04474,
+              "se": 0.03106,
+              "t": -1.4405,
+              "p": 0.150055,
+              "ci_low": -0.10561,
+              "ci_high": 0.01613
+            },
+            "pir": {
+              "beta": -0.00823,
+              "se": 0.00372,
+              "t": -2.2112,
+              "p": 0.027264,
+              "ci_low": -0.01553,
+              "ci_high": -0.00093
+            }
+          }
+        },
+        "func_impairment_any": {
+          "n": 939,
+          "df": 933,
+          "r2": 0.01359,
+          "terms": {
+            "Intercept": {
+              "beta": 0.2536,
+              "se": 0.05639,
+              "t": 4.4974,
+              "p": 8e-06,
+              "ci_low": 0.14308,
+              "ci_high": 0.36412
+            },
+            "curr_mechanic_composite_z": {
+              "beta": -0.01427,
+              "se": 0.02376,
+              "t": -0.6007,
+              "p": 0.548191,
+              "ci_low": -0.06083,
+              "ci_high": 0.03229
+            },
+            "curr_gross_physical_labor_z": {
+              "beta": 0.01053,
+              "se": 0.0241,
+              "t": 0.437,
+              "p": 0.662179,
+              "ci_low": -0.0367,
+              "ci_high": 0.05777
+            },
+            "age": {
+              "beta": -0.00105,
+              "se": 0.00072,
+              "t": -1.4629,
+              "p": 0.143826,
+              "ci_low": -0.00245,
+              "ci_high": 0.00036
+            },
+            "male": {
+              "beta": -0.04226,
+              "se": 0.04019,
+              "t": -1.0516,
+              "p": 0.293256,
+              "ci_low": -0.12104,
+              "ci_high": 0.03651
+            },
+            "pir": {
+              "beta": -0.01555,
+              "se": 0.00631,
+              "t": -2.4654,
+              "p": 0.013865,
+              "ci_low": -0.02791,
+              "ci_high": -0.00319
+            }
+          }
+        }
+      },
+      "weighted": {
+        "phq9_total": {
+          "n": 939,
+          "df": 933,
+          "r2": 0.00723,
+          "terms": {
+            "Intercept": {
+              "beta": 3.11616,
+              "se": 0.62517,
+              "t": 4.9845,
+              "p": 1e-06,
+              "ci_low": 1.89082,
+              "ci_high": 4.34149
+            },
+            "curr_mechanic_composite_z": {
+              "beta": 0.15521,
+              "se": 0.40391,
+              "t": 0.3843,
+              "p": 0.700865,
+              "ci_low": -0.63645,
+              "ci_high": 0.94686
+            },
+            "curr_gross_physical_labor_z": {
+              "beta": -0.14646,
+              "se": 0.44275,
+              "t": -0.3308,
+              "p": 0.74088,
+              "ci_low": -1.01425,
+              "ci_high": 0.72134
+            },
+            "age": {
+              "beta": -0.00562,
+              "se": 0.00833,
+              "t": -0.6743,
+              "p": 0.500303,
+              "ci_low": -0.02195,
+              "ci_high": 0.01071
+            },
+            "male": {
+              "beta": -0.72765,
+              "se": 0.45073,
+              "t": -1.6144,
+              "p": 0.106785,
+              "ci_low": -1.61109,
+              "ci_high": 0.15579
+            },
+            "pir": {
+              "beta": -0.05988,
+              "se": 0.07519,
+              "t": -0.7964,
+              "p": 0.426022,
+              "ci_low": -0.20726,
+              "ci_high": 0.0875
+            }
+          }
+        },
+        "crit_d_anhedonia_mood": {
+          "n": 939,
+          "df": 933,
+          "r2": 0.0072,
+          "terms": {
+            "Intercept": {
+              "beta": 0.58453,
+              "se": 0.15954,
+              "t": 3.6638,
+              "p": 0.000263,
+              "ci_low": 0.27183,
+              "ci_high": 0.89724
+            },
+            "curr_mechanic_composite_z": {
+              "beta": 0.00025,
+              "se": 0.11395,
+              "t": 0.0022,
+              "p": 0.998228,
+              "ci_low": -0.2231,
+              "ci_high": 0.2236
+            },
+            "curr_gross_physical_labor_z": {
+              "beta": 0.01068,
+              "se": 0.12744,
+              "t": 0.0838,
+              "p": 0.933201,
+              "ci_low": -0.2391,
+              "ci_high": 0.26047
+            },
+            "age": {
+              "beta": 0.00097,
+              "se": 0.00225,
+              "t": 0.4309,
+              "p": 0.666671,
+              "ci_low": -0.00345,
+              "ci_high": 0.00539
+            },
+            "male": {
+              "beta": -0.12342,
+              "se": 0.12024,
+              "t": -1.0265,
+              "p": 0.304913,
+              "ci_low": -0.35908,
+              "ci_high": 0.11224
+            },
+            "pir": {
+              "beta": -0.04163,
+              "se": 0.02055,
+              "t": -2.0261,
+              "p": 0.043042,
+              "ci_low": -0.0819,
+              "ci_high": -0.00136
+            }
+          }
+        },
+        "anhedonia_score": {
+          "n": 939,
+          "df": 933,
+          "r2": 0.01705,
+          "terms": {
+            "Intercept": {
+              "beta": 0.27633,
+              "se": 0.09277,
+              "t": 2.9786,
+              "p": 0.002971,
+              "ci_low": 0.0945,
+              "ci_high": 0.45816
+            },
+            "curr_mechanic_composite_z": {
+              "beta": -0.00876,
+              "se": 0.06004,
+              "t": -0.1459,
+              "p": 0.884028,
+              "ci_low": -0.12643,
+              "ci_high": 0.10891
+            },
+            "curr_gross_physical_labor_z": {
+              "beta": 0.02429,
+              "se": 0.06788,
+              "t": 0.3578,
+              "p": 0.720552,
+              "ci_low": -0.10875,
+              "ci_high": 0.15732
+            },
+            "age": {
+              "beta": 0.00212,
+              "se": 0.00126,
+              "t": 1.6854,
+              "p": 0.092238,
+              "ci_low": -0.00035,
+              "ci_high": 0.00459
+            },
+            "male": {
+              "beta": -0.09999,
+              "se": 0.06978,
+              "t": -1.4329,
+              "p": 0.152217,
+              "ci_low": -0.23676,
+              "ci_high": 0.03678
+            },
+            "pir": {
+              "beta": -0.03339,
+              "se": 0.0119,
+              "t": -2.8044,
+              "p": 0.005145,
+              "ci_low": -0.05672,
+              "ci_high": -0.01005
+            }
+          }
+        },
+        "crit_e_arousal_sleep_conc": {
+          "n": 939,
+          "df": 933,
+          "r2": 0.00552,
+          "terms": {
+            "Intercept": {
+              "beta": 1.06811,
+              "se": 0.25224,
+              "t": 4.2344,
+              "p": 2.5e-05,
+              "ci_low": 0.57371,
+              "ci_high": 1.5625
+            },
+            "curr_mechanic_composite_z": {
+              "beta": 0.0131,
+              "se": 0.12841,
+              "t": 0.102,
+              "p": 0.918778,
+              "ci_low": -0.23858,
+              "ci_high": 0.26478
+            },
+            "curr_gross_physical_labor_z": {
+              "beta": 0.02567,
+              "se": 0.13373,
+              "t": 0.1919,
+              "p": 0.847837,
+              "ci_low": -0.23645,
+              "ci_high": 0.28779
+            },
+            "age": {
+              "beta": -0.00519,
+              "se": 0.00378,
+              "t": -1.3723,
+              "p": 0.17031,
+              "ci_low": -0.01259,
+              "ci_high": 0.00222
+            },
+            "male": {
+              "beta": -0.14829,
+              "se": 0.17587,
+              "t": -0.8432,
+              "p": 0.399327,
+              "ci_low": -0.493,
+              "ci_high": 0.19641
+            },
+            "pir": {
+              "beta": 0.0068,
+              "se": 0.03191,
+              "t": 0.213,
+              "p": 0.831389,
+              "ci_low": -0.05574,
+              "ci_high": 0.06933
+            }
+          }
+        },
+        "dpq100_clean": {
+          "n": 939,
+          "df": 933,
+          "r2": 0.00587,
+          "terms": {
+            "Intercept": {
+              "beta": 0.21413,
+              "se": 0.0788,
+              "t": 2.7175,
+              "p": 0.0067,
+              "ci_low": 0.05969,
+              "ci_high": 0.36857
+            },
+            "curr_mechanic_composite_z": {
+              "beta": -0.03218,
+              "se": 0.04296,
+              "t": -0.749,
+              "p": 0.454022,
+              "ci_low": -0.11639,
+              "ci_high": 0.05203
+            },
+            "curr_gross_physical_labor_z": {
+              "beta": 0.03118,
+              "se": 0.04777,
+              "t": 0.6528,
+              "p": 0.514031,
+              "ci_low": -0.06244,
+              "ci_high": 0.12481
+            },
+            "age": {
+              "beta": -1e-05,
+              "se": 0.00098,
+              "t": -0.0104,
+              "p": 0.991678,
+              "ci_low": -0.00193,
+              "ci_high": 0.00191
+            },
+            "male": {
+              "beta": -0.03404,
+              "se": 0.05856,
+              "t": -0.5813,
+              "p": 0.561176,
+              "ci_low": -0.14881,
+              "ci_high": 0.08073
+            },
+            "pir": {
+              "beta": -0.01332,
+              "se": 0.00976,
+              "t": -1.3645,
+              "p": 0.172744,
+              "ci_low": -0.03244,
+              "ci_high": 0.00581
+            }
+          }
+        },
+        "mod_severe_distress": {
+          "n": 939,
+          "df": 933,
+          "r2": 0.00336,
+          "terms": {
+            "Intercept": {
+              "beta": 0.0598,
+              "se": 0.03242,
+              "t": 1.8446,
+              "p": 0.065412,
+              "ci_low": -0.00374,
+              "ci_high": 0.12335
+            },
+            "curr_mechanic_composite_z": {
+              "beta": -0.00538,
+              "se": 0.02111,
+              "t": -0.2551,
+              "p": 0.7987,
+              "ci_low": -0.04676,
+              "ci_high": 0.03599
+            },
+            "curr_gross_physical_labor_z": {
+              "beta": 0.0039,
+              "se": 0.02406,
+              "t": 0.1621,
+              "p": 0.871236,
+              "ci_low": -0.04326,
+              "ci_high": 0.05106
+            },
+            "age": {
+              "beta": 0.00023,
+              "se": 0.00039,
+              "t": 0.5864,
+              "p": 0.557731,
+              "ci_low": -0.00053,
+              "ci_high": 0.00099
+            },
+            "male": {
+              "beta": -0.02314,
+              "se": 0.02382,
+              "t": -0.9716,
+              "p": 0.331519,
+              "ci_low": -0.06983,
+              "ci_high": 0.02355
+            },
+            "pir": {
+              "beta": -0.00435,
+              "se": 0.00346,
+              "t": -1.2586,
+              "p": 0.208477,
+              "ci_low": -0.01112,
+              "ci_high": 0.00242
+            }
+          }
+        },
+        "func_impairment_any": {
+          "n": 939,
+          "df": 933,
+          "r2": 0.00601,
+          "terms": {
+            "Intercept": {
+              "beta": 0.19719,
+              "se": 0.06656,
+              "t": 2.9625,
+              "p": 0.003129,
+              "ci_low": 0.06673,
+              "ci_high": 0.32765
+            },
+            "curr_mechanic_composite_z": {
+              "beta": -0.03061,
+              "se": 0.03147,
+              "t": -0.9726,
+              "p": 0.330993,
+              "ci_low": -0.09228,
+              "ci_high": 0.03107
+            },
+            "curr_gross_physical_labor_z": {
+              "beta": 0.02632,
+              "se": 0.03421,
+              "t": 0.7693,
+              "p": 0.441918,
+              "ci_low": -0.04074,
+              "ci_high": 0.09338
+            },
+            "age": {
+              "beta": -0.00052,
+              "se": 0.00088,
+              "t": -0.5986,
+              "p": 0.549579,
+              "ci_low": -0.00224,
+              "ci_high": 0.00119
+            },
+            "male": {
+              "beta": -0.02088,
+              "se": 0.0459,
+              "t": -0.4549,
+              "p": 0.649307,
+              "ci_low": -0.11084,
+              "ci_high": 0.06908
+            },
+            "pir": {
+              "beta": -0.00928,
+              "se": 0.00814,
+              "t": -1.1402,
+              "p": 0.254481,
+              "ci_low": -0.02523,
+              "ci_high": 0.00667
+            }
+          }
+        }
+      }
+    },
+    "model2_employed_veterans_onet_diagnostic": {
+      "unweighted": {
+        "phq9_total": {
+          "n": 939,
+          "df": 933,
+          "r2": 0.01939,
+          "terms": {
+            "Intercept": {
+              "beta": 3.93678,
+              "se": 0.56686,
+              "t": 6.9449,
+              "p": 0.0,
+              "ci_low": 2.82575,
+              "ci_high": 5.04782
+            },
+            "curr_diagnostic_troubleshooting_z": {
+              "beta": 0.16226,
+              "se": 0.20403,
+              "t": 0.7953,
+              "p": 0.42665,
+              "ci_low": -0.23764,
+              "ci_high": 0.56217
+            },
+            "curr_gross_physical_labor_z": {
+              "beta": -0.05821,
+              "se": 0.20641,
+              "t": -0.282,
+              "p": 0.777989,
+              "ci_low": -0.46278,
+              "ci_high": 0.34635
+            },
+            "age": {
+              "beta": -0.01484,
+              "se": 0.00755,
+              "t": -1.9646,
+              "p": 0.049755,
+              "ci_low": -0.02964,
+              "ci_high": -3e-05
+            },
+            "male": {
+              "beta": -0.94761,
+              "se": 0.42225,
+              "t": -2.2442,
+              "p": 0.025054,
+              "ci_low": -1.77523,
+              "ci_high": -0.12
+            },
+            "pir": {
+              "beta": -0.12042,
+              "se": 0.06264,
+              "t": -1.9223,
+              "p": 0.054874,
+              "ci_low": -0.24319,
+              "ci_high": 0.00236
+            }
+          }
+        },
+        "crit_d_anhedonia_mood": {
+          "n": 939,
+          "df": 933,
+          "r2": 0.01491,
+          "terms": {
+            "Intercept": {
+              "beta": 0.72437,
+              "se": 0.15895,
+              "t": 4.5573,
+              "p": 6e-06,
+              "ci_low": 0.41284,
+              "ci_high": 1.03591
+            },
+            "curr_diagnostic_troubleshooting_z": {
+              "beta": -0.02369,
+              "se": 0.05418,
+              "t": -0.4373,
+              "p": 0.661997,
+              "ci_low": -0.12989,
+              "ci_high": 0.0825
+            },
+            "curr_gross_physical_labor_z": {
+              "beta": 0.0588,
+              "se": 0.0607,
+              "t": 0.9687,
+              "p": 0.332969,
+              "ci_low": -0.06018,
+              "ci_high": 0.17777
+            },
+            "age": {
+              "beta": 0.00027,
+              "se": 0.00215,
+              "t": 0.1251,
+              "p": 0.900471,
+              "ci_low": -0.00394,
+              "ci_high": 0.00448
+            },
+            "male": {
+              "beta": -0.18329,
+              "se": 0.11881,
+              "t": -1.5426,
+              "p": 0.123257,
+              "ci_low": -0.41616,
+              "ci_high": 0.04959
+            },
+            "pir": {
+              "beta": -0.05177,
+              "se": 0.01844,
+              "t": -2.8082,
+              "p": 0.005086,
+              "ci_low": -0.08791,
+              "ci_high": -0.01564
+            }
+          }
+        },
+        "anhedonia_score": {
+          "n": 939,
+          "df": 933,
+          "r2": 0.0194,
+          "terms": {
+            "Intercept": {
+              "beta": 0.33773,
+              "se": 0.09493,
+              "t": 3.5578,
+              "p": 0.000393,
+              "ci_low": 0.15167,
+              "ci_high": 0.52379
+            },
+            "curr_diagnostic_troubleshooting_z": {
+              "beta": -0.02102,
+              "se": 0.03206,
+              "t": -0.6557,
+              "p": 0.512153,
+              "ci_low": -0.08385,
+              "ci_high": 0.04181
+            },
+            "curr_gross_physical_labor_z": {
+              "beta": 0.04667,
+              "se": 0.03749,
+              "t": 1.2449,
+              "p": 0.213497,
+              "ci_low": -0.02681,
+              "ci_high": 0.12016
+            },
+            "age": {
+              "beta": 0.00176,
+              "se": 0.00129,
+              "t": 1.3661,
+              "p": 0.172244,
+              "ci_low": -0.00077,
+              "ci_high": 0.0043
+            },
+            "male": {
+              "beta": -0.13464,
+              "se": 0.07469,
+              "t": -1.8028,
+              "p": 0.07175,
+              "ci_low": -0.28103,
+              "ci_high": 0.01174
+            },
+            "pir": {
+              "beta": -0.03231,
+              "se": 0.01114,
+              "t": -2.9015,
+              "p": 0.003802,
+              "ci_low": -0.05414,
+              "ci_high": -0.01048
+            }
+          }
+        },
+        "crit_e_arousal_sleep_conc": {
+          "n": 939,
+          "df": 933,
+          "r2": 0.01799,
+          "terms": {
+            "Intercept": {
+              "beta": 1.34843,
+              "se": 0.21578,
+              "t": 6.249,
+              "p": 0.0,
+              "ci_low": 0.9255,
+              "ci_high": 1.77137
+            },
+            "curr_diagnostic_troubleshooting_z": {
+              "beta": 0.08482,
+              "se": 0.08049,
+              "t": 1.0538,
+              "p": 0.292255,
+              "ci_low": -0.07294,
+              "ci_high": 0.24258
+            },
+            "curr_gross_physical_labor_z": {
+              "beta": -0.00783,
+              "se": 0.0763,
+              "t": -0.1026,
+              "p": 0.918314,
+              "ci_low": -0.15737,
+              "ci_high": 0.14172
+            },
+            "age": {
+              "beta": -0.00838,
+              "se": 0.00305,
+              "t": -2.7471,
+              "p": 0.006129,
+              "ci_low": -0.01437,
+              "ci_high": -0.0024
+            },
+            "male": {
+              "beta": -0.23028,
+              "se": 0.15189,
+              "t": -1.5161,
+              "p": 0.129821,
+              "ci_low": -0.52798,
+              "ci_high": 0.06742
+            },
+            "pir": {
+              "beta": -0.01775,
+              "se": 0.02466,
+              "t": -0.7198,
+              "p": 0.471801,
+              "ci_low": -0.06609,
+              "ci_high": 0.03059
+            }
+          }
+        },
+        "dpq100_clean": {
+          "n": 939,
+          "df": 933,
+          "r2": 0.01135,
+          "terms": {
+            "Intercept": {
+              "beta": 0.27841,
+              "se": 0.06578,
+              "t": 4.2323,
+              "p": 2.5e-05,
+              "ci_low": 0.14948,
+              "ci_high": 0.40734
+            },
+            "curr_diagnostic_troubleshooting_z": {
+              "beta": -0.01823,
+              "se": 0.02385,
+              "t": -0.7642,
+              "p": 0.444946,
+              "ci_low": -0.06498,
+              "ci_high": 0.02853
+            },
+            "curr_gross_physical_labor_z": {
+              "beta": 0.01458,
+              "se": 0.02455,
+              "t": 0.5941,
+              "p": 0.552597,
+              "ci_low": -0.03353,
+              "ci_high": 0.0627
+            },
+            "age": {
+              "beta": -0.00079,
+              "se": 0.00085,
+              "t": -0.9241,
+              "p": 0.355685,
+              "ci_low": -0.00245,
+              "ci_high": 0.00088
+            },
+            "male": {
+              "beta": -0.0425,
+              "se": 0.04925,
+              "t": -0.8629,
+              "p": 0.388388,
+              "ci_low": -0.13903,
+              "ci_high": 0.05403
+            },
+            "pir": {
+              "beta": -0.02063,
+              "se": 0.00832,
+              "t": -2.4799,
+              "p": 0.013318,
+              "ci_low": -0.03693,
+              "ci_high": -0.00432
+            }
+          }
+        },
+        "mod_severe_distress": {
+          "n": 939,
+          "df": 933,
+          "r2": 0.01399,
+          "terms": {
+            "Intercept": {
+              "beta": 0.13074,
+              "se": 0.0396,
+              "t": 3.3017,
+              "p": 0.000998,
+              "ci_low": 0.05313,
+              "ci_high": 0.20836
+            },
+            "curr_diagnostic_troubleshooting_z": {
+              "beta": -0.01,
+              "se": 0.01221,
+              "t": -0.8195,
+              "p": 0.412738,
+              "ci_low": -0.03393,
+              "ci_high": 0.01392
+            },
+            "curr_gross_physical_labor_z": {
+              "beta": 0.01059,
+              "se": 0.0123,
+              "t": 0.8612,
+              "p": 0.389342,
+              "ci_low": -0.01351,
+              "ci_high": 0.03469
+            },
+            "age": {
+              "beta": -0.00046,
+              "se": 0.00047,
+              "t": -0.9906,
+              "p": 0.32215,
+              "ci_low": -0.00138,
+              "ci_high": 0.00045
+            },
+            "male": {
+              "beta": -0.04382,
+              "se": 0.03103,
+              "t": -1.4121,
+              "p": 0.158264,
+              "ci_low": -0.10464,
+              "ci_high": 0.017
+            },
+            "pir": {
+              "beta": -0.00817,
+              "se": 0.00373,
+              "t": -2.188,
+              "p": 0.02892,
+              "ci_low": -0.01548,
+              "ci_high": -0.00085
+            }
+          }
+        },
+        "func_impairment_any": {
+          "n": 939,
+          "df": 933,
+          "r2": 0.01368,
+          "terms": {
+            "Intercept": {
+              "beta": 0.25333,
+              "se": 0.05645,
+              "t": 4.4875,
+              "p": 8e-06,
+              "ci_low": 0.14268,
+              "ci_high": 0.36398
+            },
+            "curr_diagnostic_troubleshooting_z": {
+              "beta": -0.01258,
+              "se": 0.01905,
+              "t": -0.6606,
+              "p": 0.509031,
+              "ci_low": -0.04991,
+              "ci_high": 0.02475
+            },
+            "curr_gross_physical_labor_z": {
+              "beta": 0.0087,
+              "se": 0.01969,
+              "t": 0.4421,
+              "p": 0.658552,
+              "ci_low": -0.02988,
+              "ci_high": 0.04729
+            },
+            "age": {
+              "beta": -0.00105,
+              "se": 0.00072,
+              "t": -1.4642,
+              "p": 0.143481,
+              "ci_low": -0.00245,
+              "ci_high": 0.00036
+            },
+            "male": {
+              "beta": -0.04163,
+              "se": 0.04043,
+              "t": -1.0298,
+              "p": 0.303358,
+              "ci_low": -0.12087,
+              "ci_high": 0.0376
+            },
+            "pir": {
+              "beta": -0.01551,
+              "se": 0.00632,
+              "t": -2.4542,
+              "p": 0.014302,
+              "ci_low": -0.0279,
+              "ci_high": -0.00312
+            }
+          }
+        }
+      },
+      "weighted": {
+        "phq9_total": {
+          "n": 939,
+          "df": 933,
+          "r2": 0.00723,
+          "terms": {
+            "Intercept": {
+              "beta": 3.11796,
+              "se": 0.62449,
+              "t": 4.9928,
+              "p": 1e-06,
+              "ci_low": 1.89397,
+              "ci_high": 4.34195
+            },
+            "curr_diagnostic_troubleshooting_z": {
+              "beta": 0.12338,
+              "se": 0.3102,
+              "t": 0.3977,
+              "p": 0.690912,
+              "ci_low": -0.48461,
+              "ci_high": 0.73136
+            },
+            "curr_gross_physical_labor_z": {
+              "beta": -0.1144,
+              "se": 0.35271,
+              "t": -0.3243,
+              "p": 0.745756,
+              "ci_low": -0.80571,
+              "ci_high": 0.57691
+            },
+            "age": {
+              "beta": -0.00562,
+              "se": 0.00833,
+              "t": -0.6745,
+              "p": 0.500133,
+              "ci_low": -0.02194,
+              "ci_high": 0.0107
+            },
+            "male": {
+              "beta": -0.73347,
+              "se": 0.45046,
+              "t": -1.6283,
+              "p": 0.103803,
+              "ci_low": -1.61637,
+              "ci_high": 0.14943
+            },
+            "pir": {
+              "beta": -0.05977,
+              "se": 0.07553,
+              "t": -0.7914,
+              "p": 0.428895,
+              "ci_low": -0.20781,
+              "ci_high": 0.08826
+            }
+          }
+        },
+        "crit_d_anhedonia_mood": {
+          "n": 939,
+          "df": 933,
+          "r2": 0.00728,
+          "terms": {
+            "Intercept": {
+              "beta": 0.58345,
+              "se": 0.15913,
+              "t": 3.6665,
+              "p": 0.00026,
+              "ci_low": 0.27155,
+              "ci_high": 0.89534
+            },
+            "curr_diagnostic_troubleshooting_z": {
+              "beta": -0.01447,
+              "se": 0.08658,
+              "t": -0.1671,
+              "p": 0.867335,
+              "ci_low": -0.18416,
+              "ci_high": 0.15522
+            },
+            "curr_gross_physical_labor_z": {
+              "beta": 0.0235,
+              "se": 0.10127,
+              "t": 0.232,
+              "p": 0.816594,
+              "ci_low": -0.175,
+              "ci_high": 0.22199
+            },
+            "age": {
+              "beta": 0.00094,
+              "se": 0.00225,
+              "t": 0.4169,
+              "p": 0.676882,
+              "ci_low": -0.00347,
+              "ci_high": 0.00534
+            },
+            "male": {
+              "beta": -0.11897,
+              "se": 0.11961,
+              "t": -0.9947,
+              "p": 0.320148,
+              "ci_low": -0.35341,
+              "ci_high": 0.11546
+            },
+            "pir": {
+              "beta": -0.04129,
+              "se": 0.02066,
+              "t": -1.998,
+              "p": 0.046011,
+              "ci_low": -0.08179,
+              "ci_high": -0.00078
+            }
+          }
+        },
+        "anhedonia_score": {
+          "n": 939,
+          "df": 933,
+          "r2": 0.01713,
+          "terms": {
+            "Intercept": {
+              "beta": 0.27597,
+              "se": 0.09263,
+              "t": 2.9793,
+              "p": 0.002964,
+              "ci_low": 0.09442,
+              "ci_high": 0.45753
+            },
+            "curr_diagnostic_troubleshooting_z": {
+              "beta": -0.01043,
+              "se": 0.04536,
+              "t": -0.23,
+              "p": 0.818166,
+              "ci_low": -0.09934,
+              "ci_high": 0.07848
+            },
+            "curr_gross_physical_labor_z": {
+              "beta": 0.0255,
+              "se": 0.05371,
+              "t": 0.4747,
+              "p": 0.635095,
+              "ci_low": -0.07977,
+              "ci_high": 0.13076
+            },
+            "age": {
+              "beta": 0.00211,
+              "se": 0.00126,
+              "t": 1.68,
+              "p": 0.093301,
+              "ci_low": -0.00035,
+              "ci_high": 0.00458
+            },
+            "male": {
+              "beta": -0.0986,
+              "se": 0.06974,
+              "t": -1.4138,
+              "p": 0.157751,
+              "ci_low": -0.2353,
+              "ci_high": 0.03809
+            },
+            "pir": {
+              "beta": -0.03331,
+              "se": 0.01196,
+              "t": -2.7842,
+              "p": 0.005475,
+              "ci_low": -0.05676,
+              "ci_high": -0.00986
+            }
+          }
+        },
+        "crit_e_arousal_sleep_conc": {
+          "n": 939,
+          "df": 933,
+          "r2": 0.00565,
+          "terms": {
+            "Intercept": {
+              "beta": 1.06947,
+              "se": 0.25244,
+              "t": 4.2365,
+              "p": 2.5e-05,
+              "ci_low": 0.57469,
+              "ci_high": 1.56426
+            },
+            "curr_diagnostic_troubleshooting_z": {
+              "beta": 0.02681,
+              "se": 0.10192,
+              "t": 0.263,
+              "p": 0.792582,
+              "ci_low": -0.17296,
+              "ci_high": 0.22658
+            },
+            "curr_gross_physical_labor_z": {
+              "beta": 0.01411,
+              "se": 0.10938,
+              "t": 0.129,
+              "p": 0.897382,
+              "ci_low": -0.20027,
+              "ci_high": 0.22849
+            },
+            "age": {
+              "beta": -0.00515,
+              "se": 0.00378,
+              "t": -1.3615,
+              "p": 0.173675,
+              "ci_low": -0.01256,
+              "ci_high": 0.00226
+            },
+            "male": {
+              "beta": -0.15377,
+              "se": 0.17607,
+              "t": -0.8733,
+              "p": 0.382707,
+              "ci_low": -0.49888,
+              "ci_high": 0.19133
+            },
+            "pir": {
+              "beta": 0.00642,
+              "se": 0.03195,
+              "t": 0.2011,
+              "p": 0.84068,
+              "ci_low": -0.05619,
+              "ci_high": 0.06904
+            }
+          }
+        },
+        "dpq100_clean": {
+          "n": 939,
+          "df": 933,
+          "r2": 0.00547,
+          "terms": {
+            "Intercept": {
+              "beta": 0.21404,
+              "se": 0.07893,
+              "t": 2.7117,
+              "p": 0.006817,
+              "ci_low": 0.05933,
+              "ci_high": 0.36875
+            },
+            "curr_diagnostic_troubleshooting_z": {
+              "beta": -0.02167,
+              "se": 0.03273,
+              "t": -0.6623,
+              "p": 0.507949,
+              "ci_low": -0.08582,
+              "ci_high": 0.04247
+            },
+            "curr_gross_physical_labor_z": {
+              "beta": 0.02114,
+              "se": 0.03781,
+              "t": 0.559,
+              "p": 0.57631,
+              "ci_low": -0.05298,
+              "ci_high": 0.09525
+            },
+            "age": {
+              "beta": -0.0,
+              "se": 0.00098,
+              "t": -0.0012,
+              "p": 0.999081,
+              "ci_low": -0.00192,
+              "ci_high": 0.00192
+            },
+            "male": {
+              "beta": -0.03402,
+              "se": 0.05929,
+              "t": -0.5738,
+              "p": 0.566226,
+              "ci_low": -0.15022,
+              "ci_high": 0.08218
+            },
+            "pir": {
+              "beta": -0.01343,
+              "se": 0.00981,
+              "t": -1.3695,
+              "p": 0.171171,
+              "ci_low": -0.03265,
+              "ci_high": 0.00579
+            }
+          }
+        },
+        "mod_severe_distress": {
+          "n": 939,
+          "df": 933,
+          "r2": 0.00345,
+          "terms": {
+            "Intercept": {
+              "beta": 0.05967,
+              "se": 0.03236,
+              "t": 1.8439,
+              "p": 0.065512,
+              "ci_low": -0.00376,
+              "ci_high": 0.12311
+            },
+            "curr_diagnostic_troubleshooting_z": {
+              "beta": -0.00519,
+              "se": 0.01604,
+              "t": -0.3236,
+              "p": 0.746324,
+              "ci_low": -0.03663,
+              "ci_high": 0.02625
+            },
+            "curr_gross_physical_labor_z": {
+              "beta": 0.00358,
+              "se": 0.01921,
+              "t": 0.1864,
+              "p": 0.852183,
+              "ci_low": -0.03407,
+              "ci_high": 0.04123
+            },
+            "age": {
+              "beta": 0.00022,
+              "se": 0.00039,
+              "t": 0.5792,
+              "p": 0.562561,
+              "ci_low": -0.00054,
+              "ci_high": 0.00099
+            },
+            "male": {
+              "beta": -0.02267,
+              "se": 0.02378,
+              "t": -0.953,
+              "p": 0.340813,
+              "ci_low": -0.06928,
+              "ci_high": 0.02395
+            },
+            "pir": {
+              "beta": -0.00433,
+              "se": 0.00348,
+              "t": -1.2451,
+              "p": 0.213408,
+              "ci_low": -0.01115,
+              "ci_high": 0.00249
+            }
+          }
+        },
+        "func_impairment_any": {
+          "n": 939,
+          "df": 933,
+          "r2": 0.00574,
+          "terms": {
+            "Intercept": {
+              "beta": 0.19696,
+              "se": 0.06667,
+              "t": 2.9544,
+              "p": 0.003211,
+              "ci_low": 0.0663,
+              "ci_high": 0.32763
+            },
+            "curr_diagnostic_troubleshooting_z": {
+              "beta": -0.02257,
+              "se": 0.02449,
+              "t": -0.9217,
+              "p": 0.356924,
+              "ci_low": -0.07057,
+              "ci_high": 0.02543
+            },
+            "curr_gross_physical_labor_z": {
+              "beta": 0.01847,
+              "se": 0.02767,
+              "t": 0.6676,
+              "p": 0.504556,
+              "ci_low": -0.03576,
+              "ci_high": 0.0727
+            },
+            "age": {
+              "beta": -0.00052,
+              "se": 0.00088,
+              "t": -0.5936,
+              "p": 0.552936,
+              "ci_low": -0.00224,
+              "ci_high": 0.0012
+            },
+            "male": {
+              "beta": -0.02026,
+              "se": 0.04643,
+              "t": -0.4365,
+              "p": 0.662611,
+              "ci_low": -0.11126,
+              "ci_high": 0.07074
+            },
+            "pir": {
+              "beta": -0.00934,
+              "se": 0.00816,
+              "t": -1.1451,
+              "p": 0.252463,
+              "ci_low": -0.02533,
+              "ci_high": 0.00665
+            }
+          }
+        }
+      }
+    },
+    "model3_employed_mechanics_vs_blue_collar": {
+      "unweighted": {
+        "phq9_total": {
+          "n": 355,
+          "df": 350,
+          "r2": 0.03424,
+          "terms": {
+            "Intercept": {
+              "beta": 5.59015,
+              "se": 1.63325,
+              "t": 3.4227,
+              "p": 0.000693,
+              "ci_low": 2.38898,
+              "ci_high": 8.79132
+            },
+            "curr_mechanic": {
+              "beta": 0.3507,
+              "se": 0.53806,
+              "t": 0.6518,
+              "p": 0.514968,
+              "ci_low": -0.7039,
+              "ci_high": 1.40531
+            },
+            "age": {
+              "beta": -0.03069,
+              "se": 0.01587,
+              "t": -1.9337,
+              "p": 0.053961,
+              "ci_low": -0.06181,
+              "ci_high": 0.00042
+            },
+            "male": {
+              "beta": -1.4951,
+              "se": 1.45344,
+              "t": -1.0287,
+              "p": 0.304347,
+              "ci_low": -4.34385,
+              "ci_high": 1.35364
+            },
+            "pir": {
+              "beta": -0.19435,
+              "se": 0.10955,
+              "t": -1.7741,
+              "p": 0.076919,
+              "ci_low": -0.40906,
+              "ci_high": 0.02037
+            }
+          }
+        },
+        "crit_d_anhedonia_mood": {
+          "n": 355,
+          "df": 350,
+          "r2": 0.02068,
+          "terms": {
+            "Intercept": {
+              "beta": 1.23506,
+              "se": 0.42605,
+              "t": 2.8988,
+              "p": 0.003982,
+              "ci_low": 0.39999,
+              "ci_high": 2.07012
+            },
+            "curr_mechanic": {
+              "beta": -0.11339,
+              "se": 0.12075,
+              "t": -0.939,
+              "p": 0.348364,
+              "ci_low": -0.35006,
+              "ci_high": 0.12328
+            },
+            "age": {
+              "beta": -0.00284,
+              "se": 0.00402,
+              "t": -0.7052,
+              "p": 0.481155,
+              "ci_low": -0.01072,
+              "ci_high": 0.00505
+            },
+            "male": {
+              "beta": -0.47646,
+              "se": 0.39015,
+              "t": -1.2212,
+              "p": 0.222824,
+              "ci_low": -1.24116,
+              "ci_high": 0.28823
+            },
+            "pir": {
+              "beta": -0.05526,
+              "se": 0.03122,
+              "t": -1.7701,
+              "p": 0.077585,
+              "ci_low": -0.11645,
+              "ci_high": 0.00593
+            }
+          }
+        },
+        "anhedonia_score": {
+          "n": 355,
+          "df": 350,
+          "r2": 0.01869,
+          "terms": {
+            "Intercept": {
+              "beta": 0.62424,
+              "se": 0.32222,
+              "t": 1.9373,
+              "p": 0.053512,
+              "ci_low": -0.00731,
+              "ci_high": 1.25579
+            },
+            "curr_mechanic": {
+              "beta": -0.0694,
+              "se": 0.06717,
+              "t": -1.0331,
+              "p": 0.302253,
+              "ci_low": -0.20106,
+              "ci_high": 0.06226
+            },
+            "age": {
+              "beta": 0.00042,
+              "se": 0.00256,
+              "t": 0.1632,
+              "p": 0.870458,
+              "ci_low": -0.00459,
+              "ci_high": 0.00543
+            },
+            "male": {
+              "beta": -0.33196,
+              "se": 0.31328,
+              "t": -1.0596,
+              "p": 0.290039,
+              "ci_low": -0.94599,
+              "ci_high": 0.28207
+            },
+            "pir": {
+              "beta": -0.03111,
+              "se": 0.01961,
+              "t": -1.5864,
+              "p": 0.113548,
+              "ci_low": -0.06956,
+              "ci_high": 0.00733
+            }
+          }
+        },
+        "crit_e_arousal_sleep_conc": {
+          "n": 355,
+          "df": 350,
+          "r2": 0.02821,
+          "terms": {
+            "Intercept": {
+              "beta": 1.53627,
+              "se": 0.65752,
+              "t": 2.3364,
+              "p": 0.020032,
+              "ci_low": 0.24752,
+              "ci_high": 2.82501
+            },
+            "curr_mechanic": {
+              "beta": 0.27496,
+              "se": 0.23255,
+              "t": 1.1824,
+              "p": 0.237864,
+              "ci_low": -0.18084,
+              "ci_high": 0.73075
+            },
+            "age": {
+              "beta": -0.01316,
+              "se": 0.00632,
+              "t": -2.0815,
+              "p": 0.038113,
+              "ci_low": -0.02554,
+              "ci_high": -0.00077
+            },
+            "male": {
+              "beta": -0.01065,
+              "se": 0.56265,
+              "t": -0.0189,
+              "p": 0.984904,
+              "ci_low": -1.11345,
+              "ci_high": 1.09215
+            },
+            "pir": {
+              "beta": -0.05303,
+              "se": 0.0439,
+              "t": -1.2081,
+              "p": 0.227835,
+              "ci_low": -0.13908,
+              "ci_high": 0.03301
+            }
+          }
+        },
+        "dpq100_clean": {
+          "n": 355,
+          "df": 350,
+          "r2": 0.03113,
+          "terms": {
+            "Intercept": {
+              "beta": 0.50739,
+              "se": 0.32279,
+              "t": 1.5719,
+              "p": 0.116885,
+              "ci_low": -0.12529,
+              "ci_high": 1.14006
+            },
+            "curr_mechanic": {
+              "beta": 0.01728,
+              "se": 0.05971,
+              "t": 0.2894,
+              "p": 0.772468,
+              "ci_low": -0.09975,
+              "ci_high": 0.13431
+            },
+            "age": {
+              "beta": -0.0007,
+              "se": 0.00144,
+              "t": -0.486,
+              "p": 0.627237,
+              "ci_low": -0.00352,
+              "ci_high": 0.00212
+            },
+            "male": {
+              "beta": -0.24957,
+              "se": 0.32243,
+              "t": -0.774,
+              "p": 0.439438,
+              "ci_low": -0.88153,
+              "ci_high": 0.38239
+            },
+            "pir": {
+              "beta": -0.03474,
+              "se": 0.01341,
+              "t": -2.591,
+              "p": 0.009969,
+              "ci_low": -0.06102,
+              "ci_high": -0.00846
+            }
+          }
+        },
+        "mod_severe_distress": {
+          "n": 355,
+          "df": 350,
+          "r2": 0.03587,
+          "terms": {
+            "Intercept": {
+              "beta": 0.22946,
+              "se": 0.16637,
+              "t": 1.3792,
+              "p": 0.168714,
+              "ci_low": -0.09663,
+              "ci_high": 0.55555
+            },
+            "curr_mechanic": {
+              "beta": -0.00484,
+              "se": 0.02901,
+              "t": -0.1669,
+              "p": 0.867521,
+              "ci_low": -0.06169,
+              "ci_high": 0.05201
+            },
+            "age": {
+              "beta": -0.00153,
+              "se": 0.00094,
+              "t": -1.6226,
+              "p": 0.105573,
+              "ci_low": -0.00337,
+              "ci_high": 0.00032
+            },
+            "male": {
+              "beta": -0.06984,
+              "se": 0.14763,
+              "t": -0.4731,
+              "p": 0.636431,
+              "ci_low": -0.3592,
+              "ci_high": 0.21951
+            },
+            "pir": {
+              "beta": -0.0148,
+              "se": 0.00634,
+              "t": -2.3338,
+              "p": 0.02017,
+              "ci_low": -0.02723,
+              "ci_high": -0.00237
+            }
+          }
+        },
+        "func_impairment_any": {
+          "n": 355,
+          "df": 350,
+          "r2": 0.03679,
+          "terms": {
+            "Intercept": {
+              "beta": 0.37506,
+              "se": 0.20617,
+              "t": 1.8191,
+              "p": 0.069743,
+              "ci_low": -0.02904,
+              "ci_high": 0.77916
+            },
+            "curr_mechanic": {
+              "beta": 0.02472,
+              "se": 0.04936,
+              "t": 0.5009,
+              "p": 0.616742,
+              "ci_low": -0.07202,
+              "ci_high": 0.12147
+            },
+            "age": {
+              "beta": -0.00122,
+              "se": 0.00119,
+              "t": -1.0312,
+              "p": 0.303143,
+              "ci_low": -0.00355,
+              "ci_high": 0.0011
+            },
+            "male": {
+              "beta": -0.12884,
+              "se": 0.20179,
+              "t": -0.6385,
+              "p": 0.523584,
+              "ci_low": -0.52435,
+              "ci_high": 0.26667
+            },
+            "pir": {
+              "beta": -0.02948,
+              "se": 0.01053,
+              "t": -2.8004,
+              "p": 0.005387,
+              "ci_low": -0.05012,
+              "ci_high": -0.00885
+            }
+          }
+        }
+      },
+      "weighted": {
+        "phq9_total": {
+          "n": 355,
+          "df": 350,
+          "r2": 0.01905,
+          "terms": {
+            "Intercept": {
+              "beta": 4.15048,
+              "se": 1.73188,
+              "t": 2.3965,
+              "p": 0.017076,
+              "ci_low": 0.75599,
+              "ci_high": 7.54497
+            },
+            "curr_mechanic": {
+              "beta": 0.08462,
+              "se": 0.51875,
+              "t": 0.1631,
+              "p": 0.870518,
+              "ci_low": -0.93213,
+              "ci_high": 1.10137
+            },
+            "age": {
+              "beta": -0.01731,
+              "se": 0.01539,
+              "t": -1.1242,
+              "p": 0.261687,
+              "ci_low": -0.04748,
+              "ci_high": 0.01287
+            },
+            "male": {
+              "beta": -0.91774,
+              "se": 1.64535,
+              "t": -0.5578,
+              "p": 0.577354,
+              "ci_low": -4.14262,
+              "ci_high": 2.30714
+            },
+            "pir": {
+              "beta": -0.17579,
+              "se": 0.13234,
+              "t": -1.3283,
+              "p": 0.18494,
+              "ci_low": -0.43517,
+              "ci_high": 0.0836
+            }
+          }
+        },
+        "crit_d_anhedonia_mood": {
+          "n": 355,
+          "df": 350,
+          "r2": 0.02226,
+          "terms": {
+            "Intercept": {
+              "beta": 0.93988,
+              "se": 0.49366,
+              "t": 1.9039,
+              "p": 0.057741,
+              "ci_low": -0.02769,
+              "ci_high": 1.90746
+            },
+            "curr_mechanic": {
+              "beta": -0.12249,
+              "se": 0.11797,
+              "t": -1.0383,
+              "p": 0.299826,
+              "ci_low": -0.3537,
+              "ci_high": 0.10872
+            },
+            "age": {
+              "beta": -0.00213,
+              "se": 0.00378,
+              "t": -0.5638,
+              "p": 0.573237,
+              "ci_low": -0.00953,
+              "ci_high": 0.00527
+            },
+            "male": {
+              "beta": -0.26327,
+              "se": 0.46653,
+              "t": -0.5643,
+              "p": 0.572909,
+              "ci_low": -1.17767,
+              "ci_high": 0.65114
+            },
+            "pir": {
+              "beta": -0.05858,
+              "se": 0.03257,
+              "t": -1.7986,
+              "p": 0.072943,
+              "ci_low": -0.12242,
+              "ci_high": 0.00526
+            }
+          }
+        },
+        "anhedonia_score": {
+          "n": 355,
+          "df": 350,
+          "r2": 0.02994,
+          "terms": {
+            "Intercept": {
+              "beta": 0.61553,
+              "se": 0.46046,
+              "t": 1.3368,
+              "p": 0.182167,
+              "ci_low": -0.28698,
+              "ci_high": 1.51804
+            },
+            "curr_mechanic": {
+              "beta": -0.05778,
+              "se": 0.06801,
+              "t": -0.8497,
+              "p": 0.396093,
+              "ci_low": -0.19108,
+              "ci_high": 0.07551
+            },
+            "age": {
+              "beta": 1e-05,
+              "se": 0.00213,
+              "t": 0.0055,
+              "p": 0.995617,
+              "ci_low": -0.00415,
+              "ci_high": 0.00418
+            },
+            "male": {
+              "beta": -0.33843,
+              "se": 0.45989,
+              "t": -0.7359,
+              "p": 0.462287,
+              "ci_low": -1.2398,
+              "ci_high": 0.56295
+            },
+            "pir": {
+              "beta": -0.0317,
+              "se": 0.01906,
+              "t": -1.6632,
+              "p": 0.097159,
+              "ci_low": -0.06906,
+              "ci_high": 0.00566
+            }
+          }
+        },
+        "crit_e_arousal_sleep_conc": {
+          "n": 355,
+          "df": 350,
+          "r2": 0.01095,
+          "terms": {
+            "Intercept": {
+              "beta": 0.97789,
+              "se": 0.49784,
+              "t": 1.9643,
+              "p": 0.050292,
+              "ci_low": 0.00212,
+              "ci_high": 1.95367
+            },
+            "curr_mechanic": {
+              "beta": 0.19211,
+              "se": 0.25016,
+              "t": 0.7679,
+              "p": 0.44304,
+              "ci_low": -0.2982,
+              "ci_high": 0.68242
+            },
+            "age": {
+              "beta": -0.00689,
+              "se": 0.00647,
+              "t": -1.0646,
+              "p": 0.287771,
+              "ci_low": -0.01957,
+              "ci_high": 0.00579
+            },
+            "male": {
+              "beta": 0.14616,
+              "se": 0.41454,
+              "t": 0.3526,
+              "p": 0.724614,
+              "ci_low": -0.66634,
+              "ci_high": 0.95867
+            },
+            "pir": {
+              "beta": -0.03776,
+              "se": 0.05863,
+              "t": -0.6441,
+              "p": 0.519924,
+              "ci_low": -0.15267,
+              "ci_high": 0.07714
+            }
+          }
+        },
+        "dpq100_clean": {
+          "n": 355,
+          "df": 350,
+          "r2": 0.04998,
+          "terms": {
+            "Intercept": {
+              "beta": 0.50733,
+              "se": 0.45875,
+              "t": 1.1059,
+              "p": 0.269537,
+              "ci_low": -0.39183,
+              "ci_high": 1.40649
+            },
+            "curr_mechanic": {
+              "beta": -0.02236,
+              "se": 0.06125,
+              "t": -0.365,
+              "p": 0.715336,
+              "ci_low": -0.14241,
+              "ci_high": 0.0977
+            },
+            "age": {
+              "beta": 0.0011,
+              "se": 0.00177,
+              "t": 0.6196,
+              "p": 0.53595,
+              "ci_low": -0.00237,
+              "ci_high": 0.00456
+            },
+            "male": {
+              "beta": -0.31095,
+              "se": 0.45967,
+              "t": -0.6765,
+              "p": 0.499188,
+              "ci_low": -1.2119,
+              "ci_high": 0.59
+            },
+            "pir": {
+              "beta": -0.04076,
+              "se": 0.01689,
+              "t": -2.4137,
+              "p": 0.016306,
+              "ci_low": -0.07385,
+              "ci_high": -0.00766
+            }
+          }
+        },
+        "mod_severe_distress": {
+          "n": 355,
+          "df": 350,
+          "r2": 0.01822,
+          "terms": {
+            "Intercept": {
+              "beta": 0.1172,
+              "se": 0.08754,
+              "t": 1.3389,
+              "p": 0.181482,
+              "ci_low": -0.05437,
+              "ci_high": 0.28878
+            },
+            "curr_mechanic": {
+              "beta": -0.01187,
+              "se": 0.01722,
+              "t": -0.6891,
+              "p": 0.491206,
+              "ci_low": -0.04562,
+              "ci_high": 0.02189
+            },
+            "age": {
+              "beta": -0.00065,
+              "se": 0.00061,
+              "t": -1.0623,
+              "p": 0.288828,
+              "ci_low": -0.00185,
+              "ci_high": 0.00055
+            },
+            "male": {
+              "beta": -0.02456,
+              "se": 0.07359,
+              "t": -0.3337,
+              "p": 0.738814,
+              "ci_low": -0.16879,
+              "ci_high": 0.11968
+            },
+            "pir": {
+              "beta": -0.01041,
+              "se": 0.00559,
+              "t": -1.8605,
+              "p": 0.063651,
+              "ci_low": -0.02138,
+              "ci_high": 0.00056
+            }
+          }
+        },
+        "func_impairment_any": {
+          "n": 355,
+          "df": 350,
+          "r2": 0.03675,
+          "terms": {
+            "Intercept": {
+              "beta": 0.31146,
+              "se": 0.23746,
+              "t": 1.3116,
+              "p": 0.190508,
+              "ci_low": -0.15397,
+              "ci_high": 0.77689
+            },
+            "curr_mechanic": {
+              "beta": -0.00303,
+              "se": 0.05267,
+              "t": -0.0576,
+              "p": 0.954135,
+              "ci_low": -0.10626,
+              "ci_high": 0.1002
+            },
+            "age": {
+              "beta": 0.00018,
+              "se": 0.0015,
+              "t": 0.1207,
+              "p": 0.904017,
+              "ci_low": -0.00277,
+              "ci_high": 0.00313
+            },
+            "male": {
+              "beta": -0.11064,
+              "se": 0.2303,
+              "t": -0.4804,
+              "p": 0.63125,
+              "ci_low": -0.56203,
+              "ci_high": 0.34076
+            },
+            "pir": {
+              "beta": -0.03374,
+              "se": 0.01481,
+              "t": -2.2776,
+              "p": 0.023354,
+              "ci_low": -0.06277,
+              "ci_high": -0.0047
+            }
+          }
+        }
+      }
+    },
+    "model4_all_employed_adults_vet_x_mech": {
+      "phq9_total_weighted": {
+        "n": 12732,
+        "df": 12724,
+        "r2": 0.02398,
+        "terms": {
+          "Intercept": {
+            "beta": 3.49337,
+            "se": 0.12985,
+            "t": 26.9036,
+            "p": 0.0,
+            "ci_low": 3.23887,
+            "ci_high": 3.74788
+          },
+          "veteran": {
+            "beta": 0.04616,
+            "se": 0.15463,
+            "t": 0.2985,
+            "p": 0.765296,
+            "ci_low": -0.25692,
+            "ci_high": 0.34925
+          },
+          "curr_mechanic": {
+            "beta": -0.49339,
+            "se": 0.21846,
+            "t": -2.2585,
+            "p": 0.023932,
+            "ci_low": -0.92157,
+            "ci_high": -0.06521
+          },
+          "vet_x_mech": {
+            "beta": 0.29825,
+            "se": 0.52455,
+            "t": 0.5686,
+            "p": 0.569646,
+            "ci_low": -0.72986,
+            "ci_high": 1.32636
+          },
+          "age": {
+            "beta": -0.00661,
+            "se": 0.00266,
+            "t": -2.482,
+            "p": 0.013076,
+            "ci_low": -0.01183,
+            "ci_high": -0.00139
+          },
+          "male": {
+            "beta": -0.77697,
+            "se": 0.07794,
+            "t": -9.9694,
+            "p": 0.0,
+            "ci_low": -0.92972,
+            "ci_high": -0.62421
+          },
+          "pir": {
+            "beta": -0.15023,
+            "se": 0.02184,
+            "t": -6.8799,
+            "p": 0.0,
+            "ci_low": -0.19303,
+            "ci_high": -0.10743
+          },
+          "curr_gross_physical_labor_z": {
+            "beta": 0.15226,
+            "se": 0.04623,
+            "t": 3.2938,
+            "p": 0.000991,
+            "ci_low": 0.06166,
+            "ci_high": 0.24287
+          }
+        }
+      },
+      "phq9_total_unweighted": {
+        "n": 12732,
+        "df": 12724,
+        "r2": 0.02674,
+        "terms": {
+          "Intercept": {
+            "beta": 3.70992,
+            "se": 0.10829,
+            "t": 34.2595,
+            "p": 0.0,
+            "ci_low": 3.49768,
+            "ci_high": 3.92217
+          },
+          "veteran": {
+            "beta": 0.09315,
+            "se": 0.11827,
+            "t": 0.7876,
+            "p": 0.430937,
+            "ci_low": -0.13866,
+            "ci_high": 0.32496
+          },
+          "curr_mechanic": {
+            "beta": -0.32828,
+            "se": 0.1755,
+            "t": -1.8705,
+            "p": 0.061439,
+            "ci_low": -0.67226,
+            "ci_high": 0.01571
+          },
+          "vet_x_mech": {
+            "beta": 0.68482,
+            "se": 0.5288,
+            "t": 1.295,
+            "p": 0.195328,
+            "ci_low": -0.35163,
+            "ci_high": 1.72127
+          },
+          "age": {
+            "beta": -0.01153,
+            "se": 0.00218,
+            "t": -5.2948,
+            "p": 0.0,
+            "ci_low": -0.0158,
+            "ci_high": -0.00727
+          },
+          "male": {
+            "beta": -0.89071,
+            "se": 0.0648,
+            "t": -13.7454,
+            "p": 0.0,
+            "ci_low": -1.01772,
+            "ci_high": -0.7637
+          },
+          "pir": {
+            "beta": -0.15019,
+            "se": 0.01837,
+            "t": -8.1781,
+            "p": 0.0,
+            "ci_low": -0.18619,
+            "ci_high": -0.1142
+          },
+          "curr_gross_physical_labor_z": {
+            "beta": 0.10728,
+            "se": 0.03664,
+            "t": 2.9278,
+            "p": 0.003419,
+            "ci_low": 0.03546,
+            "ci_high": 0.1791
+          }
+        }
+      }
+    }
+  },
+  "va_ptsd_and_trials_summary": {
+    "va_counts": {
+      "total_rcts_studies": 622,
+      "total_intervention_arms": 1373,
+      "total_within_arm_outcome_rows": 6623,
+      "total_dichotomous_rows": 1643,
+      "military_veteran_incl_mixed_arms": 565,
+      "pure_military_veteran_arms": 377,
+      "skilled_mechanical_craft_arms": 0,
+      "raw_regex_audit_hits": [
+        {
+          "study_id": "ehlers2003_B",
+          "author_year": "ehlers2003",
+          "ncptsd_treatment_name": "Psychoeducation",
+          "treatment_name": "Self-help booklet",
+          "matched_term": "vehicle",
+          "desc_snippet": "Participants were given a 64-page booklet providing cognitive behavioral principles for the treatment of PTSD (Understanding Your Reactions to Trauma) and an additional 4-page sheet which focused on common avoidance beha"
+        },
+        {
+          "study_id": "sloan2012_A",
+          "author_year": "sloan2012",
+          "ncptsd_treatment_name": "Written Exposure Therapy (WET)",
+          "treatment_name": "Written exposure therapy",
+          "matched_term": "vehicle",
+          "desc_snippet": "Exposure through writing about the same motor vehicle accident each session. Initial session focused on describing the event in detail and delving into deepest emotions and thoughts at the time of the accident; remaining"
+        },
+        {
+          "study_id": "vantwoutfrank2024_A",
+          "author_year": "vantwoutfrank2024",
+          "ncptsd_treatment_name": "Virtual reality exposure therapy (VRET) + Transcranial direct current stimulation (tDCS)",
+          "treatment_name": "Transcranial direct current stimulation (tDCS) + warzone virtual reality",
+          "matched_term": "vehicle",
+          "desc_snippet": "tDCS delivered using NeuroConn DC-Stimulator Plus to ventromedial prefrontal cortex with 2mA current, simultaneous with VR. Bravemind VR application included \"visual, auditory, haptic, and olfactory immersion into virtua"
+        },
+        {
+          "study_id": "vantwoutfrank2024_B",
+          "author_year": "vantwoutfrank2024",
+          "ncptsd_treatment_name": "Sham",
+          "treatment_name": "Sham direct current stimulation (DCS) + warzone virtual reality",
+          "matched_term": "vehicle",
+          "desc_snippet": "Sham DCS delivered using NeuroConn study mode to ventromedial prefrontal cortex with 10 \u00b5A current pulse over 15 milliseconds every 550 milliseconds and 3 ms peak current, simultaneous with VR. Bravemind VR application i"
+        }
+      ]
+    },
+    "effect_size_sign_verification": {
+      "pe_arms_checked": 195,
+      "pe_median_smd": 1.409,
+      "interpretation": "Uses AHRQ EPC-harmonized within-arm Cohen's d (-epc_calculated_within_arm); positive values uniformly indicate PTSD symptom reduction from baseline."
+    },
+    "modality_summary_rows": [
+      {
+        "scope": "All RCTs",
+        "modality_tier": "Skilled Mechanical / Craft / Trade",
+        "n_arms": 0,
+        "pct_of_scope_arms": 0.0,
+        "total_randomized_n": 0,
+        "completion_n_arms": 0,
+        "completion_mean_pct": null,
+        "completion_median_pct": null,
+        "dropout_implied_pct": null,
+        "within_smd_n_arms": 0,
+        "within_smd_mean": null,
+        "within_smd_median": null,
+        "remission_n_arms": 0,
+        "remission_mean_pct": null
+      },
+      {
+        "scope": "All RCTs",
+        "modality_tier": "Active Embodied / Physical / Skill-Based",
+        "n_arms": 49,
+        "pct_of_scope_arms": 3.57,
+        "total_randomized_n": 1543,
+        "completion_n_arms": 39,
+        "completion_mean_pct": 81.41,
+        "completion_median_pct": 83.33,
+        "dropout_implied_pct": 18.59,
+        "within_smd_n_arms": 38,
+        "within_smd_mean": 1.251,
+        "within_smd_median": 1.125,
+        "remission_n_arms": 7,
+        "remission_mean_pct": 50.46
+      },
+      {
+        "scope": "All RCTs",
+        "modality_tier": "Visuospatial / Somatic / Dual-Task",
+        "n_arms": 89,
+        "pct_of_scope_arms": 6.48,
+        "total_randomized_n": 2266,
+        "completion_n_arms": 63,
+        "completion_mean_pct": 85.25,
+        "completion_median_pct": 85.0,
+        "dropout_implied_pct": 14.75,
+        "within_smd_n_arms": 65,
+        "within_smd_mean": 1.554,
+        "within_smd_median": 1.316,
+        "remission_n_arms": 22,
+        "remission_mean_pct": 60.05
+      },
+      {
+        "scope": "All RCTs",
+        "modality_tier": "Verbal Trauma-Focused Psychotherapy",
+        "n_arms": 260,
+        "pct_of_scope_arms": 18.94,
+        "total_randomized_n": 12070,
+        "completion_n_arms": 228,
+        "completion_mean_pct": 72.79,
+        "completion_median_pct": 74.83,
+        "dropout_implied_pct": 27.21,
+        "within_smd_n_arms": 186,
+        "within_smd_mean": 1.642,
+        "within_smd_median": 1.286,
+        "remission_n_arms": 98,
+        "remission_mean_pct": 58.31
+      },
+      {
+        "scope": "All RCTs",
+        "modality_tier": "Non-Trauma Verbal / Mindfulness / Supportive",
+        "n_arms": 114,
+        "pct_of_scope_arms": 8.3,
+        "total_randomized_n": 4991,
+        "completion_n_arms": 85,
+        "completion_mean_pct": 73.52,
+        "completion_median_pct": 76.0,
+        "dropout_implied_pct": 26.48,
+        "within_smd_n_arms": 82,
+        "within_smd_mean": 1.076,
+        "within_smd_median": 0.902,
+        "remission_n_arms": 26,
+        "remission_mean_pct": 49.16
+      },
+      {
+        "scope": "All RCTs",
+        "modality_tier": "Pharmacotherapy & Biologic",
+        "n_arms": 175,
+        "pct_of_scope_arms": 12.75,
+        "total_randomized_n": 7048,
+        "completion_n_arms": 43,
+        "completion_mean_pct": 86.07,
+        "completion_median_pct": 90.0,
+        "dropout_implied_pct": 13.93,
+        "within_smd_n_arms": 98,
+        "within_smd_mean": 1.606,
+        "within_smd_median": 1.156,
+        "remission_n_arms": 17,
+        "remission_mean_pct": 44.8
+      },
+      {
+        "scope": "All RCTs",
+        "modality_tier": "Control / Waitlist / Placebo / TAU",
+        "n_arms": 629,
+        "pct_of_scope_arms": 45.81,
+        "total_randomized_n": 25146,
+        "completion_n_arms": 276,
+        "completion_mean_pct": 77.72,
+        "completion_median_pct": 80.37,
+        "dropout_implied_pct": 22.28,
+        "within_smd_n_arms": 154,
+        "within_smd_mean": 0.964,
+        "within_smd_median": 0.861,
+        "remission_n_arms": 141,
+        "remission_mean_pct": 33.68
+      },
+      {
+        "scope": "All RCTs",
+        "modality_tier": "Other Non-Pharmacologic",
+        "n_arms": 57,
+        "pct_of_scope_arms": 4.15,
+        "total_randomized_n": 2992,
+        "completion_n_arms": 41,
+        "completion_mean_pct": 79.69,
+        "completion_median_pct": 80.0,
+        "dropout_implied_pct": 20.31,
+        "within_smd_n_arms": 47,
+        "within_smd_mean": 1.392,
+        "within_smd_median": 1.096,
+        "remission_n_arms": 11,
+        "remission_mean_pct": 53.8
+      },
+      {
+        "scope": "Military/Veteran (incl. Mixed)",
+        "modality_tier": "Skilled Mechanical / Craft / Trade",
+        "n_arms": 0,
+        "pct_of_scope_arms": 0.0,
+        "total_randomized_n": 0,
+        "completion_n_arms": 0,
+        "completion_mean_pct": null,
+        "completion_median_pct": null,
+        "dropout_implied_pct": null,
+        "within_smd_n_arms": 0,
+        "within_smd_mean": null,
+        "within_smd_median": null,
+        "remission_n_arms": 0,
+        "remission_mean_pct": null
+      },
+      {
+        "scope": "Military/Veteran (incl. Mixed)",
+        "modality_tier": "Active Embodied / Physical / Skill-Based",
+        "n_arms": 26,
+        "pct_of_scope_arms": 4.6,
+        "total_randomized_n": 848,
+        "completion_n_arms": 20,
+        "completion_mean_pct": 80.34,
+        "completion_median_pct": 83.16,
+        "dropout_implied_pct": 19.66,
+        "within_smd_n_arms": 20,
+        "within_smd_mean": 1.135,
+        "within_smd_median": 1.104,
+        "remission_n_arms": 4,
+        "remission_mean_pct": 44.05
+      },
+      {
+        "scope": "Military/Veteran (incl. Mixed)",
+        "modality_tier": "Visuospatial / Somatic / Dual-Task",
+        "n_arms": 37,
+        "pct_of_scope_arms": 6.55,
+        "total_randomized_n": 867,
+        "completion_n_arms": 26,
+        "completion_mean_pct": 87.08,
+        "completion_median_pct": 89.47,
+        "dropout_implied_pct": 12.92,
+        "within_smd_n_arms": 27,
+        "within_smd_mean": 1.095,
+        "within_smd_median": 0.91,
+        "remission_n_arms": 6,
+        "remission_mean_pct": 50.34
+      },
+      {
+        "scope": "Military/Veteran (incl. Mixed)",
+        "modality_tier": "Verbal Trauma-Focused Psychotherapy",
+        "n_arms": 95,
+        "pct_of_scope_arms": 16.81,
+        "total_randomized_n": 5939,
+        "completion_n_arms": 88,
+        "completion_mean_pct": 63.51,
+        "completion_median_pct": 64.7,
+        "dropout_implied_pct": 36.49,
+        "within_smd_n_arms": 61,
+        "within_smd_mean": 1.349,
+        "within_smd_median": 1.07,
+        "remission_n_arms": 25,
+        "remission_mean_pct": 43.91
+      },
+      {
+        "scope": "Military/Veteran (incl. Mixed)",
+        "modality_tier": "Non-Trauma Verbal / Mindfulness / Supportive",
+        "n_arms": 54,
+        "pct_of_scope_arms": 9.56,
+        "total_randomized_n": 2285,
+        "completion_n_arms": 42,
+        "completion_mean_pct": 75.52,
+        "completion_median_pct": 76.77,
+        "dropout_implied_pct": 24.48,
+        "within_smd_n_arms": 38,
+        "within_smd_mean": 0.814,
+        "within_smd_median": 0.752,
+        "remission_n_arms": 13,
+        "remission_mean_pct": 37.57
+      },
+      {
+        "scope": "Military/Veteran (incl. Mixed)",
+        "modality_tier": "Pharmacotherapy & Biologic",
+        "n_arms": 73,
+        "pct_of_scope_arms": 12.92,
+        "total_randomized_n": 2561,
+        "completion_n_arms": 15,
+        "completion_mean_pct": 86.48,
+        "completion_median_pct": 83.9,
+        "dropout_implied_pct": 13.52,
+        "within_smd_n_arms": 43,
+        "within_smd_mean": 1.418,
+        "within_smd_median": 0.94,
+        "remission_n_arms": 6,
+        "remission_mean_pct": 65.6
+      },
+      {
+        "scope": "Military/Veteran (incl. Mixed)",
+        "modality_tier": "Control / Waitlist / Placebo / TAU",
+        "n_arms": 253,
+        "pct_of_scope_arms": 44.78,
+        "total_randomized_n": 10581,
+        "completion_n_arms": 106,
+        "completion_mean_pct": 75.05,
+        "completion_median_pct": 78.44,
+        "dropout_implied_pct": 24.95,
+        "within_smd_n_arms": 38,
+        "within_smd_mean": 1.088,
+        "within_smd_median": 1.013,
+        "remission_n_arms": 32,
+        "remission_mean_pct": 30.14
+      },
+      {
+        "scope": "Military/Veteran (incl. Mixed)",
+        "modality_tier": "Other Non-Pharmacologic",
+        "n_arms": 27,
+        "pct_of_scope_arms": 4.78,
+        "total_randomized_n": 1437,
+        "completion_n_arms": 20,
+        "completion_mean_pct": 72.73,
+        "completion_median_pct": 71.2,
+        "dropout_implied_pct": 27.27,
+        "within_smd_n_arms": 23,
+        "within_smd_mean": 1.444,
+        "within_smd_median": 1.074,
+        "remission_n_arms": 4,
+        "remission_mean_pct": 57.81
+      },
+      {
+        "scope": "Veteran/Military Only",
+        "modality_tier": "Skilled Mechanical / Craft / Trade",
+        "n_arms": 0,
+        "pct_of_scope_arms": 0.0,
+        "total_randomized_n": 0,
+        "completion_n_arms": 0,
+        "completion_mean_pct": null,
+        "completion_median_pct": null,
+        "dropout_implied_pct": null,
+        "within_smd_n_arms": 0,
+        "within_smd_mean": null,
+        "within_smd_median": null,
+        "remission_n_arms": 0,
+        "remission_mean_pct": null
+      },
+      {
+        "scope": "Veteran/Military Only",
+        "modality_tier": "Active Embodied / Physical / Skill-Based",
+        "n_arms": 20,
+        "pct_of_scope_arms": 5.31,
+        "total_randomized_n": 607,
+        "completion_n_arms": 15,
+        "completion_mean_pct": 85.31,
+        "completion_median_pct": 86.11,
+        "dropout_implied_pct": 14.69,
+        "within_smd_n_arms": 15,
+        "within_smd_mean": 1.196,
+        "within_smd_median": 1.123,
+        "remission_n_arms": 3,
+        "remission_mean_pct": 41.57
+      },
+      {
+        "scope": "Veteran/Military Only",
+        "modality_tier": "Visuospatial / Somatic / Dual-Task",
+        "n_arms": 21,
+        "pct_of_scope_arms": 5.57,
+        "total_randomized_n": 432,
+        "completion_n_arms": 14,
+        "completion_mean_pct": 86.69,
+        "completion_median_pct": 90.1,
+        "dropout_implied_pct": 13.31,
+        "within_smd_n_arms": 18,
+        "within_smd_mean": 1.068,
+        "within_smd_median": 0.879,
+        "remission_n_arms": 3,
+        "remission_mean_pct": 40.48
+      },
+      {
+        "scope": "Veteran/Military Only",
+        "modality_tier": "Verbal Trauma-Focused Psychotherapy",
+        "n_arms": 61,
+        "pct_of_scope_arms": 16.18,
+        "total_randomized_n": 3626,
+        "completion_n_arms": 57,
+        "completion_mean_pct": 64.03,
+        "completion_median_pct": 65.0,
+        "dropout_implied_pct": 35.97,
+        "within_smd_n_arms": 41,
+        "within_smd_mean": 1.491,
+        "within_smd_median": 1.107,
+        "remission_n_arms": 13,
+        "remission_mean_pct": 39.33
+      },
+      {
+        "scope": "Veteran/Military Only",
+        "modality_tier": "Non-Trauma Verbal / Mindfulness / Supportive",
+        "n_arms": 44,
+        "pct_of_scope_arms": 11.67,
+        "total_randomized_n": 1886,
+        "completion_n_arms": 33,
+        "completion_mean_pct": 73.76,
+        "completion_median_pct": 76.0,
+        "dropout_implied_pct": 26.24,
+        "within_smd_n_arms": 31,
+        "within_smd_mean": 0.841,
+        "within_smd_median": 0.805,
+        "remission_n_arms": 12,
+        "remission_mean_pct": 36.16
+      },
+      {
+        "scope": "Veteran/Military Only",
+        "modality_tier": "Pharmacotherapy & Biologic",
+        "n_arms": 43,
+        "pct_of_scope_arms": 11.41,
+        "total_randomized_n": 1147,
+        "completion_n_arms": 9,
+        "completion_mean_pct": 80.23,
+        "completion_median_pct": 80.95,
+        "dropout_implied_pct": 19.77,
+        "within_smd_n_arms": 32,
+        "within_smd_mean": 1.09,
+        "within_smd_median": 0.804,
+        "remission_n_arms": 2,
+        "remission_mean_pct": 55.68
+      },
+      {
+        "scope": "Veteran/Military Only",
+        "modality_tier": "Control / Waitlist / Placebo / TAU",
+        "n_arms": 168,
+        "pct_of_scope_arms": 44.56,
+        "total_randomized_n": 6594,
+        "completion_n_arms": 71,
+        "completion_mean_pct": 74.35,
+        "completion_median_pct": 78.26,
+        "dropout_implied_pct": 25.65,
+        "within_smd_n_arms": 24,
+        "within_smd_mean": 0.841,
+        "within_smd_median": 0.715,
+        "remission_n_arms": 22,
+        "remission_mean_pct": 25.84
+      },
+      {
+        "scope": "Veteran/Military Only",
+        "modality_tier": "Other Non-Pharmacologic",
+        "n_arms": 20,
+        "pct_of_scope_arms": 5.31,
+        "total_randomized_n": 918,
+        "completion_n_arms": 15,
+        "completion_mean_pct": 75.55,
+        "completion_median_pct": 72.4,
+        "dropout_implied_pct": 24.45,
+        "within_smd_n_arms": 18,
+        "within_smd_mean": 1.436,
+        "within_smd_median": 0.923,
+        "remission_n_arms": 3,
+        "remission_mean_pct": 50.0
+      }
+    ],
+    "modality_tests_military_veteran": {
+      "completion_embodied_vs_verbal_tf_mil": {
+        "n1": 20,
+        "n2": 88,
+        "mean1": 80.3385,
+        "mean2": 63.5136,
+        "diff": 16.8249,
+        "se": 4.6379,
+        "t": 3.6277,
+        "df": 27.45,
+        "p": 0.001154
+      },
+      "completion_visuospatial_vs_verbal_tf_mil": {
+        "n1": 26,
+        "n2": 88,
+        "mean1": 87.0792,
+        "mean2": 63.5136,
+        "diff": 23.5656,
+        "se": 3.4186,
+        "t": 6.8933,
+        "df": 50.39,
+        "p": 0.0
+      },
+      "completion_nontrauma_vs_verbal_tf_mil": {
+        "n1": 42,
+        "n2": 88,
+        "mean1": 75.5195,
+        "mean2": 63.5136,
+        "diff": 12.0059,
+        "se": 3.588,
+        "t": 3.3461,
+        "df": 74.96,
+        "p": 0.001283
+      },
+      "effect_size_embodied_vs_verbal_tf_mil": {
+        "n1": 20,
+        "n2": 61,
+        "mean1": 1.1353,
+        "mean2": 1.3491,
+        "diff": -0.2138,
+        "se": 0.2129,
+        "t": -1.0042,
+        "df": 69.51,
+        "p": 0.318756
+      },
+      "effect_size_visuospatial_vs_verbal_tf_mil": {
+        "n1": 27,
+        "n2": 61,
+        "mean1": 1.0954,
+        "mean2": 1.3491,
+        "diff": -0.2536,
+        "se": 0.2605,
+        "t": -0.9735,
+        "df": 60.76,
+        "p": 0.334157
+      }
+    },
+    "clinicaltrials_scan": {
+      "total_curated_veteran_hands_on_trials": 24,
+      "skilled_mechanical_craft_trials": 0,
+      "by_category": {
+        "Animal-Assisted / Service-Dog Training": 8,
+        "Physical / Mind-Body Movement": 8,
+        "Occupational / Vocational Rehab": 5,
+        "Behavioral Activation / Functional Activity": 2,
+        "Outdoor / Recreational / Horticultural": 1
+      }
+    }
+  }
+}

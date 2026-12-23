@@ -1,0 +1,730 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Honoring Chuck — Veteran PTSD &amp; Mechanical/Kinesthetic Skills Data Explorer</title>
+<style>
+  :root {
+    --bg: #f8fafc;
+    --card: #ffffff;
+    --ink: #0f172a;
+    --muted: #475569;
+    --border: #e2e8f0;
+    --accent: #b45309;
+    --accent-soft: #fef3c7;
+    --blue: #1d4ed8;
+    --green: #15803d;
+    --red: #b91c1c;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--ink);
+    font-family: "Segoe UI", -apple-system, BlinkMacSystemFont, Roboto, Arial, sans-serif;
+    line-height: 1.55;
+  }
+  header {
+    background: linear-gradient(135deg, #0f172a 0%, #1e293b 60%, #78350f 100%);
+    color: #f8fafc;
+    padding: 36px 24px 30px;
+    border-bottom: 4px solid #d97706;
+  }
+  .wrap { max-width: 1120px; margin: 0 auto; padding: 0 20px; }
+  .badge {
+    display: inline-block;
+    background: rgba(217, 119, 6, 0.25);
+    border: 1px solid #f59e0b;
+    color: #fde68a;
+    font-size: 12px;
+    font-weight: 600;
+    padding: 4px 10px;
+    border-radius: 999px;
+    letter-spacing: 0.4px;
+    margin-bottom: 10px;
+  }
+  h1 { margin: 0 0 8px; font-size: 28px; letter-spacing: -0.3px; }
+  header p { margin: 0; color: #cbd5e1; max-width: 820px; font-size: 14.5px; }
+  main { padding: 28px 0 60px; }
+  .kpi-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+    gap: 16px;
+    margin-bottom: 26px;
+  }
+  .kpi {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    padding: 18px 20px;
+    box-shadow: 0 1px 3px rgba(15,23,42,0.05);
+  }
+  .kpi.highlight { border-left: 4px solid #d97706; background: #fffbeb; }
+  .kpi-label { font-size: 12px; font-weight: 700; text-transform: uppercase; color: var(--muted); letter-spacing: 0.4px; }
+  .kpi-val { font-size: 28px; font-weight: 800; margin: 6px 0 4px; color: var(--ink); }
+  .kpi-sub { font-size: 12.5px; color: var(--muted); }
+  .section {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    padding: 24px;
+    margin-bottom: 24px;
+    box-shadow: 0 1px 4px rgba(15,23,42,0.04);
+  }
+  .section h2 { margin: 0 0 6px; font-size: 20px; color: var(--ink); }
+  .section-sub { margin: 0 0 18px; color: var(--muted); font-size: 13.5px; }
+  .svg-box {
+    width: 100%;
+    overflow-x: auto;
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    padding: 8px;
+    background: #fff;
+    margin-bottom: 16px;
+  }
+  .svg-box svg { width: 100%; height: auto; display: block; }
+  .controls {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    align-items: center;
+    margin-bottom: 12px;
+  }
+  input[type="search"], select {
+    padding: 8px 12px;
+    border: 1px solid #cbd5e1;
+    border-radius: 6px;
+    font-size: 13.5px;
+    background: #fff;
+  }
+  .table-wrap { overflow-x: auto; }
+  table { width: 100%; border-collapse: collapse; font-size: 13px; }
+  th, td { padding: 9px 10px; border-bottom: 1px solid var(--border); text-align: left; }
+  th {
+    background: #f1f5f9;
+    font-weight: 700;
+    color: #1e293b;
+    cursor: pointer;
+    user-select: none;
+    white-space: nowrap;
+  }
+  th:hover { background: #e2e8f0; }
+  tr.mech-row { background: #fef3c7 !important; font-weight: 700; }
+  tr.gap-row { background: #fee2e2 !important; font-weight: 700; color: #991b1b; }
+  tr:hover { background: #f8fafc; }
+  .num { text-align: right; font-variant-numeric: tabular-nums; }
+  .callout {
+    background: #f1f5f9;
+    border-left: 4px solid #1d4ed8;
+    padding: 14px 16px;
+    border-radius: 0 8px 8px 0;
+    font-size: 13.5px;
+    margin-top: 14px;
+  }
+  footer { text-align: center; color: var(--muted); font-size: 12px; padding: 20px; border-top: 1px solid var(--border); }
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <div class="badge">DEDICATED IN HONOR OF CHUCK · VETERAN &amp; SKILLED MECHANIC</div>
+    <h1>Kinesthetic &amp; Mechanical Skills Training for PTSD Easement in Veterans</h1>
+    <p>Interactive Empirical Data Explorer combining U.S. Dept. of Labor <strong>O*NET 29.1</strong>, pooled <strong>CDC NHANES 2007–2014</strong> (2,511 U.S. Veterans), the official <strong>VA PTSD-Repository</strong> (622 RCTs / 1,373 Arms), and <strong>ClinicalTrials.gov</strong> — structured for Google Co-Scientist hypothesis generation.</p>
+  </div>
+</header>
+
+<main class="wrap">
+  <div class="kpi-grid">
+    <div class="kpi highlight">
+      <div class="kpi-label">O*NET 29.1 Mechanic Rank</div>
+      <div class="kpi-val">#1 of 22</div>
+      <div class="kpi-sub">Mechanics (Code 20) rank #1 simultaneously in Diagnostic Mastery (z=+2.44) &amp; Kinesthetic/3D Visuospatial Precision (z=+1.63)</div>
+    </div>
+    <div class="kpi highlight">
+      <div class="kpi-label">Clinical Trial White-Space Gap</div>
+      <div class="kpi-val">0 / 1,373</div>
+      <div class="kpi-sub">VA PTSD-Repository RCT arms (and 0 ClinicalTrials.gov veteran pilots) testing skilled mechanical/trade craft</div>
+    </div>
+    <div class="kpi">
+      <div class="kpi-label">Embodied &amp; Visuospatial Retention</div>
+      <div class="kpi-val">80.3% – 87.1%</div>
+      <div class="kpi-sub">Mil/Vet completion vs. 63.5% in Verbal Trauma Therapy (p ≤ 0.0012; ~half the dropout)</div>
+    </div>
+    <div class="kpi">
+      <div class="kpi-label">NHANES Active Veteran Mechanics</div>
+      <div class="kpi-val">1.4% Severe</div>
+      <div class="kpi-sub">Lowest Mod-Severe Distress &amp; Anhedonia (0.26) vs. 6.8% &amp; 0.67 in Former Mechanics (p=0.005)</div>
+    </div>
+  </div>
+
+  <div class="section">
+    <h2>1. The Mechanic Skill Signature (U.S. Dept. of Labor O*NET 29.1)</h2>
+    <p class="section-sub">Quantifying why a skilled mechanic's craft (SOC 49 / NHANES Code 20) is cognitively diagnostic and visuospatially precise rather than brute manual labor.</p>
+    <div class="svg-box"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 940 560" width="940" height="560">
+<defs><style>
+text { font-family: "Segoe UI", -apple-system, BlinkMacSystemFont, Arial, sans-serif; }
+.title { font-size: 18px; font-weight: 700; fill: #0f172a; }
+.sub { font-size: 12px; fill: #475569; }
+.axis-lbl { font-size: 12.5px; font-weight: 600; fill: #1e293b; }
+.tick { font-size: 11px; fill: #64748b; }
+.pt-lbl { font-size: 10.5px; fill: #334155; }
+.mech-lbl { font-size: 12px; font-weight: 700; fill: #b45309; }
+</style></defs>
+<rect width="940" height="560" fill="#ffffff" rx="8"/>
+<text x="32" y="34" class="title">Figure 1. The Mechanic Skill Signature Across All 22 U.S. Occupation Groups (O*NET 29.1)</text>
+<text x="32" y="54" class="sub">Separating Skilled Diagnostic Troubleshooting &amp; 3D Visuospatial-Motor Precision from Brute Physical Labor (Color = Gross Physical Labor z)</text>
+<rect x="345.5" y="82.0" width="374.5" height="303.0" fill="#fef3c7" fill-opacity="0.32"/>
+<text x="712.0" y="100.0" text-anchor="end" font-size="10.5" font-weight="600" fill="#92400e">High Kinesthetic + High Diagnostic Mastery Zone</text>
+<line x1="182.7" y1="82" x2="182.7" y2="486" stroke="#e2e8f0" stroke-width="1.0"/>
+<text x="182.7" y="504" text-anchor="middle" class="tick">-1.0</text>
+<line x1="264.1" y1="82" x2="264.1" y2="486" stroke="#e2e8f0" stroke-width="1.0"/>
+<text x="264.1" y="504" text-anchor="middle" class="tick">-0.5</text>
+<line x1="345.5" y1="82" x2="345.5" y2="486" stroke="#94a3b8" stroke-width="1.4"/>
+<text x="345.5" y="504" text-anchor="middle" class="tick">+0.0</text>
+<line x1="426.9" y1="82" x2="426.9" y2="486" stroke="#e2e8f0" stroke-width="1.0"/>
+<text x="426.9" y="504" text-anchor="middle" class="tick">+0.5</text>
+<line x1="508.3" y1="82" x2="508.3" y2="486" stroke="#e2e8f0" stroke-width="1.0"/>
+<text x="508.3" y="504" text-anchor="middle" class="tick">+1.0</text>
+<line x1="589.7" y1="82" x2="589.7" y2="486" stroke="#e2e8f0" stroke-width="1.0"/>
+<text x="589.7" y="504" text-anchor="middle" class="tick">+1.5</text>
+<line x1="671.2" y1="82" x2="671.2" y2="486" stroke="#e2e8f0" stroke-width="1.0"/>
+<text x="671.2" y="504" text-anchor="middle" class="tick">+2.0</text>
+<line x1="85" y1="469.2" x2="720" y2="469.2" stroke="#e2e8f0" stroke-width="1.0"/>
+<text x="75" y="473.2" text-anchor="end" class="tick">-1.0</text>
+<line x1="85" y1="385.0" x2="720" y2="385.0" stroke="#94a3b8" stroke-width="1.4"/>
+<text x="75" y="389.0" text-anchor="end" class="tick">+0.0</text>
+<line x1="85" y1="300.8" x2="720" y2="300.8" stroke="#e2e8f0" stroke-width="1.0"/>
+<text x="75" y="304.8" text-anchor="end" class="tick">+1.0</text>
+<line x1="85" y1="216.7" x2="720" y2="216.7" stroke="#e2e8f0" stroke-width="1.0"/>
+<text x="75" y="220.7" text-anchor="end" class="tick">+2.0</text>
+<line x1="85" y1="132.5" x2="720" y2="132.5" stroke="#e2e8f0" stroke-width="1.0"/>
+<text x="75" y="136.5" text-anchor="end" class="tick">+3.0</text>
+<rect x="85" y="82" width="635" height="404" fill="none" stroke="#cbd5e1" stroke-width="1.2"/>
+<text x="402.5" y="536" text-anchor="middle" class="axis-lbl">Bimanual Kinesthetic &amp; 3D Visuospatial Precision Index (O*NET z-score)</text>
+<text x="24" y="284.0" text-anchor="middle" class="axis-lbl" transform="rotate(-90 24 284.0)">Deterministic Mechanical Diagnostic &amp; Repair Index (z-score)</text>
+<circle cx="222.0" cy="409.8" r="6.0" fill="#64748b" stroke="#ffffff" stroke-width="1.3" fill-opacity="0.9"/>
+<text x="214.0" y="399.8" text-anchor="end" class="pt-lbl">Management</text>
+<circle cx="154.6" cy="467.7" r="6.0" fill="#64748b" stroke="#ffffff" stroke-width="1.3" fill-opacity="0.9"/>
+<circle cx="227.1" cy="430.6" r="6.0" fill="#64748b" stroke="#ffffff" stroke-width="1.3" fill-opacity="0.9"/>
+<text x="219.1" y="442.6" text-anchor="end" class="pt-lbl">Computer/Math</text>
+<circle cx="357.1" cy="332.5" r="6.0" fill="#64748b" stroke="#ffffff" stroke-width="1.3" fill-opacity="0.9"/>
+<text x="367.1" y="336.5" text-anchor="start" class="pt-lbl">Arch/Engineering</text>
+<circle cx="276.8" cy="414.6" r="6.0" fill="#64748b" stroke="#ffffff" stroke-width="1.3" fill-opacity="0.9"/>
+<circle cx="140.9" cy="473.4" r="6.0" fill="#64748b" stroke="#ffffff" stroke-width="1.3" fill-opacity="0.9"/>
+<circle cx="96.3" cy="497.0" r="6.0" fill="#64748b" stroke="#ffffff" stroke-width="1.3" fill-opacity="0.9"/>
+<circle cx="162.5" cy="457.7" r="6.0" fill="#64748b" stroke="#ffffff" stroke-width="1.3" fill-opacity="0.9"/>
+<circle cx="363.9" cy="430.9" r="6.0" fill="#64748b" stroke="#ffffff" stroke-width="1.3" fill-opacity="0.9"/>
+<text x="373.9" y="442.9" text-anchor="start" class="pt-lbl">Arts/Design/Media</text>
+<circle cx="424.9" cy="396.4" r="6.0" fill="#2563eb" stroke="#ffffff" stroke-width="1.3" fill-opacity="0.9"/>
+<text x="434.9" y="388.4" text-anchor="start" class="pt-lbl">Healthcare Pract.</text>
+<circle cx="391.8" cy="389.2" r="6.0" fill="#dc2626" stroke="#ffffff" stroke-width="1.3" fill-opacity="0.9"/>
+<circle cx="368.2" cy="386.2" r="6.0" fill="#dc2626" stroke="#ffffff" stroke-width="1.3" fill-opacity="0.9"/>
+<text x="378.2" y="390.2" text-anchor="start" class="pt-lbl">Protective Svc</text>
+<circle cx="396.1" cy="409.9" r="6.0" fill="#2563eb" stroke="#ffffff" stroke-width="1.3" fill-opacity="0.9"/>
+<text x="406.1" y="421.9" text-anchor="start" class="pt-lbl">Food Prep</text>
+<circle cx="468.8" cy="313.7" r="6.0" fill="#dc2626" stroke="#ffffff" stroke-width="1.3" fill-opacity="0.9"/>
+<text x="478.8" y="317.7" text-anchor="start" class="pt-lbl">Bldg/Grounds</text>
+<circle cx="353.0" cy="422.6" r="6.0" fill="#2563eb" stroke="#ffffff" stroke-width="1.3" fill-opacity="0.9"/>
+<circle cx="209.6" cy="455.3" r="6.0" fill="#64748b" stroke="#ffffff" stroke-width="1.3" fill-opacity="0.9"/>
+<circle cx="248.0" cy="449.9" r="6.0" fill="#64748b" stroke="#ffffff" stroke-width="1.3" fill-opacity="0.9"/>
+<text x="240.0" y="441.9" text-anchor="end" class="pt-lbl">Office/Admin</text>
+<circle cx="499.1" cy="306.2" r="6.0" fill="#dc2626" stroke="#ffffff" stroke-width="1.3" fill-opacity="0.9"/>
+<text x="509.1" y="320.2" text-anchor="start" class="pt-lbl">Farm/Fish/Forest</text>
+<circle cx="573.1" cy="267.3" r="6.0" fill="#dc2626" stroke="#ffffff" stroke-width="1.3" fill-opacity="0.9"/>
+<text x="583.1" y="271.3" text-anchor="start" class="pt-lbl">Construction</text>
+<circle cx="611.7" cy="179.2" r="10.5" fill="#d97706" stroke="#78350f" stroke-width="2.5" fill-opacity="0.9"/>
+<text x="597.7" y="165.2" text-anchor="end" class="mech-lbl">★ Code 20: Mechanics &amp; Repair (#1 of 22)</text>
+<text x="597.7" y="180.2" text-anchor="end" font-size="10.5" fill="#92400e">Diag z=+2.44, Kin z=+1.63</text>
+<circle cx="554.8" cy="281.3" r="6.0" fill="#2563eb" stroke="#ffffff" stroke-width="1.3" fill-opacity="0.9"/>
+<text x="564.8" y="285.3" text-anchor="start" class="pt-lbl">Production</text>
+<circle cx="501.0" cy="298.5" r="6.0" fill="#dc2626" stroke="#ffffff" stroke-width="1.3" fill-opacity="0.9"/>
+<text x="511.0" y="290.5" text-anchor="start" class="pt-lbl">Transport/Moving</text>
+<rect x="738" y="92" width="188" height="235" fill="#f8fafc" stroke="#e2e8f0" rx="6"/>
+<text x="750" y="114" font-size="11.5" font-weight="700" fill="#0f172a">Legend &amp; Control</text>
+<circle cx="758" cy="134" r="7" fill="#d97706"/>
+<text x="772" y="138" font-size="10.5" fill="#334155">Mechanics &amp; Repair (Code 20)</text>
+<circle cx="758" cy="158" r="5.5" fill="#dc2626"/>
+<text x="772" y="162" font-size="10.5" fill="#334155">High Gross Physical (z ≥ +0.8)</text>
+<circle cx="758" cy="182" r="5.5" fill="#2563eb"/>
+<text x="772" y="186" font-size="10.5" fill="#334155">Moderate Physical (0 ≤ z &lt; 0.8)</text>
+<circle cx="758" cy="206" r="5.5" fill="#64748b"/>
+<text x="772" y="210" font-size="10.5" fill="#334155">Low Physical / Office (z &lt; 0)</text>
+<line x1="748" y1="234" x2="916" y2="234" stroke="#cbd5e1"/>
+<text x="750" y="252" font-size="10.5" font-weight="700" fill="#0f172a">Key Contrast (Diagnostic z)</text>
+<text x="750" y="270" font-size="10" fill="#b45309">Mechanics (20): +2.44</text>
+<text x="750" y="286" font-size="10" fill="#334155">Construction (19): +1.40</text>
+<text x="750" y="302" font-size="10" fill="#334155">Bldg/Grounds (14): +0.85</text>
+<text x="32" y="554" font-size="9.5" fill="#64748b">Source: U.S. Dept. of Labor O*NET 29.1 Importance (IM) scores aggregated by 2-digit SOC Major Group mapped to CDC NHANES Codes 1–22.</text>
+</svg></div>
+  </div>
+
+  <div class="section">
+    <h2>2. U.S. Veteran PTSD-Overlapping Symptom Clusters (CDC NHANES 2007–2014)</h2>
+    <p class="section-sub">Survey-weighted symptom comparison across 2,511 U.S. veterans (227 career mechanics: 58 active working, 144 former/non-working). Click any column header below to sort all 22 occupation groups.</p>
+    <div class="svg-box"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 940 560" width="940" height="560">
+<defs><style>
+text { font-family: "Segoe UI", -apple-system, BlinkMacSystemFont, Arial, sans-serif; }
+.title { font-size: 17.5px; font-weight: 700; fill: #0f172a; }
+.sub { font-size: 11.5px; fill: #475569; }
+.ptitle { font-size: 13px; font-weight: 700; fill: #1e293b; }
+.tick { font-size: 10.5px; fill: #64748b; }
+.val { font-size: 9.5px; font-weight: 600; fill: #1e293b; }
+.glbl { font-size: 10.5px; fill: #334155; }
+</style></defs>
+<rect width="940" height="560" fill="#ffffff" rx="8"/>
+<text x="30" y="32" class="title">Figure 2. U.S. Veteran PTSD-Overlapping Symptom Clusters by Active vs. Former Trade (NHANES 2007–2014)</text>
+<text x="30" y="51" class="sub">Survey-weighted means &amp; 95% CIs (Pooled n=2,511 U.S. Veterans; Active Mechanics n=58, Former Mechanics n=144)</text>
+<rect x="30" y="64" width="11" height="11" fill="#d97706" rx="2"/>
+<text x="45" y="73.5" font-size="10.2" fill="#334155">Active Mechanics (Code 20) (n=58)</text>
+<rect x="222" y="64" width="11" height="11" fill="#2563eb" rx="2"/>
+<text x="237" y="73.5" font-size="10.2" fill="#334155">Active Other Blue-Collar (n=297)</text>
+<rect x="414" y="64" width="11" height="11" fill="#0f766e" rx="2"/>
+<text x="429" y="73.5" font-size="10.2" fill="#334155">Active White- Collar / Service (n=533)</text>
+<rect x="606" y="64" width="11" height="11" fill="#b91c1c" rx="2"/>
+<text x="621" y="73.5" font-size="10.2" fill="#334155">Former/Non-Work Mechanics (n=144)</text>
+<rect x="798" y="64" width="11" height="11" fill="#64748b" rx="2"/>
+<text x="813" y="73.5" font-size="10.2" fill="#334155">Former/Non-Work Other Trades (n=586)</text>
+<text x="268.0" y="108" text-anchor="middle" class="ptitle">A. Mean Symptom Severity Scores (Weighted, ±95% CI)</text>
+<line x1="68" y1="466.0" x2="468" y2="466.0" stroke="#e2e8f0" stroke-width="1"/>
+<text x="60" y="469.5" text-anchor="end" class="tick">0.0</text>
+<line x1="68" y1="397.2" x2="468" y2="397.2" stroke="#e2e8f0" stroke-width="1"/>
+<text x="60" y="400.7" text-anchor="end" class="tick">1.5</text>
+<line x1="68" y1="328.4" x2="468" y2="328.4" stroke="#e2e8f0" stroke-width="1"/>
+<text x="60" y="331.9" text-anchor="end" class="tick">3.0</text>
+<line x1="68" y1="259.6" x2="468" y2="259.6" stroke="#e2e8f0" stroke-width="1"/>
+<text x="60" y="263.1" text-anchor="end" class="tick">4.5</text>
+<line x1="68" y1="190.8" x2="468" y2="190.8" stroke="#e2e8f0" stroke-width="1"/>
+<text x="60" y="194.3" text-anchor="end" class="tick">6.0</text>
+<line x1="68" y1="122.0" x2="468" y2="122.0" stroke="#e2e8f0" stroke-width="1"/>
+<text x="60" y="125.5" text-anchor="end" class="tick">7.5</text>
+<line x1="68" y1="466" x2="468" y2="466" stroke="#94a3b8" stroke-width="1.3"/>
+<rect x="79.7" y="377.6" width="19" height="88.4" fill="#d97706" rx="2" fill-opacity="0.9"/>
+<line x1="89.2" y1="422.7" x2="89.2" y2="332.5" stroke="#0f172a" stroke-width="1.1"/>
+<line x1="86.2" y1="332.5" x2="92.2" y2="332.5" stroke="#0f172a" stroke-width="1.1"/>
+<text x="89.2" y="328.5" text-anchor="middle" class="val">1.93</text>
+<rect x="101.7" y="380.2" width="19" height="85.8" fill="#2563eb" rx="2" fill-opacity="0.9"/>
+<line x1="111.2" y1="402.5" x2="111.2" y2="357.9" stroke="#0f172a" stroke-width="1.1"/>
+<line x1="108.2" y1="357.9" x2="114.2" y2="357.9" stroke="#0f172a" stroke-width="1.1"/>
+<text x="111.2" y="353.9" text-anchor="middle" class="val">1.87</text>
+<rect x="123.7" y="373.2" width="19" height="92.8" fill="#0f766e" rx="2" fill-opacity="0.9"/>
+<line x1="133.2" y1="389.4" x2="133.2" y2="356.9" stroke="#0f172a" stroke-width="1.1"/>
+<line x1="130.2" y1="356.9" x2="136.2" y2="356.9" stroke="#0f172a" stroke-width="1.1"/>
+<text x="133.2" y="352.9" text-anchor="middle" class="val">2.02</text>
+<rect x="145.7" y="331.7" width="19" height="134.3" fill="#b91c1c" rx="2" fill-opacity="0.9"/>
+<line x1="155.2" y1="372.1" x2="155.2" y2="291.3" stroke="#0f172a" stroke-width="1.1"/>
+<line x1="152.2" y1="291.3" x2="158.2" y2="291.3" stroke="#0f172a" stroke-width="1.1"/>
+<text x="155.2" y="287.3" text-anchor="middle" class="val">2.93</text>
+<rect x="167.7" y="316.0" width="19" height="150.0" fill="#64748b" rx="2" fill-opacity="0.9"/>
+<line x1="177.2" y1="341.7" x2="177.2" y2="290.4" stroke="#0f172a" stroke-width="1.1"/>
+<line x1="174.2" y1="290.4" x2="180.2" y2="290.4" stroke="#0f172a" stroke-width="1.1"/>
+<text x="177.2" y="286.4" text-anchor="middle" class="val">3.27</text>
+<text x="134.7" y="484" text-anchor="middle" class="glbl">PHQ-9 Total</text>
+<text x="134.7" y="498" text-anchor="middle" class="glbl">(0–27)</text>
+<rect x="213.0" y="454.0" width="19" height="12.0" fill="#d97706" rx="2" fill-opacity="0.9"/>
+<line x1="222.5" y1="463.3" x2="222.5" y2="444.7" stroke="#0f172a" stroke-width="1.1"/>
+<line x1="219.5" y1="444.7" x2="225.5" y2="444.7" stroke="#0f172a" stroke-width="1.1"/>
+<text x="222.5" y="440.7" text-anchor="middle" class="val">0.26</text>
+<rect x="235.0" y="447.5" width="19" height="18.5" fill="#2563eb" rx="2" fill-opacity="0.9"/>
+<line x1="244.5" y1="453.9" x2="244.5" y2="441.1" stroke="#0f172a" stroke-width="1.1"/>
+<line x1="241.5" y1="441.1" x2="247.5" y2="441.1" stroke="#0f172a" stroke-width="1.1"/>
+<text x="244.5" y="437.1" text-anchor="middle" class="val">0.40</text>
+<rect x="257.0" y="448.6" width="19" height="17.4" fill="#0f766e" rx="2" fill-opacity="0.9"/>
+<line x1="266.5" y1="453.3" x2="266.5" y2="443.8" stroke="#0f172a" stroke-width="1.1"/>
+<line x1="263.5" y1="443.8" x2="269.5" y2="443.8" stroke="#0f172a" stroke-width="1.1"/>
+<text x="266.5" y="439.8" text-anchor="middle" class="val">0.38</text>
+<rect x="279.0" y="435.4" width="19" height="30.6" fill="#b91c1c" rx="2" fill-opacity="0.9"/>
+<line x1="288.5" y1="447.0" x2="288.5" y2="423.7" stroke="#0f172a" stroke-width="1.1"/>
+<line x1="285.5" y1="423.7" x2="291.5" y2="423.7" stroke="#0f172a" stroke-width="1.1"/>
+<text x="288.5" y="419.7" text-anchor="middle" class="val">0.67</text>
+<rect x="301.0" y="430.0" width="19" height="36.0" fill="#64748b" rx="2" fill-opacity="0.9"/>
+<line x1="310.5" y1="437.3" x2="310.5" y2="422.7" stroke="#0f172a" stroke-width="1.1"/>
+<line x1="307.5" y1="422.7" x2="313.5" y2="422.7" stroke="#0f172a" stroke-width="1.1"/>
+<text x="310.5" y="418.7" text-anchor="middle" class="val">0.78</text>
+<text x="268.0" y="484" text-anchor="middle" class="glbl">Criterion D Analog</text>
+<text x="268.0" y="498" text-anchor="middle" class="glbl">Anhedonia+Mood (0–6)</text>
+<rect x="346.3" y="427.2" width="19" height="38.8" fill="#d97706" rx="2" fill-opacity="0.9"/>
+<line x1="355.8" y1="448.2" x2="355.8" y2="406.2" stroke="#0f172a" stroke-width="1.1"/>
+<line x1="352.8" y1="406.2" x2="358.8" y2="406.2" stroke="#0f172a" stroke-width="1.1"/>
+<text x="355.8" y="402.2" text-anchor="middle" class="val">0.85</text>
+<rect x="368.3" y="435.5" width="19" height="30.5" fill="#2563eb" rx="2" fill-opacity="0.9"/>
+<line x1="377.8" y1="444.4" x2="377.8" y2="426.6" stroke="#0f172a" stroke-width="1.1"/>
+<line x1="374.8" y1="426.6" x2="380.8" y2="426.6" stroke="#0f172a" stroke-width="1.1"/>
+<text x="377.8" y="422.6" text-anchor="middle" class="val">0.67</text>
+<rect x="390.3" y="435.0" width="19" height="31.0" fill="#0f766e" rx="2" fill-opacity="0.9"/>
+<line x1="399.8" y1="441.2" x2="399.8" y2="428.7" stroke="#0f172a" stroke-width="1.1"/>
+<line x1="396.8" y1="428.7" x2="402.8" y2="428.7" stroke="#0f172a" stroke-width="1.1"/>
+<text x="399.8" y="424.7" text-anchor="middle" class="val">0.68</text>
+<rect x="412.3" y="415.8" width="19" height="50.2" fill="#b91c1c" rx="2" fill-opacity="0.9"/>
+<line x1="421.8" y1="432.7" x2="421.8" y2="398.9" stroke="#0f172a" stroke-width="1.1"/>
+<line x1="418.8" y1="398.9" x2="424.8" y2="398.9" stroke="#0f172a" stroke-width="1.1"/>
+<text x="421.8" y="394.9" text-anchor="middle" class="val">1.09</text>
+<rect x="434.3" y="416.4" width="19" height="49.6" fill="#64748b" rx="2" fill-opacity="0.9"/>
+<line x1="443.8" y1="425.7" x2="443.8" y2="407.2" stroke="#0f172a" stroke-width="1.1"/>
+<line x1="440.8" y1="407.2" x2="446.8" y2="407.2" stroke="#0f172a" stroke-width="1.1"/>
+<text x="443.8" y="403.2" text-anchor="middle" class="val">1.08</text>
+<text x="401.3" y="484" text-anchor="middle" class="glbl">Criterion E Analog</text>
+<text x="401.3" y="498" text-anchor="middle" class="glbl">Sleep/Conc/Motor (0–9)</text>
+<text x="717.0" y="108" text-anchor="middle" class="ptitle">B. Clinical Prevalence % (Weighted, ±95% CI)</text>
+<line x1="524" y1="466.0" x2="910" y2="466.0" stroke="#e2e8f0" stroke-width="1"/>
+<text x="516" y="469.5" text-anchor="end" class="tick">0%</text>
+<line x1="524" y1="389.6" x2="910" y2="389.6" stroke="#e2e8f0" stroke-width="1"/>
+<text x="516" y="393.1" text-anchor="end" class="tick">10%</text>
+<line x1="524" y1="313.1" x2="910" y2="313.1" stroke="#e2e8f0" stroke-width="1"/>
+<text x="516" y="316.6" text-anchor="end" class="tick">20%</text>
+<line x1="524" y1="236.7" x2="910" y2="236.7" stroke="#e2e8f0" stroke-width="1"/>
+<text x="516" y="240.2" text-anchor="end" class="tick">30%</text>
+<line x1="524" y1="160.2" x2="910" y2="160.2" stroke="#e2e8f0" stroke-width="1"/>
+<text x="516" y="163.7" text-anchor="end" class="tick">40%</text>
+<line x1="524" y1="466" x2="910" y2="466" stroke="#94a3b8" stroke-width="1.3"/>
+<rect x="535.8" y="455.0" width="18" height="11.0" fill="#d97706" rx="2" fill-opacity="0.9"/>
+<line x1="544.8" y1="466.0" x2="544.8" y2="426.3" stroke="#0f172a" stroke-width="1.1"/>
+<line x1="541.8" y1="426.3" x2="547.8" y2="426.3" stroke="#0f172a" stroke-width="1.1"/>
+<text x="544.8" y="422.3" text-anchor="middle" class="val">1.4%</text>
+<rect x="556.8" y="443.1" width="18" height="22.9" fill="#2563eb" rx="2" fill-opacity="0.9"/>
+<line x1="565.8" y1="462.8" x2="565.8" y2="423.3" stroke="#0f172a" stroke-width="1.1"/>
+<line x1="562.8" y1="423.3" x2="568.8" y2="423.3" stroke="#0f172a" stroke-width="1.1"/>
+<text x="565.8" y="419.3" text-anchor="middle" class="val">3.0%</text>
+<rect x="577.8" y="436.6" width="18" height="29.4" fill="#0f766e" rx="2" fill-opacity="0.9"/>
+<line x1="586.8" y1="452.6" x2="586.8" y2="420.7" stroke="#0f172a" stroke-width="1.1"/>
+<line x1="583.8" y1="420.7" x2="589.8" y2="420.7" stroke="#0f172a" stroke-width="1.1"/>
+<text x="586.8" y="416.7" text-anchor="middle" class="val">3.8%</text>
+<rect x="598.8" y="413.9" width="18" height="52.1" fill="#b91c1c" rx="2" fill-opacity="0.9"/>
+<line x1="607.8" y1="454.5" x2="607.8" y2="373.3" stroke="#0f172a" stroke-width="1.1"/>
+<line x1="604.8" y1="373.3" x2="610.8" y2="373.3" stroke="#0f172a" stroke-width="1.1"/>
+<text x="607.8" y="369.3" text-anchor="middle" class="val">6.8%</text>
+<rect x="619.8" y="378.8" width="18" height="87.2" fill="#64748b" rx="2" fill-opacity="0.9"/>
+<line x1="628.8" y1="405.2" x2="628.8" y2="352.3" stroke="#0f172a" stroke-width="1.1"/>
+<line x1="625.8" y1="352.3" x2="631.8" y2="352.3" stroke="#0f172a" stroke-width="1.1"/>
+<text x="628.8" y="348.3" text-anchor="middle" class="val">11.4%</text>
+<text x="588.3" y="484" text-anchor="middle" class="glbl">Mod-Severe Distress</text>
+<text x="588.3" y="498" text-anchor="middle" class="glbl">(PHQ-9 ≥ 10)</text>
+<rect x="664.5" y="374.1" width="18" height="91.9" fill="#d97706" rx="2" fill-opacity="0.9"/>
+<line x1="673.5" y1="452.3" x2="673.5" y2="295.9" stroke="#0f172a" stroke-width="1.1"/>
+<line x1="670.5" y1="295.9" x2="676.5" y2="295.9" stroke="#0f172a" stroke-width="1.1"/>
+<text x="673.5" y="291.9" text-anchor="middle" class="val">12.0%</text>
+<rect x="685.5" y="352.3" width="18" height="113.7" fill="#2563eb" rx="2" fill-opacity="0.9"/>
+<line x1="694.5" y1="393.5" x2="694.5" y2="311.2" stroke="#0f172a" stroke-width="1.1"/>
+<line x1="691.5" y1="311.2" x2="697.5" y2="311.2" stroke="#0f172a" stroke-width="1.1"/>
+<text x="694.5" y="307.2" text-anchor="middle" class="val">14.9%</text>
+<rect x="706.5" y="362.3" width="18" height="103.7" fill="#0f766e" rx="2" fill-opacity="0.9"/>
+<line x1="715.5" y1="390.7" x2="715.5" y2="333.9" stroke="#0f172a" stroke-width="1.1"/>
+<line x1="712.5" y1="333.9" x2="718.5" y2="333.9" stroke="#0f172a" stroke-width="1.1"/>
+<text x="715.5" y="329.9" text-anchor="middle" class="val">13.6%</text>
+<rect x="727.5" y="235.2" width="18" height="230.8" fill="#b91c1c" rx="2" fill-opacity="0.9"/>
+<line x1="736.5" y1="309.1" x2="736.5" y2="161.3" stroke="#0f172a" stroke-width="1.1"/>
+<line x1="733.5" y1="161.3" x2="739.5" y2="161.3" stroke="#0f172a" stroke-width="1.1"/>
+<text x="736.5" y="157.3" text-anchor="middle" class="val">30.2%</text>
+<rect x="748.5" y="289.3" width="18" height="176.7" fill="#64748b" rx="2" fill-opacity="0.9"/>
+<line x1="757.5" y1="324.3" x2="757.5" y2="254.2" stroke="#0f172a" stroke-width="1.1"/>
+<line x1="754.5" y1="254.2" x2="760.5" y2="254.2" stroke="#0f172a" stroke-width="1.1"/>
+<text x="757.5" y="250.2" text-anchor="middle" class="val">23.1%</text>
+<text x="717.0" y="484" text-anchor="middle" class="glbl">Any Anhedonia</text>
+<text x="717.0" y="498" text-anchor="middle" class="glbl">(DPQ010 ≥ 1)</text>
+<rect x="793.2" y="394.4" width="18" height="71.6" fill="#d97706" rx="2" fill-opacity="0.9"/>
+<line x1="802.2" y1="464.5" x2="802.2" y2="324.3" stroke="#0f172a" stroke-width="1.1"/>
+<line x1="799.2" y1="324.3" x2="805.2" y2="324.3" stroke="#0f172a" stroke-width="1.1"/>
+<text x="802.2" y="320.3" text-anchor="middle" class="val">9.4%</text>
+<rect x="814.2" y="379.5" width="18" height="86.5" fill="#2563eb" rx="2" fill-opacity="0.9"/>
+<line x1="823.2" y1="416.2" x2="823.2" y2="342.8" stroke="#0f172a" stroke-width="1.1"/>
+<line x1="820.2" y1="342.8" x2="826.2" y2="342.8" stroke="#0f172a" stroke-width="1.1"/>
+<text x="823.2" y="338.8" text-anchor="middle" class="val">11.3%</text>
+<rect x="835.2" y="380.5" width="18" height="85.5" fill="#0f766e" rx="2" fill-opacity="0.9"/>
+<line x1="844.2" y1="406.6" x2="844.2" y2="354.3" stroke="#0f172a" stroke-width="1.1"/>
+<line x1="841.2" y1="354.3" x2="847.2" y2="354.3" stroke="#0f172a" stroke-width="1.1"/>
+<text x="844.2" y="350.3" text-anchor="middle" class="val">11.2%</text>
+<rect x="856.2" y="270.0" width="18" height="196.0" fill="#b91c1c" rx="2" fill-opacity="0.9"/>
+<line x1="865.2" y1="340.2" x2="865.2" y2="199.7" stroke="#0f172a" stroke-width="1.1"/>
+<line x1="862.2" y1="199.7" x2="868.2" y2="199.7" stroke="#0f172a" stroke-width="1.1"/>
+<text x="865.2" y="195.7" text-anchor="middle" class="val">25.6%</text>
+<rect x="877.2" y="318.4" width="18" height="147.6" fill="#64748b" rx="2" fill-opacity="0.9"/>
+<line x1="886.2" y1="351.2" x2="886.2" y2="285.6" stroke="#0f172a" stroke-width="1.1"/>
+<line x1="883.2" y1="285.6" x2="889.2" y2="285.6" stroke="#0f172a" stroke-width="1.1"/>
+<text x="886.2" y="281.6" text-anchor="middle" class="val">19.3%</text>
+<text x="845.7" y="484" text-anchor="middle" class="glbl">Functional Impairment</text>
+<text x="845.7" y="498" text-anchor="middle" class="glbl">(DPQ100 ≥ 1)</text>
+<text x="30" y="548" font-size="9.5" fill="#64748b">Source: CDC NHANES 2007–2014 (Cycles E–H, 8-year MEC weights). Error bars show 95% confidence intervals (Kish effective-N weighted SE).</text>
+</svg></div>
+    <div class="controls">
+      <input type="search" id="occSearch" placeholder="Filter 22 occupation groups..." oninput="renderOccTable()">
+      <span style="font-size:12.5px;color:#475569;">Highlighted row: <strong>Code 20 — Mechanics &amp; Repair</strong></span>
+    </div>
+    <div class="table-wrap">
+      <table id="occTable">
+        <thead>
+          <tr>
+            <th onclick="sortOcc('code')">Code</th>
+            <th onclick="sortOcc('name')">Occupation Group</th>
+            <th class="num" onclick="sortOcc('comp_z')">Mechanic Composite z</th>
+            <th class="num" onclick="sortOcc('diag_z')">Diagnostic z</th>
+            <th class="num" onclick="sortOcc('kin_z')">Kinesthetic/3D z</th>
+            <th class="num" onclick="sortOcc('phys_z')">Gross Phys z</th>
+            <th class="num" onclick="sortOcc('vet_act_n')">Active Vet n</th>
+            <th class="num" onclick="sortOcc('act_phq9')">Active PHQ-9 (wt)</th>
+            <th class="num" onclick="sortOcc('act_critd')">Crit-D Anhed (wt)</th>
+            <th class="num" onclick="sortOcc('act_modsev')">Mod-Sev % (wt)</th>
+            <th class="num" onclick="sortOcc('act_func')">Func Imp % (wt)</th>
+          </tr>
+        </thead>
+        <tbody></tbody>
+      </table>
+    </div>
+    <div class="callout">
+      <strong>Scientific Honesty Note:</strong> Active veteran mechanics show the lowest weighted severe distress (1.4%), Criterion-D anhedonia+mood (0.26), and functional impairment (9.4%), significantly outperforming non-working former mechanics (anhedonia p = 0.0026; Crit-D p = 0.0053). After adjusting for age, sex, income, active employment, and physical labor (n=2,369), active employment drives the largest overall effect (p &lt; 0.0001), while active mechanic status retains a borderline protective trend on severe distress (p = 0.065) but no reduction on commercial-shop sleep/arousal items (Criterion E = 0.85)—a prime anomaly for Google Co-Scientist.
+    </div>
+  </div>
+
+  <div class="section">
+    <h2>3. VA National Center for PTSD Repository (622 RCTs / 1,373 Arms)</h2>
+    <p class="section-sub">Official VA/AHRQ standardized clinical trial outcomes comparing completion rates, AHRQ EPC-harmonized PTSD symptom reduction (Cohen's d), and loss of PTSD diagnosis across modalities in Military/Veteran trials.</p>
+    <div class="svg-box"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 940 540" width="940" height="540">
+<defs><style>
+text { font-family: "Segoe UI", -apple-system, BlinkMacSystemFont, Arial, sans-serif; }
+.title { font-size: 17.5px; font-weight: 700; fill: #0f172a; }
+.sub { font-size: 11.5px; fill: #475569; }
+.ptitle { font-size: 13px; font-weight: 700; fill: #1e293b; }
+.tick { font-size: 10.5px; fill: #64748b; }
+.lbl { font-size: 10.5px; fill: #1e293b; }
+.val { font-size: 10.5px; font-weight: 700; fill: #0f172a; }
+</style></defs>
+<rect width="940" height="540" fill="#ffffff" rx="8"/>
+<text x="30" y="32" class="title">Figure 3. VA National Center for PTSD Repository: The Clinical White-Space Gap &amp; Modality Retention</text>
+<text x="30" y="51" class="sub">Official VA/AHRQ PTSD-Repository (622 RCTs, 1,373 Arms; Military/Veteran incl. Mixed = 565 Arms)</text>
+<text x="240" y="88" text-anchor="middle" class="ptitle">A. RCT Arm Volume (All vs. Military/Vet)</text>
+<text x="188" y="126" text-anchor="end" font-size="11" fill="#1e293b">Verbal Trauma-Focused</text>
+<rect x="198" y="110" width="105.4" height="15" fill="#2563eb" fill-opacity="0.32" rx="2"/>
+<rect x="198" y="127" width="38.5" height="15" fill="#2563eb" fill-opacity="0.95" rx="2"/>
+<text x="309.4" y="122" font-size="10" fill="#475569">All: 260</text>
+<text x="242.5" y="139" font-size="10.2" font-weight="700" fill="#0f172a">Mil/Vet: 95</text>
+<text x="188" y="178" text-anchor="end" font-size="11" fill="#1e293b">Control / Waitlist / TAU</text>
+<rect x="198" y="162" width="255.0" height="15" fill="#94a3b8" fill-opacity="0.32" rx="2"/>
+<rect x="198" y="179" width="102.6" height="15" fill="#94a3b8" fill-opacity="0.95" rx="2"/>
+<text x="459.0" y="174" font-size="10" fill="#475569">All: 629</text>
+<text x="306.6" y="191" font-size="10.2" font-weight="700" fill="#0f172a">Mil/Vet: 253</text>
+<text x="188" y="230" text-anchor="end" font-size="11" fill="#1e293b">Non-Trauma / Mindfulness</text>
+<rect x="198" y="214" width="46.2" height="15" fill="#0d9488" fill-opacity="0.32" rx="2"/>
+<rect x="198" y="231" width="21.9" height="15" fill="#0d9488" fill-opacity="0.95" rx="2"/>
+<text x="250.2" y="226" font-size="10" fill="#475569">All: 114</text>
+<text x="225.9" y="243" font-size="10.2" font-weight="700" fill="#0f172a">Mil/Vet: 54</text>
+<text x="188" y="282" text-anchor="end" font-size="11" fill="#1e293b">Pharmacotherapy / Biologic</text>
+<rect x="198" y="266" width="70.9" height="15" fill="#7c3aed" fill-opacity="0.32" rx="2"/>
+<rect x="198" y="283" width="29.6" height="15" fill="#7c3aed" fill-opacity="0.95" rx="2"/>
+<text x="274.9" y="278" font-size="10" fill="#475569">All: 175</text>
+<text x="233.6" y="295" font-size="10.2" font-weight="700" fill="#0f172a">Mil/Vet: 73</text>
+<text x="188" y="334" text-anchor="end" font-size="11" fill="#1e293b">Visuospatial / Somatic</text>
+<rect x="198" y="318" width="36.1" height="15" fill="#0284c7" fill-opacity="0.32" rx="2"/>
+<rect x="198" y="335" width="15.0" height="15" fill="#0284c7" fill-opacity="0.95" rx="2"/>
+<text x="240.1" y="330" font-size="10" fill="#475569">All: 89</text>
+<text x="219.0" y="347" font-size="10.2" font-weight="700" fill="#0f172a">Mil/Vet: 37</text>
+<text x="188" y="386" text-anchor="end" font-size="11" fill="#1e293b">Embodied / Physical / Skill</text>
+<rect x="198" y="370" width="19.9" height="15" fill="#16a34a" fill-opacity="0.32" rx="2"/>
+<rect x="198" y="387" width="10.5" height="15" fill="#16a34a" fill-opacity="0.95" rx="2"/>
+<text x="223.9" y="382" font-size="10" fill="#475569">All: 49</text>
+<text x="214.5" y="399" font-size="10.2" font-weight="700" fill="#0f172a">Mil/Vet: 26</text>
+<text x="188" y="438" text-anchor="end" font-size="11" font-weight="700" fill="#b91c1c">★ Mechanical / Craft Trades</text>
+<rect x="198" y="422" width="2.0" height="15" fill="#dc2626" fill-opacity="0.32" rx="2"/>
+<rect x="198" y="439" width="2.0" height="15" fill="#dc2626" fill-opacity="0.95" rx="2"/>
+<text x="206" y="441" font-size="11" font-weight="700" fill="#b91c1c">0 RCT arms (Total Clinical Gap!)</text>
+<text x="722.5" y="88" text-anchor="middle" class="ptitle">B. Military/Veteran RCTs: Completion vs. Effect Size</text>
+<line x1="588.3" y1="114" x2="588.3" y2="439" stroke="#e2e8f0" stroke-width="1"/>
+<text x="588.3" y="455" text-anchor="middle" class="tick">60%</text>
+<line x1="674.9" y1="114" x2="674.9" y2="439" stroke="#e2e8f0" stroke-width="1"/>
+<text x="674.9" y="455" text-anchor="middle" class="tick">70%</text>
+<line x1="761.5" y1="114" x2="761.5" y2="439" stroke="#e2e8f0" stroke-width="1"/>
+<text x="761.5" y="455" text-anchor="middle" class="tick">80%</text>
+<line x1="848.0" y1="114" x2="848.0" y2="439" stroke="#e2e8f0" stroke-width="1"/>
+<text x="848.0" y="455" text-anchor="middle" class="tick">90%</text>
+<line x1="545" y1="392.6" x2="900" y2="392.6" stroke="#e2e8f0" stroke-width="1"/>
+<text x="537" y="396.1" text-anchor="end" class="tick">0.4</text>
+<line x1="545" y1="346.1" x2="900" y2="346.1" stroke="#e2e8f0" stroke-width="1"/>
+<text x="537" y="349.6" text-anchor="end" class="tick">0.6</text>
+<line x1="545" y1="299.7" x2="900" y2="299.7" stroke="#e2e8f0" stroke-width="1"/>
+<text x="537" y="303.2" text-anchor="end" class="tick">0.8</text>
+<line x1="545" y1="253.3" x2="900" y2="253.3" stroke="#e2e8f0" stroke-width="1"/>
+<text x="537" y="256.8" text-anchor="end" class="tick">1.0</text>
+<line x1="545" y1="206.9" x2="900" y2="206.9" stroke="#e2e8f0" stroke-width="1"/>
+<text x="537" y="210.4" text-anchor="end" class="tick">1.2</text>
+<line x1="545" y1="160.4" x2="900" y2="160.4" stroke="#e2e8f0" stroke-width="1"/>
+<text x="537" y="163.9" text-anchor="end" class="tick">1.4</text>
+<rect x="545" y="114" width="355" height="325" fill="none" stroke="#cbd5e1" stroke-width="1.2"/>
+<text x="722.5" y="477" text-anchor="middle" font-size="11.5" font-weight="600" fill="#1e293b">Mean Treatment Completion Rate (%)</text>
+<text x="505" y="276.5" text-anchor="middle" font-size="11.5" font-weight="600" fill="#1e293b" transform="rotate(-90 505 276.5)">Mean Within-Arm PTSD Reduction (EPC Cohen's d)</text>
+<rect x="778.8" y="132.6" width="112.6" height="132.3" fill="#fef3c7" fill-opacity="0.45" stroke="#d97706" stroke-dasharray="4,3" rx="4"/>
+<text x="835.1" y="148.6" text-anchor="middle" font-size="9.8" font-weight="700" fill="#92400e">Target Zone:</text>
+<text x="835.1" y="161.6" text-anchor="middle" font-size="9.5" fill="#92400e">Chuck Protocol</text>
+<circle cx="618.7" cy="172.3" r="11.3" fill="#2563eb" fill-opacity="0.85" stroke="#ffffff" stroke-width="1.8"/>
+<text x="608.7" y="158.3" text-anchor="end" font-size="10.2" font-weight="700" fill="#2563eb">Verbal Trauma-Focused</text>
+<text x="608.7" y="170.3" text-anchor="end" font-size="9.2" fill="#475569">63.5% comp | d=+1.35</text>
+<circle cx="822.8" cy="231.2" r="8.8" fill="#0284c7" fill-opacity="0.85" stroke="#ffffff" stroke-width="1.8"/>
+<text x="834.8" y="221.2" text-anchor="start" font-size="10.2" font-weight="700" fill="#0284c7">Visuospatial / Somatic</text>
+<text x="834.8" y="233.2" text-anchor="start" font-size="9.2" fill="#475569">87.1% comp | d=+1.09</text>
+<circle cx="764.4" cy="221.9" r="8.1" fill="#16a34a" fill-opacity="0.85" stroke="#ffffff" stroke-width="1.8"/>
+<text x="774.4" y="225.9" text-anchor="start" font-size="10.2" font-weight="700" fill="#16a34a">Embodied / Skill-Based</text>
+<text x="774.4" y="237.9" text-anchor="start" font-size="9.2" fill="#475569">80.3% comp | d=+1.14</text>
+<circle cx="722.7" cy="296.5" r="9.6" fill="#0d9488" fill-opacity="0.85" stroke="#ffffff" stroke-width="1.8"/>
+<text x="712.7" y="314.5" text-anchor="end" font-size="10.2" font-weight="700" fill="#0d9488">Non-Trauma / Mindfulness</text>
+<text x="712.7" y="326.5" text-anchor="end" font-size="9.2" fill="#475569">75.5% comp | d=+0.81</text>
+<circle cx="817.6" cy="156.3" r="10.5" fill="#7c3aed" fill-opacity="0.85" stroke="#ffffff" stroke-width="1.8"/>
+<text x="827.6" y="170.3" text-anchor="start" font-size="10.2" font-weight="700" fill="#7c3aed">Pharm / Biologic</text>
+<text x="827.6" y="182.3" text-anchor="start" font-size="9.2" fill="#475569">86.5% comp | d=+1.42</text>
+<circle cx="718.6" cy="232.9" r="15.6" fill="#64748b" fill-opacity="0.85" stroke="#ffffff" stroke-width="1.8"/>
+<text x="728.6" y="236.9" text-anchor="start" font-size="10.2" font-weight="700" fill="#64748b">Control / TAU</text>
+<text x="728.6" y="248.9" text-anchor="start" font-size="9.2" fill="#475569">75.0% comp | d=+1.09</text>
+<text x="30" y="526" font-size="9.5" fill="#64748b">Source: VA National Center for PTSD Standardized Data Repository (ptsd-va.data.socrata.com, queried 2026). Bubble size proportional to √(Mil/Vet arm count).</text>
+</svg></div>
+    <div class="table-wrap">
+      <table id="vaTable">
+        <thead>
+          <tr>
+            <th>Modality Tier</th>
+            <th class="num">All RCT Arms</th>
+            <th class="num">Mil/Vet Arms</th>
+            <th class="num">Mil/Vet Randomized N</th>
+            <th class="num">Mean Completion %</th>
+            <th class="num">Implied Dropout %</th>
+            <th class="num">PTSD Reduction (EPC d)</th>
+            <th class="num">Loss of PTSD Dx %</th>
+          </tr>
+        </thead>
+        <tbody></tbody>
+      </table>
+    </div>
+  </div>
+
+  <div class="section">
+    <h2>4. ClinicalTrials.gov Registry Scan: Adjacent Hands-On Veteran PTSD Pilots (24 Trials; 0 Mechanical/Craft)</h2>
+    <p class="section-sub">Curated veteran PTSD trials testing animal-assisted, occupational/vocational, mind-body, and recreational interventions (VA-CRAFT family-training acronym false positives excluded).</p>
+    <div class="controls">
+      <input type="search" id="ctSearch" placeholder="Search NCT ID, title, sponsor..." oninput="renderCtTable()">
+      <select id="ctCat" onchange="renderCtTable()">
+        <option value="">All Categories</option>
+      </select>
+    </div>
+    <div class="table-wrap">
+      <table id="ctTable">
+        <thead>
+          <tr>
+            <th>NCT ID</th>
+            <th>Category</th>
+            <th>Status</th>
+            <th class="num">Start Yr</th>
+            <th class="num">Target N</th>
+            <th>Study Title</th>
+            <th>Lead Sponsor</th>
+          </tr>
+        </thead>
+        <tbody></tbody>
+      </table>
+    </div>
+  </div>
+</main>
+
+<footer>
+  Generated programmatically from local verified outputs (2026-12-18T03:46:52Z) · Dedicated in honor of Chuck · Zero fabricated statistics.
+</footer>
+
+<script>
+const OCC_DATA = [{"code": 20, "name": "Installation, Maintenance, & Repair (Mechanics/Techs)", "comp_z": 2.04, "diag_z": 2.44, "kin_z": 1.63, "phys_z": 1.04, "vet_car_n": 227, "vet_act_n": 58, "act_phq9": 1.93, "act_critd": 0.26, "act_modsev": 1.4, "act_func": 9.4}, {"code": 19, "name": "Construction & Extraction", "comp_z": 1.4, "diag_z": 1.4, "kin_z": 1.4, "phys_z": 1.52, "vet_car_n": 276, "vet_act_n": 83, "act_phq9": 1.91, "act_critd": 0.41, "act_modsev": 1.6, "act_func": 8.6}, {"code": 21, "name": "Production", "comp_z": 1.26, "diag_z": 1.23, "kin_z": 1.29, "phys_z": 0.79, "vet_car_n": 285, "vet_act_n": 67, "act_phq9": 1.69, "act_critd": 0.42, "act_modsev": 1.3, "act_func": 7.8}, {"code": 22, "name": "Transportation & Material Moving", "comp_z": 0.99, "diag_z": 1.03, "kin_z": 0.95, "phys_z": 0.8, "vet_car_n": 236, "vet_act_n": 100, "act_phq9": 2.08, "act_critd": 0.39, "act_modsev": 4.3, "act_func": 15.0}, {"code": 18, "name": "Farming, Fishing, & Forestry", "comp_z": 0.94, "diag_z": 0.94, "kin_z": 0.94, "phys_z": 1.28, "vet_car_n": 16, "vet_act_n": 3, "act_phq9": 4.72, "act_critd": 1.14, "act_modsev": 28.6, "act_func": 28.6}, {"code": 14, "name": "Building & Grounds Cleaning/Maintenance", "comp_z": 0.8, "diag_z": 0.85, "kin_z": 0.76, "phys_z": 1.37, "vet_car_n": 49, "vet_act_n": 44, "act_phq9": 1.32, "act_critd": 0.33, "act_modsev": 4.6, "act_func": 14.1}, {"code": 4, "name": "Architecture & Engineering", "comp_z": 0.35, "diag_z": 0.62, "kin_z": 0.07, "phys_z": -0.83, "vet_car_n": 106, "vet_act_n": 21, "act_phq9": 3.3, "act_critd": 0.82, "act_modsev": 12.2, "act_func": 14.1}, {"code": 10, "name": "Healthcare Practitioners & Technical", "comp_z": 0.18, "diag_z": -0.14, "kin_z": 0.49, "phys_z": 0.08, "vet_car_n": 63, "vet_act_n": 33, "act_phq9": 1.79, "act_critd": 0.28, "act_modsev": 1.0, "act_func": 3.5}, {"code": 11, "name": "Healthcare Support", "comp_z": 0.12, "diag_z": -0.05, "kin_z": 0.28, "phys_z": 0.88, "vet_car_n": 18, "vet_act_n": 10, "act_phq9": 4.87, "act_critd": 1.07, "act_modsev": 21.6, "act_func": 26.7}, {"code": 12, "name": "Protective Service", "comp_z": 0.06, "diag_z": -0.01, "kin_z": 0.14, "phys_z": 0.89, "vet_car_n": 106, "vet_act_n": 51, "act_phq9": 2.45, "act_critd": 0.45, "act_modsev": 5.4, "act_func": 21.7}, {"code": 13, "name": "Food Preparation & Serving", "comp_z": 0.01, "diag_z": -0.3, "kin_z": 0.31, "phys_z": 0.7, "vet_car_n": 46, "vet_act_n": 19, "act_phq9": 1.62, "act_critd": 0.56, "act_modsev": 5.7, "act_func": 10.4}, {"code": 15, "name": "Personal Care & Service", "comp_z": -0.2, "diag_z": -0.45, "kin_z": 0.05, "phys_z": 0.48, "vet_car_n": 15, "vet_act_n": 14, "act_phq9": 1.08, "act_critd": 0.0, "act_modsev": 0.0, "act_func": 0.0}, {"code": 9, "name": "Arts, Design, Entertainment, Sports, Media", "comp_z": -0.22, "diag_z": -0.55, "kin_z": 0.11, "phys_z": -0.34, "vet_car_n": 30, "vet_act_n": 18, "act_phq9": 1.53, "act_critd": 0.32, "act_modsev": 3.5, "act_func": 3.5}, {"code": 5, "name": "Life, Physical, & Social Science", "comp_z": -0.39, "diag_z": -0.35, "kin_z": -0.42, "phys_z": -0.67, "vet_car_n": 28, "vet_act_n": 8, "act_phq9": 1.62, "act_critd": 0.56, "act_modsev": 0.0, "act_func": 0.0}, {"code": 1, "name": "Management", "comp_z": -0.53, "diag_z": -0.29, "kin_z": -0.76, "phys_z": -0.79, "vet_car_n": 279, "vet_act_n": 125, "act_phq9": 1.94, "act_critd": 0.24, "act_modsev": 2.3, "act_func": 7.3}, {"code": 3, "name": "Computer & Mathematical", "comp_z": -0.63, "diag_z": -0.54, "kin_z": -0.73, "phys_z": -1.47, "vet_car_n": 50, "vet_act_n": 22, "act_phq9": 2.92, "act_critd": 0.54, "act_modsev": 8.2, "act_func": 19.6}, {"code": 17, "name": "Office & Administrative Support", "comp_z": -0.68, "diag_z": -0.77, "kin_z": -0.6, "phys_z": -0.7, "vet_car_n": 175, "vet_act_n": 85, "act_phq9": 2.18, "act_critd": 0.45, "act_modsev": 6.1, "act_func": 18.5}, {"code": 16, "name": "Sales & Related", "comp_z": -0.84, "diag_z": -0.84, "kin_z": -0.83, "phys_z": -0.71, "vet_car_n": 177, "vet_act_n": 85, "act_phq9": 2.03, "act_critd": 0.46, "act_modsev": 3.0, "act_func": 12.8}, {"code": 8, "name": "Education, Training, & Library", "comp_z": -0.99, "diag_z": -0.86, "kin_z": -1.12, "phys_z": -0.84, "vet_car_n": 67, "vet_act_n": 33, "act_phq9": 1.62, "act_critd": 0.34, "act_modsev": 0.0, "act_func": 9.6}, {"code": 2, "name": "Business & Financial Operations", "comp_z": -1.08, "diag_z": -0.98, "kin_z": -1.17, "phys_z": -1.23, "vet_car_n": 72, "vet_act_n": 34, "act_phq9": 1.46, "act_critd": 0.34, "act_modsev": 0.0, "act_func": 18.0}, {"code": 6, "name": "Community & Social Service", "comp_z": -1.15, "diag_z": -1.05, "kin_z": -1.26, "phys_z": -0.63, "vet_car_n": 24, "vet_act_n": 15, "act_phq9": 1.29, "act_critd": 0.18, "act_modsev": 4.0, "act_func": 4.0}, {"code": 7, "name": "Legal", "comp_z": -1.43, "diag_z": -1.33, "kin_z": -1.53, "phys_z": -1.63, "vet_car_n": 24, "vet_act_n": 11, "act_phq9": 1.05, "act_critd": 0.0, "act_modsev": 0.0, "act_func": 0.0}];
+const VA_DATA = [{"tier": "Skilled Mechanical / Craft / Trade", "all_arms": 0, "mil_arms": 0, "mil_n": 0, "comp_pct": null, "drop_pct": null, "epc_d": null, "rem_pct": null}, {"tier": "Active Embodied / Physical / Skill-Based", "all_arms": 49, "mil_arms": 26, "mil_n": 848, "comp_pct": 80.3, "drop_pct": 19.7, "epc_d": 1.14, "rem_pct": 44.0}, {"tier": "Visuospatial / Somatic / Dual-Task", "all_arms": 89, "mil_arms": 37, "mil_n": 867, "comp_pct": 87.1, "drop_pct": 12.9, "epc_d": 1.09, "rem_pct": 50.3}, {"tier": "Verbal Trauma-Focused Psychotherapy", "all_arms": 260, "mil_arms": 95, "mil_n": 5939, "comp_pct": 63.5, "drop_pct": 36.5, "epc_d": 1.35, "rem_pct": 43.9}, {"tier": "Non-Trauma Verbal / Mindfulness / Supportive", "all_arms": 114, "mil_arms": 54, "mil_n": 2285, "comp_pct": 75.5, "drop_pct": 24.5, "epc_d": 0.81, "rem_pct": 37.6}, {"tier": "Pharmacotherapy & Biologic", "all_arms": 175, "mil_arms": 73, "mil_n": 2561, "comp_pct": 86.5, "drop_pct": 13.5, "epc_d": 1.42, "rem_pct": 65.6}, {"tier": "Control / Waitlist / Placebo / TAU", "all_arms": 629, "mil_arms": 253, "mil_n": 10581, "comp_pct": 75.0, "drop_pct": 24.9, "epc_d": 1.09, "rem_pct": 30.1}, {"tier": "Other Non-Pharmacologic", "all_arms": 57, "mil_arms": 27, "mil_n": 1437, "comp_pct": 72.7, "drop_pct": 27.3, "epc_d": 1.44, "rem_pct": 57.8}];
+const CT_DATA = [{"nct": "NCT04850573", "cat": "Animal-Assisted / Service-Dog Training", "status": "COMPLETED", "year": "2021", "n": 9, "title": "Effects of Equine Assisted Activities on Veterans With Post-traumatic Stress Disorder", "sponsor": "Rutgers, The State University of New Jersey"}, {"nct": "NCT03907254", "cat": "Animal-Assisted / Service-Dog Training", "status": "COMPLETED", "year": "2019", "n": 156, "title": "Biopsychosocial Effect of Service Dog Training on Post-traumatic Stress (PTS) and Post Concussive Symptoms", "sponsor": "Henry M. Jackson Foundation for the Advancement of Military Medicine"}, {"nct": "NCT04832815", "cat": "Animal-Assisted / Service-Dog Training", "status": "UNKNOWN", "year": "2019", "n": 200, "title": "Equine Human Interaction With Veterans", "sponsor": "VA Salt Lake City Health Care System"}, {"nct": "NCT02816788", "cat": "Animal-Assisted / Service-Dog Training", "status": "TERMINATED", "year": "2017", "n": 4, "title": "Investigation of Equine Assisted Therapy for Post-Traumatic Stress Disorder", "sponsor": "Western University, Canada"}, {"nct": "NCT03068325", "cat": "Animal-Assisted / Service-Dog Training", "status": "COMPLETED", "year": "2016", "n": 63, "title": "Trauma-Focused Equine-Assisted Therapy (TF-EAT) for Veterans With PTSD", "sponsor": "Research Foundation for Mental Hygiene, Inc."}, {"nct": "NCT03039361", "cat": "Animal-Assisted / Service-Dog Training", "status": "COMPLETED", "year": "2015", "n": 20, "title": "Equine Assisted Psychotherapy for PTSD", "sponsor": "University of New Mexico"}, {"nct": "NCT02893202", "cat": "Animal-Assisted / Service-Dog Training", "status": "COMPLETED", "year": "2013", "n": 89, "title": "Equine Assisted Activities on PTSD, Quality of Life and Functioning in Veterans With PTSD: An ICF Approach (THRICF)", "sponsor": "Baylor University"}, {"nct": "NCT02891421", "cat": "Animal-Assisted / Service-Dog Training", "status": "COMPLETED", "year": "2013", "n": 38, "title": "Therapeutic Horsemanship in Veterans", "sponsor": "University of Missouri-Columbia"}, {"nct": "NCT05187156", "cat": "Behavioral Activation / Functional Activity", "status": "WITHDRAWN", "year": "2023", "n": 0, "title": "Assessing and Enhancing Social Support", "sponsor": "VA Office of Research and Development"}, {"nct": "NCT03191760", "cat": "Behavioral Activation / Functional Activity", "status": "COMPLETED", "year": "2017", "n": 27, "title": "Open Trial of Behavioral Activation and Social Engagement (BASE) for Posttraumatic Stress Disorder (PTSD)", "sponsor": "VA Puget Sound Health Care System"}, {"nct": "NCT03928392", "cat": "Occupational / Vocational Rehab", "status": "COMPLETED", "year": "2019", "n": 15, "title": "Does an Occupational Therapy Program Enhance Mental Health Outcomes for Veterans Who Scuba Dive", "sponsor": "Loma Linda University"}, {"nct": "NCT02765672", "cat": "Occupational / Vocational Rehab", "status": "COMPLETED", "year": "2016", "n": 58, "title": "Effectiveness of a Driving Intervention on Safe Community Mobility for Returning Combat Veterans", "sponsor": "University of Florida"}, {"nct": "NCT02400736", "cat": "Occupational / Vocational Rehab", "status": "COMPLETED", "year": "2015", "n": 119, "title": "Supported Employment in Patient Aligned Care Teams", "sponsor": "VA Office of Research and Development"}, {"nct": "NCT02764983", "cat": "Occupational / Vocational Rehab", "status": "COMPLETED", "year": "2013", "n": 66, "title": "Occupational Therapy Driving Intervention for Returning Combat Veterans.", "sponsor": "University of Florida"}, {"nct": "NCT00728325", "cat": "Occupational / Vocational Rehab", "status": "UNKNOWN", "year": "2008", "n": 100, "title": "Impact of Supported Employment Versus Standard Vocational Rehabilitation in Veterans With Post-traumatic Stress Disorder", "sponsor": "Tuscaloosa Research & Education Advancement Corporation"}, {"nct": "NCT05563805", "cat": "Outdoor / Recreational / Horticultural", "status": "RECRUITING", "year": "2022", "n": 40, "title": "Exploring Virtual Reality Adventure Training Exergaming", "sponsor": "The University of Texas at Arlington"}, {"nct": "NCT05177757", "cat": "Physical / Mind-Body Movement", "status": "COMPLETED", "year": "2022", "n": 14, "title": "Feasibility of a Yoga Program for Veterans With PTSD", "sponsor": "Marquette University"}, {"nct": "NCT05235828", "cat": "Physical / Mind-Body Movement", "status": "ACTIVE_NOT_RECRUITING", "year": "2022", "n": 200, "title": "Studying the Effectiveness and Implementation of Sudarshan Kriya Yoga for Canadian Veterans With PTSD", "sponsor": "Mount Sinai Hospital, Canada"}, {"nct": "NCT04288830", "cat": "Physical / Mind-Body Movement", "status": "COMPLETED", "year": "2021", "n": 63, "title": "Evaluation of a Tai Chi Resilience Training Program on Objective and Subjective Measures of Post Traumatic Stress Disorder Severity", "sponsor": "Johns Hopkins University"}, {"nct": "NCT04769986", "cat": "Physical / Mind-Body Movement", "status": "COMPLETED", "year": "2021", "n": 201, "title": "Mobile Mindfulness for Alcohol Use and PTSD Among Veterans", "sponsor": "University of Southern California"}, {"nct": "NCT02560805", "cat": "Physical / Mind-Body Movement", "status": "RECRUITING", "year": "2015", "n": 134, "title": "Role of Sympathetic Overactivity and Angiotensin II in PTSD and CV", "sponsor": "Emory University"}, {"nct": "NCT01521442", "cat": "Physical / Mind-Body Movement", "status": "WITHDRAWN", "year": "2013", "n": 0, "title": "Mindful Yoga Therapy as an Adjunctive Treatment for PTSD Among OEF/OIF Veterans", "sponsor": "VA Connecticut Healthcare System"}, {"nct": "NCT01626131", "cat": "Physical / Mind-Body Movement", "status": "TERMINATED", "year": "2011", "n": 11, "title": "Exercise: A Novel Treatment for Combat Post Traumatic Stress Disorder", "sponsor": "INTRuST, Post-Traumatic Stress Disorder - Traumatic Brain Injury Clinical Consortium"}, {"nct": "NCT00256464", "cat": "Physical / Mind-Body Movement", "status": "UNKNOWN", "year": "2007", "n": 30, "title": "Evaluation of a MCYI as Adjunct to Psychiatric Treatment for Vietnam Veterans With PTSD - RCT", "sponsor": "The University of Queensland"}];
+
+let occSortKey = 'comp_z';
+let occSortAsc = false;
+
+function fmt(v, suffix='') {
+  if (v === null || v === undefined || Number.isNaN(v)) return '—';
+  return v + suffix;
+}
+
+function sortOcc(key) {
+  if (occSortKey === key) occSortAsc = !occSortAsc;
+  else { occSortKey = key; occSortAsc = (key === 'name' || key === 'code'); }
+  renderOccTable();
+}
+
+function renderOccTable() {
+  const q = document.getElementById('occSearch').value.toLowerCase();
+  const rows = OCC_DATA.filter(r => r.name.toLowerCase().includes(q) || String(r.code).includes(q));
+  rows.sort((a, b) => {
+    let va = a[occSortKey], vb = b[occSortKey];
+    if (va === null) return 1;
+    if (vb === null) return -1;
+    if (typeof va === 'string') return occSortAsc ? va.localeCompare(vb) : vb.localeCompare(va);
+    return occSortAsc ? va - vb : vb - va;
+  });
+  const tbody = document.querySelector('#occTable tbody');
+  tbody.innerHTML = rows.map(r => `
+    <tr class="${r.code === 20 ? 'mech-row' : ''}">
+      <td>${r.code}</td>
+      <td>${r.code === 20 ? '★ ' : ''}${r.name}</td>
+      <td class="num">${r.comp_z > 0 ? '+' : ''}${r.comp_z.toFixed(2)}</td>
+      <td class="num">${r.diag_z > 0 ? '+' : ''}${r.diag_z.toFixed(2)}</td>
+      <td class="num">${r.kin_z > 0 ? '+' : ''}${r.kin_z.toFixed(2)}</td>
+      <td class="num">${r.phys_z > 0 ? '+' : ''}${r.phys_z.toFixed(2)}</td>
+      <td class="num">${r.vet_act_n}</td>
+      <td class="num">${fmt(r.act_phq9 !== null ? r.act_phq9.toFixed(2) : null)}</td>
+      <td class="num">${fmt(r.act_critd !== null ? r.act_critd.toFixed(2) : null)}</td>
+      <td class="num">${fmt(r.act_modsev !== null ? r.act_modsev.toFixed(1) : null, '%')}</td>
+      <td class="num">${fmt(r.act_func !== null ? r.act_func.toFixed(1) : null, '%')}</td>
+    </tr>
+  `).join('');
+}
+
+function renderVaTable() {
+  const tbody = document.querySelector('#vaTable tbody');
+  tbody.innerHTML = VA_DATA.map(r => {
+    const cls = r.tier.includes('Mechanical') ? 'gap-row' : (r.tier.includes('Embodied') || r.tier.includes('Visuospatial') ? 'mech-row' : '');
+    return `
+      <tr class="${cls}">
+        <td>${r.tier}</td>
+        <td class="num">${r.all_arms}</td>
+        <td class="num">${r.mil_arms}</td>
+        <td class="num">${r.mil_n.toLocaleString()}</td>
+        <td class="num">${r.comp_pct !== null ? r.comp_pct.toFixed(1) + '%' : '—'}</td>
+        <td class="num">${r.drop_pct !== null ? r.drop_pct.toFixed(1) + '%' : '—'}</td>
+        <td class="num">${r.epc_d !== null ? '+' + r.epc_d.toFixed(2) : '—'}</td>
+        <td class="num">${r.rem_pct !== null ? r.rem_pct.toFixed(1) + '%' : '—'}</td>
+      </tr>
+    `;
+  }).join('');
+}
+
+function initCtFilter() {
+  const sel = document.getElementById('ctCat');
+  const cats = [...new Set(CT_DATA.map(r => r.cat))].sort();
+  cats.forEach(c => {
+    const opt = document.createElement('option');
+    opt.value = c;
+    opt.textContent = c;
+    sel.appendChild(opt);
+  });
+}
+
+function renderCtTable() {
+  const q = document.getElementById('ctSearch').value.toLowerCase();
+  const cat = document.getElementById('ctCat').value;
+  const rows = CT_DATA.filter(r =>
+    (!cat || r.cat === cat) &&
+    (r.nct.toLowerCase().includes(q) || r.title.toLowerCase().includes(q) || r.sponsor.toLowerCase().includes(q))
+  );
+  const tbody = document.querySelector('#ctTable tbody');
+  tbody.innerHTML = rows.map(r => `
+    <tr>
+      <td><a href="https://clinicaltrials.gov/study/${r.nct}" target="_blank" rel="noopener">${r.nct}</a></td>
+      <td>${r.cat}</td>
+      <td>${r.status}</td>
+      <td class="num">${r.year || '—'}</td>
+      <td class="num">${r.n !== null ? r.n : '—'}</td>
+      <td>${r.title}</td>
+      <td>${r.sponsor}</td>
+    </tr>
+  `).join('');
+}
+
+renderOccTable();
+renderVaTable();
+initCtFilter();
+renderCtTable();
+</script>
+</body>
+</html>

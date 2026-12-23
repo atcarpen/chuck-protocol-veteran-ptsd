@@ -1,0 +1,25 @@
+scope,modality_tier,n_arms,pct_of_scope_arms,total_randomized_n,completion_n_arms,completion_mean_pct,completion_median_pct,dropout_implied_pct,within_smd_n_arms,within_smd_mean,within_smd_median,remission_n_arms,remission_mean_pct
+All RCTs,Skilled Mechanical / Craft / Trade,0,0.0,0,0,,,,0,,,0,
+All RCTs,Active Embodied / Physical / Skill-Based,49,3.57,1543,39,81.41,83.33,18.59,38,1.251,1.125,7,50.46
+All RCTs,Visuospatial / Somatic / Dual-Task,89,6.48,2266,63,85.25,85.0,14.75,65,1.554,1.316,22,60.05
+All RCTs,Verbal Trauma-Focused Psychotherapy,260,18.94,12070,228,72.79,74.83,27.21,186,1.642,1.286,98,58.31
+All RCTs,Non-Trauma Verbal / Mindfulness / Supportive,114,8.3,4991,85,73.52,76.0,26.48,82,1.076,0.902,26,49.16
+All RCTs,Pharmacotherapy & Biologic,175,12.75,7048,43,86.07,90.0,13.93,98,1.606,1.156,17,44.8
+All RCTs,Control / Waitlist / Placebo / TAU,629,45.81,25146,276,77.72,80.37,22.28,154,0.964,0.861,141,33.68
+All RCTs,Other Non-Pharmacologic,57,4.15,2992,41,79.69,80.0,20.31,47,1.392,1.096,11,53.8
+Military/Veteran (incl. Mixed),Skilled Mechanical / Craft / Trade,0,0.0,0,0,,,,0,,,0,
+Military/Veteran (incl. Mixed),Active Embodied / Physical / Skill-Based,26,4.6,848,20,80.34,83.16,19.66,20,1.135,1.104,4,44.05
+Military/Veteran (incl. Mixed),Visuospatial / Somatic / Dual-Task,37,6.55,867,26,87.08,89.47,12.92,27,1.095,0.91,6,50.34
+Military/Veteran (incl. Mixed),Verbal Trauma-Focused Psychotherapy,95,16.81,5939,88,63.51,64.7,36.49,61,1.349,1.07,25,43.91
+Military/Veteran (incl. Mixed),Non-Trauma Verbal / Mindfulness / Supportive,54,9.56,2285,42,75.52,76.77,24.48,38,0.814,0.752,13,37.57
+Military/Veteran (incl. Mixed),Pharmacotherapy & Biologic,73,12.92,2561,15,86.48,83.9,13.52,43,1.418,0.94,6,65.6
+Military/Veteran (incl. Mixed),Control / Waitlist / Placebo / TAU,253,44.78,10581,106,75.05,78.44,24.95,38,1.088,1.013,32,30.14
+Military/Veteran (incl. Mixed),Other Non-Pharmacologic,27,4.78,1437,20,72.73,71.2,27.27,23,1.444,1.074,4,57.81
+Veteran/Military Only,Skilled Mechanical / Craft / Trade,0,0.0,0,0,,,,0,,,0,
+Veteran/Military Only,Active Embodied / Physical / Skill-Based,20,5.31,607,15,85.31,86.11,14.69,15,1.196,1.123,3,41.57
+Veteran/Military Only,Visuospatial / Somatic / Dual-Task,21,5.57,432,14,86.69,90.1,13.31,18,1.068,0.879,3,40.48
+Veteran/Military Only,Verbal Trauma-Focused Psychotherapy,61,16.18,3626,57,64.03,65.0,35.97,41,1.491,1.107,13,39.33
+Veteran/Military Only,Non-Trauma Verbal / Mindfulness / Supportive,44,11.67,1886,33,73.76,76.0,26.24,31,0.841,0.805,12,36.16
+Veteran/Military Only,Pharmacotherapy & Biologic,43,11.41,1147,9,80.23,80.95,19.77,32,1.09,0.804,2,55.68
+Veteran/Military Only,Control / Waitlist / Placebo / TAU,168,44.56,6594,71,74.35,78.26,25.65,24,0.841,0.715,22,25.84
+Veteran/Military Only,Other Non-Pharmacologic,20,5.31,918,15,75.55,72.4,24.45,18,1.436,0.923,3,50.0

@@ -1,0 +1,22 @@
+{
+  "mcpServers": {
+    "local-hybrid-rag": {
+      "command": "uv",
+      "args": [
+        "run",
+        "--project",
+        "tools/local_rag_mcp",
+        "python",
+        "tools/local_rag_mcp/server.py"
+      ],
+      "env": {
+        "RAG_VAULT_DB": "local/rag_index/science_vault.db",
+        "RAG_DOCS_DIRS": "reference/corpus,reference/datasets_meta,memory/lessons_learned,memory/negative_results,memory/decisions",
+        "RAG_EXCLUDE_DIRS": "memory/archive,local,.git",
+        "FASTEMBED_CACHE_PATH": "local/models_cache"
+      },
+      "disabled": false,
+      "timeoutSeconds": 300
+    }
+  }
+}

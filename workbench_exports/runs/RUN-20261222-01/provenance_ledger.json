@@ -1,0 +1,222 @@
+{
+  "run_id": "RUN-20261222-01",
+  "captured_at_utc": "2026-12-22T07:25:56Z",
+  "claims": [
+    {
+      "claim_id": "CLM-01",
+      "hypothesis_id": "b1db2ce4",
+      "claim_text": "Effort-Based Reward (EBR) contingency training enhances flexible coping, neurobiological efficiency, and adaptive responses to uncertainty in rodent models.",
+      "source_citation": "Lambert, K. G., Hyer, M. M., Rzucidlo, A. A., Bergeron, T., Landis, T., & Bardi, M. (2013). Contingency-based emotional resilience: effort-based reward training and flexible coping lead to adaptive responses to uncertainty in male rats. Frontiers in Behavioral Neuroscience.",
+      "doi_or_pmid": "",
+      "highlighted_span": "Provenance Beta [8]: Contingency-based emotional resilience: effort-based reward training and flexible coping lead to adaptive responses to uncertainty in male rats (Lambert et al., 2013).",
+      "quantitative_value": "rodent preclinical EBR model"
+    },
+    {
+      "claim_id": "CLM-02",
+      "hypothesis_id": "b1db2ce4",
+      "claim_text": "PTSD is characterized by mesolimbic reward-processing and circuit dysregulation underlying anhedonia and effort-discounting (Criterion D).",
+      "source_citation": "Lokshina, Y., Nickelsen, T., & Liberzon, I. (2020). Reward Processing and Circuit Dysregulation in Posttraumatic Stress Disorder. Frontiers in Psychiatry.",
+      "doi_or_pmid": "",
+      "highlighted_span": "Provenance Beta [20]: Reward Processing and Circuit Dysregulation in Posttraumatic Stress Disorder (Lokshina, Nickelsen, & Liberzon, 2020).",
+      "quantitative_value": "mesolimbic reward dysregulation"
+    },
+    {
+      "claim_id": "CLM-03",
+      "hypothesis_id": "e2e8a3e7",
+      "claim_text": "Mechanical problem-solving and physical tool reasoning selectively recruit the left inferior parietal area PF technical-cognition network.",
+      "source_citation": "Osiurak, F., Federico, G., Fournel, A., Gaujoux, V., Lamberton, F., Ibarrola, D., Rossetti, Y., & Lesourd, M. (2023). Shaping the physical world to our ends through the left PF technical-cognition area. eLife.",
+      "doi_or_pmid": "",
+      "highlighted_span": "Provenance Beta [109]: Shaping the physical world to our ends through the left PF technical-cognition area (Osiurak et al., 2023, eLife).",
+      "quantitative_value": "left area PF technical reasoning"
+    },
+    {
+      "claim_id": "CLM-04",
+      "hypothesis_id": "b1db2ce4",
+      "claim_text": "Acoustic triggers and tinnitus interact with traumatic memory networks in veterans, motivating quiet (<55-60 dBA) non-impact benchtop workshop controls.",
+      "source_citation": "Fagelson, M. (2022). Tinnitus and Traumatic Memory. Brain Sciences.",
+      "doi_or_pmid": "",
+      "highlighted_span": "Provenance Beta [350]: Tinnitus and Traumatic Memory (Fagelson, 2022, Brain Sciences).",
+      "quantitative_value": "<55-60 dBA safety threshold"
+    },
+    {
+      "claim_id": "CLM-05",
+      "hypothesis_id": "b1db2ce4",
+      "claim_text": "PTSD disrupts dlPFC Central Executive Network emotion-cognition interactions, supporting structured cognitive-control interventions.",
+      "source_citation": "Hayes, J. P., VanElzakker, M. B., & Shin, L. M. (2012). Emotion and cognition interactions in PTSD: a review of neurocognitive and neuroimaging studies. Frontiers in Integrative Neuroscience.",
+      "doi_or_pmid": "",
+      "highlighted_span": "Provenance Beta [576]: Emotion and cognition interactions in PTSD: a review of neurocognitive and neuroimaging studies (Hayes et al., 2012).",
+      "quantitative_value": "dlPFC/CEN neuroimaging review"
+    },
+    {
+      "claim_id": "CLM-06",
+      "hypothesis_id": "b1db2ce4",
+      "claim_text": "Blunted responses to reward persist even in remitted post-traumatic stress disorder, motivating ongoing contingent behavioral activation.",
+      "source_citation": "Kalebasi, N., Kuelen, E., Schnyder, U., Schumacher, S., Mueller-Pfeiffer, C., Wilhelm, F. H., Athilingam, J., Moergeli, H., & Martin-Soelch, C. (2014). Blunted responses to reward in remitted post-traumatic stress disorder. Brain and Behavior.",
+      "doi_or_pmid": "",
+      "highlighted_span": "Provenance Beta [577]: Blunted responses to reward in remitted post-traumatic stress disorder (Kalebasi et al., 2014).",
+      "quantitative_value": "remitted PTSD blunted reward"
+    },
+    {
+      "claim_id": "CLM-07",
+      "hypothesis_id": "b1db2ce4",
+      "claim_text": "Diminished hedonic capacity mediates the link between dysfunctional Behavioral Activation System (BAS) and depressive/anhedonic symptoms.",
+      "source_citation": "Kuan, C.-S., Liu, Q.-Y., Xu, G.-M., Zhou, H.-Y., Nie, J.-H., & Yan, C. (2023). Diminished hedonic capacity in social activities as a mediator of the link between dysfunctional behavioral activation system and depressive symptoms. Frontiers in Psychiatry.",
+      "doi_or_pmid": "",
+      "highlighted_span": "Provenance Beta [564]: Diminished hedonic capacity in social activities as a mediator of the link between dysfunctional behavioral activation system and depressive symptoms (Kuan et al., 2023).",
+      "quantitative_value": "BAS-hedonic mediation"
+    },
+    {
+      "claim_id": "CLM-08",
+      "hypothesis_id": "b1db2ce4",
+      "claim_text": "Hair DHEA concentrations show trauma-associated endocrine alterations in war-exposed populations, supporting DHEA/cortisol biomarker exploration.",
+      "source_citation": "Schindler, L., Shaheen, M., Saar-Ashkenazy, R., Bani, O. K., Sass, S.-H., Friedman, A., & Kirschbaum, C. (2018). Victims of War: Dehydroepiandrosterone Concentrations in Hair and Their Associations with Trauma Sequelae in Palestinian Adolescents Living in the West Bank. Brain Sciences.",
+      "doi_or_pmid": "",
+      "highlighted_span": "Provenance Beta [443]: Victims of War: Dehydroepiandrosterone Concentrations in Hair and Their Associations with Trauma Sequelae in Palestinian Adolescents Living in the West Bank (Schindler et al., 2018).",
+      "quantitative_value": "hair DHEA in war-exposed adolescents"
+    },
+    {
+      "claim_id": "CLM-09",
+      "hypothesis_id": "e2e8a3e7",
+      "claim_text": "Adult rodents lack adrenal CYP17A1 expression required for human-like adrenal DHEA synthesis, limiting direct cross-species extrapolation of rodent EBR DHEA findings to human salivary DHEA/cortisol ratios.",
+      "source_citation": "Comparative adrenal steroidogenesis / CYP17A1 species physiology (e2e8a3e7 hypothesis text)",
+      "doi_or_pmid": "",
+      "highlighted_span": "Explicit CYP17A1 rodent-vs-human adrenal DHEA divergence noted in e2e8a3e7.",
+      "quantitative_value": "adrenal CYP17A1 absent in adult rats/mice"
+    },
+    {
+      "claim_id": "CLM-10",
+      "hypothesis_id": "e2e8a3e7",
+      "claim_text": "Visuospatial task interference reduces intrusive trauma memories specifically when paired with a brief memory-reactivation cue inside the reconsolidation window.",
+      "source_citation": "James, E. L., Bonsall, M. B., Hoppitt, L., Tunbridge, E. M., Geddes, J. R., Milton, A. L., & Holmes, E. A. (2015). Computer Game Play Reduces Intrusive Memories of Experimental Trauma via Reconsolidation-Update Mechanisms. Psychological Science.",
+      "doi_or_pmid": "",
+      "highlighted_span": "Explicit James et al. (2015) visuospatial reconsolidation boundary noted in e2e8a3e7.",
+      "quantitative_value": "reconsolidation-update requires reactivation cue"
+    },
+    {
+      "claim_id": "CLM-11",
+      "hypothesis_id": "b1db2ce4",
+      "claim_text": "In 2016 NVDRS (32 U.S. states), overall IMR suicide rate was 36.9 per 100,000 (95% CI 34.6-39.3), and automotive service technicians reached 64.8 per 100,000 (95% CI 57.4-72.3), rising to 80.6 per 100,000 (95% CI 74.0-87.2) in 2021 NVSS (49 states).",
+      "source_citation": "CDC MMWR Peterson et al. (2020/2023) Suicide Rates by Industry and Occupation — NVDRS 2016 / NVSS 2021 (knowledge.md Table 1 refs [73][74])",
+      "doi_or_pmid": "",
+      "highlighted_span": "knowledge.md Table 1: Overall IMR 36.9/100k (2016); Auto techs 64.8/100k (2016) & 80.6/100k (2021).",
+      "quantitative_value": "IMR 36.9; Auto techs 64.8 (2016) -> 80.6 (2021) per 100k"
+    },
+    {
+      "claim_id": "CLM-12",
+      "hypothesis_id": "b1db2ce4",
+      "claim_text": "In NVDRS circumstance analyses, IMR workers showed higher PTSD diagnosis odds contributing to suicide (OR = 1.24, 95% CI 1.03-1.50) and lower mental health / SUD treatment receipt (OR = 0.88, 95% CI 0.81-0.94) vs. other occupations.",
+      "source_citation": "NVDRS IMR suicide circumstance analysis (knowledge.md Table 1 refs [75][76])",
+      "doi_or_pmid": "",
+      "highlighted_span": "knowledge.md Table 1: PTSD OR = 1.24 (1.03-1.50); MH/SUD treatment receipt OR = 0.88 (0.81-0.94).",
+      "quantitative_value": "PTSD OR=1.24; MH tx OR=0.88"
+    },
+    {
+      "claim_id": "CLM-13",
+      "hypothesis_id": "e2e8a3e7",
+      "claim_text": "In routine VA FY2015 clinical care (N = 16,559 VA patients), only 31.1% of PE/CPT patients completed >=8 sessions within 14 weeks.",
+      "source_citation": "Routine VA PE/CPT FY2015 national cohort (knowledge.md Table 2 ref [159])",
+      "doi_or_pmid": "",
+      "highlighted_span": "knowledge.md Table 2: Routine VA PE/CPT (FY2015), N = 16,559 VA patients, 31.1% completed >=8 sessions in 14 weeks.",
+      "quantitative_value": "31.1% >=8 sessions (N=16,559)"
+    },
+    {
+      "claim_id": "CLM-14",
+      "hypothesis_id": "e2e8a3e7",
+      "claim_text": "In a VA multisite RCT (N = 916 U.S. veterans), dropout was 55.8% for Prolonged Exposure vs. 46.6% for Cognitive Processing Therapy (p = .005).",
+      "source_citation": "Schnurr, P. P., Chard, K. M., Ruzek, J. I., et al. (2022). Comparison of Prolonged Exposure vs Cognitive Processing Therapy for Treatment of PTSD Among US Veterans. JAMA Psychiatry (knowledge.md Table 2 ref [161]).",
+      "doi_or_pmid": "",
+      "highlighted_span": "knowledge.md Table 2: VA multisite RCT (PE vs. CPT), N = 916 U.S. veterans, 55.8% PE vs. 46.6% CPT (p = .005).",
+      "quantitative_value": "55.8% PE vs 46.6% CPT dropout (N=916, p=.005)"
+    },
+    {
+      "claim_id": "CLM-15",
+      "hypothesis_id": "aa3b4520",
+      "claim_text": "HRV Biofeedback (HRVB) meta-analysis in military veterans achieved 94.2% retention (5.8% cumulative attrition) and Hedges' g = -0.557 PTSD symptom reduction.",
+      "source_citation": "HRV Biofeedback meta-analysis in military veterans (knowledge.md Table 3 refs [187][188])",
+      "doi_or_pmid": "",
+      "highlighted_span": "knowledge.md Table 3: HRV Biofeedback meta-analysis, 94.2% retention (5.8% attrition), Hedges' g = -0.557 PTSD reduction.",
+      "quantitative_value": "94.2% retention; Hedges' g = -0.557"
+    },
+    {
+      "claim_id": "CLM-16",
+      "hypothesis_id": "aa3b4520",
+      "claim_text": "Sudarshan Kriya Yoga (SKY) in U.S. military veterans achieved 81%-95% retention and non-inferiority to CPT (d = 1.16 vs. waitlist).",
+      "source_citation": "Bayley et al. (2022) / Seppala et al. (2014) SKY for veterans with PTSD (knowledge.md Table 3 ref [179])",
+      "doi_or_pmid": "",
+      "highlighted_span": "knowledge.md Table 3: SKY, U.S. military veterans, 81% to 95% retention, non-inferior to CPT; d = 1.16 vs. waitlist.",
+      "quantitative_value": "81%-95% retention; d = 1.16"
+    },
+    {
+      "claim_id": "CLM-17",
+      "hypothesis_id": "20244d4d",
+      "claim_text": "Trauma-Center Trauma-Sensitive Yoga (TCTSY) in n = 104 MST veterans achieved 60.3% completion vs. 34.8% for CPT with earlier midpoint avoidance reduction.",
+      "source_citation": "Zaccari, B., Higgins, D. M., et al. (2023). Trauma Center Trauma-Sensitive Yoga vs Cognitive Processing Therapy for Women Veterans With PTSD Related to Military Sexual Trauma. JAMA Network Open (knowledge.md Table 3 ref [182]).",
+      "doi_or_pmid": "",
+      "highlighted_span": "knowledge.md Table 3: TCTSY, n = 104 MST veterans, 60.3% vs. 34.8% CPT.",
+      "quantitative_value": "60.3% vs 34.8% completion (n=104)"
+    },
+    {
+      "claim_id": "CLM-18",
+      "hypothesis_id": "20244d4d",
+      "claim_text": "Equine-Assisted Intervention (EAI) in n = 72 treatment-resistant veterans (12 weeks) showed 8.33% dropout with improvements across DSM-5 Clusters B-E persisting 3-6 months.",
+      "source_citation": "Fisher et al. / Arnon et al. EAI for veterans with PTSD (knowledge.md Table 3 refs [184][185])",
+      "doi_or_pmid": "",
+      "highlighted_span": "knowledge.md Table 3: EAI, n = 72 treatment-resistant vets (12 wks), 8.33% dropout, Clusters B-E persisted 3-6 mos.",
+      "quantitative_value": "8.33% dropout (n=72)"
+    },
+    {
+      "claim_id": "CLM-19",
+      "hypothesis_id": "7da1b9ea",
+      "claim_text": "Reliable and clinically significant change benchmarks on CAPS-5 and PCL-5 among male veterans support pre-specified clinical progression gates.",
+      "source_citation": "Marx, B. P., Lee, D. J., Norman, S. B., et al. (2022). Reliable and Clinically Significant Change in the Clinician-Administered PTSD Scale for DSM-5 and PTSD Checklist for DSM-5 Among Male Veterans. Psychological Assessment (Provenance Beta [484]).",
+      "doi_or_pmid": "",
+      "highlighted_span": "Provenance Beta [484]: Reliable and Clinically Significant Change in the CAPS-5 and PCL-5 Among Male Veterans - PMC.",
+      "quantitative_value": "CAPS-5 / PCL-5 RCI & CSC thresholds"
+    },
+    {
+      "claim_id": "CLM-20",
+      "hypothesis_id": "7da1b9ea",
+      "claim_text": "CONSORT 2010 extension for randomized pilot and feasibility trials establishes traffic-light progression criteria rather than definitive efficacy hypothesis testing.",
+      "source_citation": "Eldridge, S. M., Chan, C. L., Campbell, M. J., et al. (2016). CONSORT 2010 statement: extension to randomised pilot and feasibility trials. BMJ (Provenance Beta [547]).",
+      "doi_or_pmid": "",
+      "highlighted_span": "Provenance Beta [547]: CONSORT 2010 statement: extension to randomised pilot and feasibility trials (Eldridge et al., 2016).",
+      "quantitative_value": "CONSORT pilot feasibility framework"
+    },
+    {
+      "claim_id": "CLM-21",
+      "hypothesis_id": "b1db2ce4",
+      "claim_text": "In local O*NET 29.1 analysis, Mechanics & Repair (SOC 49 / NHANES Code 20) rank #1 of 22 on Diagnostic Mastery (z = +2.44), Bimanual Kinesthetic/3D Visuospatial (z = +1.63), and Composite Skill (z = +2.04) with lower Gross Physical Labor (z = +1.04) than Construction (+1.52) or Farming (+1.28).",
+      "source_citation": "Local Workspace Dataset: data/processed/onet_22_occupations_mechanic_skill_signature.csv & results_summary.json",
+      "doi_or_pmid": "",
+      "highlighted_span": "research-plan.md & b1db2ce4 empirical priors reconciliation.",
+      "quantitative_value": "z_diag=+2.44, z_kin=+1.63, z_comp=+2.04, z_phys=+1.04"
+    },
+    {
+      "claim_id": "CLM-22",
+      "hypothesis_id": "b1db2ce4",
+      "claim_text": "In local VA PTSD-Repository (622 RCTs, 1,373 arms) and ClinicalTrials.gov (24 curated veteran hands-on trials), 0.0% test skilled mechanical/craft restoration, while verbal TF therapy averages 63.5% completion vs. 87.1% visuospatial/somatic and 80.3% active embodied.",
+      "source_citation": "Local Workspace Dataset: data/processed/va_ptsd_repository_modality_summary.csv & clinicaltrials_veteran_hands_on_pilots.csv",
+      "doi_or_pmid": "",
+      "highlighted_span": "research-plan.md & empirical_priors_briefing.md.",
+      "quantitative_value": "0/1373 mechanical; 63.5% vs 87.1% / 80.3% completion"
+    },
+    {
+      "claim_id": "CLM-23",
+      "hypothesis_id": "b1db2ce4",
+      "claim_text": "In local NHANES 2007-2014 (n=2,511 veterans), active veteran mechanics (n=58) show 1.44% weighted moderate-to-severe distress, 0.26 Criterion-D anhedonia/mood, 9.36% functional impairment, and 0.85 Criterion-E sleep/arousal, while brute physical labor in NHANES Model 4 increases distress (beta = +0.152, p = 0.001).",
+      "source_citation": "Local Workspace Dataset: data/processed/nhanes_veterans_analytic_cohort_2007_2014.csv & results_summary.json",
+      "doi_or_pmid": "",
+      "highlighted_span": "knowledge.md Triple-Lock Pattern: brute labor raises distress in NHANES Model 4 (beta = +0.152, p = 0.001); research-plan.md NHANES weighted priors.",
+      "quantitative_value": "1.44% mod-sev; Crit-D 0.26; Crit-E 0.85; Model 4 brute labor beta=+0.152, p=0.001"
+    },
+    {
+      "claim_id": "CLM-24",
+      "hypothesis_id": "e2e8a3e7",
+      "claim_text": "Architecture & Engineering (SOC 17 / NHANES Code 4) provides a natural hypothesis-generating contrast with high mental visualization (z = +1.82) and low bimanual kinesthetic load (z = +0.07; active veteran n = 21) vs. Mechanics (Code 20, n = 58).",
+      "source_citation": "Local Workspace Dataset: data/processed/onet_22_occupations_mechanic_skill_signature.csv & nhanes_veterans_by_occupation_summary.csv",
+      "doi_or_pmid": "",
+      "highlighted_span": "research-plan.md Focus Area 2 & b1db2ce4 small-cell occupational contrast guardrail.",
+      "quantitative_value": "Code 4 z_vis=+1.82, z_kin=+0.07, active vet n=21"
+    }
+  ]
+}

@@ -1,0 +1,96 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 940 560" width="940" height="560">
+<defs><style>
+text { font-family: "Segoe UI", -apple-system, BlinkMacSystemFont, Arial, sans-serif; }
+.title { font-size: 18px; font-weight: 700; fill: #0f172a; }
+.sub { font-size: 12px; fill: #475569; }
+.axis-lbl { font-size: 12.5px; font-weight: 600; fill: #1e293b; }
+.tick { font-size: 11px; fill: #64748b; }
+.pt-lbl { font-size: 10.5px; fill: #334155; }
+.mech-lbl { font-size: 12px; font-weight: 700; fill: #b45309; }
+</style></defs>
+<rect width="940" height="560" fill="#ffffff" rx="8"/>
+<text x="32" y="34" class="title">Figure 1. The Mechanic Skill Signature Across All 22 U.S. Occupation Groups (O*NET 29.1)</text>
+<text x="32" y="54" class="sub">Separating Skilled Diagnostic Troubleshooting &amp; 3D Visuospatial-Motor Precision from Brute Physical Labor (Color = Gross Physical Labor z)</text>
+<rect x="345.5" y="82.0" width="374.5" height="303.0" fill="#fef3c7" fill-opacity="0.32"/>
+<text x="712.0" y="100.0" text-anchor="end" font-size="10.5" font-weight="600" fill="#92400e">High Kinesthetic + High Diagnostic Mastery Zone</text>
+<line x1="182.7" y1="82" x2="182.7" y2="486" stroke="#e2e8f0" stroke-width="1.0"/>
+<text x="182.7" y="504" text-anchor="middle" class="tick">-1.0</text>
+<line x1="264.1" y1="82" x2="264.1" y2="486" stroke="#e2e8f0" stroke-width="1.0"/>
+<text x="264.1" y="504" text-anchor="middle" class="tick">-0.5</text>
+<line x1="345.5" y1="82" x2="345.5" y2="486" stroke="#94a3b8" stroke-width="1.4"/>
+<text x="345.5" y="504" text-anchor="middle" class="tick">+0.0</text>
+<line x1="426.9" y1="82" x2="426.9" y2="486" stroke="#e2e8f0" stroke-width="1.0"/>
+<text x="426.9" y="504" text-anchor="middle" class="tick">+0.5</text>
+<line x1="508.3" y1="82" x2="508.3" y2="486" stroke="#e2e8f0" stroke-width="1.0"/>
+<text x="508.3" y="504" text-anchor="middle" class="tick">+1.0</text>
+<line x1="589.7" y1="82" x2="589.7" y2="486" stroke="#e2e8f0" stroke-width="1.0"/>
+<text x="589.7" y="504" text-anchor="middle" class="tick">+1.5</text>
+<line x1="671.2" y1="82" x2="671.2" y2="486" stroke="#e2e8f0" stroke-width="1.0"/>
+<text x="671.2" y="504" text-anchor="middle" class="tick">+2.0</text>
+<line x1="85" y1="469.2" x2="720" y2="469.2" stroke="#e2e8f0" stroke-width="1.0"/>
+<text x="75" y="473.2" text-anchor="end" class="tick">-1.0</text>
+<line x1="85" y1="385.0" x2="720" y2="385.0" stroke="#94a3b8" stroke-width="1.4"/>
+<text x="75" y="389.0" text-anchor="end" class="tick">+0.0</text>
+<line x1="85" y1="300.8" x2="720" y2="300.8" stroke="#e2e8f0" stroke-width="1.0"/>
+<text x="75" y="304.8" text-anchor="end" class="tick">+1.0</text>
+<line x1="85" y1="216.7" x2="720" y2="216.7" stroke="#e2e8f0" stroke-width="1.0"/>
+<text x="75" y="220.7" text-anchor="end" class="tick">+2.0</text>
+<line x1="85" y1="132.5" x2="720" y2="132.5" stroke="#e2e8f0" stroke-width="1.0"/>
+<text x="75" y="136.5" text-anchor="end" class="tick">+3.0</text>
+<rect x="85" y="82" width="635" height="404" fill="none" stroke="#cbd5e1" stroke-width="1.2"/>
+<text x="402.5" y="536" text-anchor="middle" class="axis-lbl">Bimanual Kinesthetic &amp; 3D Visuospatial Precision Index (O*NET z-score)</text>
+<text x="24" y="284.0" text-anchor="middle" class="axis-lbl" transform="rotate(-90 24 284.0)">Deterministic Mechanical Diagnostic &amp; Repair Index (z-score)</text>
+<circle cx="222.0" cy="409.8" r="6.0" fill="#64748b" stroke="#ffffff" stroke-width="1.3" fill-opacity="0.9"/>
+<text x="214.0" y="399.8" text-anchor="end" class="pt-lbl">Management</text>
+<circle cx="154.6" cy="467.7" r="6.0" fill="#64748b" stroke="#ffffff" stroke-width="1.3" fill-opacity="0.9"/>
+<circle cx="227.1" cy="430.6" r="6.0" fill="#64748b" stroke="#ffffff" stroke-width="1.3" fill-opacity="0.9"/>
+<text x="219.1" y="442.6" text-anchor="end" class="pt-lbl">Computer/Math</text>
+<circle cx="357.1" cy="332.5" r="6.0" fill="#64748b" stroke="#ffffff" stroke-width="1.3" fill-opacity="0.9"/>
+<text x="367.1" y="336.5" text-anchor="start" class="pt-lbl">Arch/Engineering</text>
+<circle cx="276.8" cy="414.6" r="6.0" fill="#64748b" stroke="#ffffff" stroke-width="1.3" fill-opacity="0.9"/>
+<circle cx="140.9" cy="473.4" r="6.0" fill="#64748b" stroke="#ffffff" stroke-width="1.3" fill-opacity="0.9"/>
+<circle cx="96.3" cy="497.0" r="6.0" fill="#64748b" stroke="#ffffff" stroke-width="1.3" fill-opacity="0.9"/>
+<circle cx="162.5" cy="457.7" r="6.0" fill="#64748b" stroke="#ffffff" stroke-width="1.3" fill-opacity="0.9"/>
+<circle cx="363.9" cy="430.9" r="6.0" fill="#64748b" stroke="#ffffff" stroke-width="1.3" fill-opacity="0.9"/>
+<text x="373.9" y="442.9" text-anchor="start" class="pt-lbl">Arts/Design/Media</text>
+<circle cx="424.9" cy="396.4" r="6.0" fill="#2563eb" stroke="#ffffff" stroke-width="1.3" fill-opacity="0.9"/>
+<text x="434.9" y="388.4" text-anchor="start" class="pt-lbl">Healthcare Pract.</text>
+<circle cx="391.8" cy="389.2" r="6.0" fill="#dc2626" stroke="#ffffff" stroke-width="1.3" fill-opacity="0.9"/>
+<circle cx="368.2" cy="386.2" r="6.0" fill="#dc2626" stroke="#ffffff" stroke-width="1.3" fill-opacity="0.9"/>
+<text x="378.2" y="390.2" text-anchor="start" class="pt-lbl">Protective Svc</text>
+<circle cx="396.1" cy="409.9" r="6.0" fill="#2563eb" stroke="#ffffff" stroke-width="1.3" fill-opacity="0.9"/>
+<text x="406.1" y="421.9" text-anchor="start" class="pt-lbl">Food Prep</text>
+<circle cx="468.8" cy="313.7" r="6.0" fill="#dc2626" stroke="#ffffff" stroke-width="1.3" fill-opacity="0.9"/>
+<text x="478.8" y="317.7" text-anchor="start" class="pt-lbl">Bldg/Grounds</text>
+<circle cx="353.0" cy="422.6" r="6.0" fill="#2563eb" stroke="#ffffff" stroke-width="1.3" fill-opacity="0.9"/>
+<circle cx="209.6" cy="455.3" r="6.0" fill="#64748b" stroke="#ffffff" stroke-width="1.3" fill-opacity="0.9"/>
+<circle cx="248.0" cy="449.9" r="6.0" fill="#64748b" stroke="#ffffff" stroke-width="1.3" fill-opacity="0.9"/>
+<text x="240.0" y="441.9" text-anchor="end" class="pt-lbl">Office/Admin</text>
+<circle cx="499.1" cy="306.2" r="6.0" fill="#dc2626" stroke="#ffffff" stroke-width="1.3" fill-opacity="0.9"/>
+<text x="509.1" y="320.2" text-anchor="start" class="pt-lbl">Farm/Fish/Forest</text>
+<circle cx="573.1" cy="267.3" r="6.0" fill="#dc2626" stroke="#ffffff" stroke-width="1.3" fill-opacity="0.9"/>
+<text x="583.1" y="271.3" text-anchor="start" class="pt-lbl">Construction</text>
+<circle cx="611.7" cy="179.2" r="10.5" fill="#d97706" stroke="#78350f" stroke-width="2.5" fill-opacity="0.9"/>
+<text x="597.7" y="165.2" text-anchor="end" class="mech-lbl">★ Code 20: Mechanics &amp; Repair (#1 of 22)</text>
+<text x="597.7" y="180.2" text-anchor="end" font-size="10.5" fill="#92400e">Diag z=+2.44, Kin z=+1.63</text>
+<circle cx="554.8" cy="281.3" r="6.0" fill="#2563eb" stroke="#ffffff" stroke-width="1.3" fill-opacity="0.9"/>
+<text x="564.8" y="285.3" text-anchor="start" class="pt-lbl">Production</text>
+<circle cx="501.0" cy="298.5" r="6.0" fill="#dc2626" stroke="#ffffff" stroke-width="1.3" fill-opacity="0.9"/>
+<text x="511.0" y="290.5" text-anchor="start" class="pt-lbl">Transport/Moving</text>
+<rect x="738" y="92" width="188" height="235" fill="#f8fafc" stroke="#e2e8f0" rx="6"/>
+<text x="750" y="114" font-size="11.5" font-weight="700" fill="#0f172a">Legend &amp; Control</text>
+<circle cx="758" cy="134" r="7" fill="#d97706"/>
+<text x="772" y="138" font-size="10.5" fill="#334155">Mechanics &amp; Repair (Code 20)</text>
+<circle cx="758" cy="158" r="5.5" fill="#dc2626"/>
+<text x="772" y="162" font-size="10.5" fill="#334155">High Gross Physical (z ≥ +0.8)</text>
+<circle cx="758" cy="182" r="5.5" fill="#2563eb"/>
+<text x="772" y="186" font-size="10.5" fill="#334155">Moderate Physical (0 ≤ z &lt; 0.8)</text>
+<circle cx="758" cy="206" r="5.5" fill="#64748b"/>
+<text x="772" y="210" font-size="10.5" fill="#334155">Low Physical / Office (z &lt; 0)</text>
+<line x1="748" y1="234" x2="916" y2="234" stroke="#cbd5e1"/>
+<text x="750" y="252" font-size="10.5" font-weight="700" fill="#0f172a">Key Contrast (Diagnostic z)</text>
+<text x="750" y="270" font-size="10" fill="#b45309">Mechanics (20): +2.44</text>
+<text x="750" y="286" font-size="10" fill="#334155">Construction (19): +1.40</text>
+<text x="750" y="302" font-size="10" fill="#334155">Bldg/Grounds (14): +0.85</text>
+<text x="32" y="554" font-size="9.5" fill="#64748b">Source: U.S. Dept. of Labor O*NET 29.1 Importance (IM) scores aggregated by 2-digit SOC Major Group mapped to CDC NHANES Codes 1–22.</text>
+</svg>

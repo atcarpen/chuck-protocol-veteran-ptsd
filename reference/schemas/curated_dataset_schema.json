@@ -1,0 +1,35 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Curated Scientific Literature Matrix Row Schema",
+  "type": "object",
+  "required": [
+    "record_id",
+    "citation_key",
+    "population",
+    "modality_tier",
+    "outcome_metric",
+    "effect_value",
+    "source_quote",
+    "page_or_table_ref",
+    "verification_status"
+  ],
+  "properties": {
+    "record_id": { "type": "string" },
+    "citation_key": { "type": "string" },
+    "doi_or_pmid": { "type": "string" },
+    "nct_id": { "type": "string" },
+    "population": { "type": "string" },
+    "modality_tier": { "type": "string" },
+    "sample_n": { "type": "integer", "minimum": 1 },
+    "completion_pct": { "type": ["number", "null"] },
+    "outcome_metric": { "type": "string" },
+    "effect_value": { "type": "number" },
+    "ci_95": { "type": "string" },
+    "source_quote": { "type": "string" },
+    "page_or_table_ref": { "type": "string" },
+    "verification_status": {
+      "type": "string",
+      "enum": ["verified", "unverified_identifier", "inconclusive", "unsupported_leap"]
+    }
+  }
+}

@@ -1,0 +1,108 @@
+{
+  "run_id": "RUN-20261222-02",
+  "captured_at_utc": "2026-12-22T16:34:02Z",
+  "workbench_session": "quirky-slate-owl",
+  "workbench_run_folder": "cosci/run-1/",
+  "live_stage_at_capture": "100% Complete (10 stages, ~7h 23m 49s active compute, 2,219 sources; interactive table + lineage tree + lineage_and_full_ranking.md generated)",
+  "compute_tier": "deep-tournament",
+  "hypotheses": [
+    {
+      "hypothesis_id": "f18805e8",
+      "workbench_numeric_id": "1077552181546057729",
+      "title": "Component Dismantling Pilot RCT of Small Engine Repair for Veteran PTSD",
+      "mechanism_class": "effort_driven_reward_4arm_dismantling",
+      "workbench_primary_mechanism": "Effort-Driven Reward",
+      "rank": 1,
+      "elo_score": 1511.73,
+      "tournament_record": "11W-1L-6D (18)",
+      "review_score": 4.0,
+      "generation_round": "R3",
+      "parent_ranks": [
+        "#9 (1739299851792809985)"
+      ],
+      "proximity_cluster": "R3-Root28/29-Dismantling-Lead",
+      "target_dsm5_cluster": "Criterion D (D5-D7 Anhedonia) + Retention Bridge (>80% completion)",
+      "reflection_critique": "Universal Personalized Action-Transfer homework contaminates E and P; Arm 3 off-the-shelf 3D CAD viewer + paper cards unavailable/confounded; <=15.0 pp arm-gap Green gate fails in 64.3%-83.7% of null trials; 2-day actigraphy-based CAR lacks consensus accuracy in insomnia (36%-63% wake specificity, Taibi et al., 2013); immediate post-Week-8 MI-SDM handoff risks behavioral substitution.",
+      "proposed_test": "30-month NIH R34-aligned N=64 (n=16/arm) 4-arm single-component dismantling pilot (16 x 75-min sessions over 8 weeks on quiet zero-combustion dry 212cc OHV engines: Full E+V+C+P vs. Scripted E+V+P vs. Disembodied 3D CAD V+C+P vs. Solo E+V+C) + 2-session MI-SDM warm handoff into VA PE/CPT/EMDR/WET; endpoints PCL-5 (D5-D7 vs D1-D4), CAPS-5, DARS, Polar H10 ECG-HRV, salivary cortisol/unsulfated DHEA, EMA, Week 30 VA EBP initiation -> Phase 2 2^3 factorial (N=240)."
+    },
+    {
+      "hypothesis_id": "939c2375",
+      "workbench_numeric_id": "7130390080732004353",
+      "title": "Use The Chuck Protocol small-engine repair pilot RCT for veteran PTSD easement",
+      "mechanism_class": "contingent_mastery_behavioral_activation",
+      "workbench_primary_mechanism": "Contingent-Mastery Behavioral Activation",
+      "rank": 2,
+      "elo_score": 1479.91,
+      "tournament_record": "7W-2L-8D (17)",
+      "review_score": 4.0,
+      "generation_round": "R3",
+      "parent_ranks": [
+        "#7 (8224483315206324225)",
+        "#9 (1739299851792809985)"
+      ],
+      "proximity_cluster": "R3-Root28/29-MOST-2x2-CxP",
+      "target_dsm5_cluster": "Criterion D (D5-D7 Anhedonia) + Peer Retention Bridge",
+      "reflection_critique": "Closed-door Solo Bays leave veterans unsupervised ~75% of tool time and require 4-5 clinic rooms; 86-132 min intake bottlenecks for 0.75 FTE coordinator; mischaracterizes Walter et al. (2023b) multilevel washout models (MADRS B=-0.42, p=.518; PHQ-9 B=-0.13, p=.702); left area PF (Osiurak et al., 2024) over-extrapolated to anhedonia.",
+      "proposed_test": "30-month NIH R34 N=64 (4 cohorts x 16, Day 0 batch-locked constrained randomization, 16 dedicated personal quick-lock 212cc + 12V/1A SELV rigs with <2 N*m hand-cranking and 2.5-3.0 psi orifice-flow rotameter) 2x2 MOST factorial crossing Fault-Tree Diagnostics (C+/C-) x Peer Co-Action (P+ 4-vet pod vs P- solo bay); target >=80% completion; endpoints PCL-5 D5-D7, DARS, ECG-HRV, actigraphy/MEMS cortisol+DHEA, EMA, Week 32 EBP initiation -> Phase 2 (N=192-224)."
+    },
+    {
+      "hypothesis_id": "03c8ebf3",
+      "workbench_numeric_id": "2387818198134161409",
+      "title": "Test The Chuck Protocol Engine Restoration to Ease Veteran PTSD",
+      "mechanism_class": "pragmatic_vamc_mechanical_restoration_bridge",
+      "workbench_primary_mechanism": "Effort-Driven Reward",
+      "rank": 3,
+      "elo_score": 1457.35,
+      "tournament_record": "12W-3L-9D (24)",
+      "review_score": 4.0,
+      "generation_round": "R2",
+      "parent_ranks": [
+        "#26 (Abandoned)",
+        "#28 (Initial Root)"
+      ],
+      "proximity_cluster": "R2-Root28/31-Pragmatic-2Arm-VAMC",
+      "target_dsm5_cluster": "Criterion D (Anhedonia/Reward) + Criterion C/Retention",
+      "reflection_critique": "Phase 2 2^4 severely underpowered (30%-59% power for d=0.25) with BxC non-orthogonality; M1 cortical plasticity (Kleim, Plautz) dose mismatch at 16 once-weekly hrs; PRT bias mixed/null in veteran PTSD (Iturra-Mena et al., 2023); salivary CAR uses self-reported wake logs without actigraphy (violates Stalder et al., 2016/2022); cast-flywheel hammer acoustic hazard; $200K SPiRE budget shortfall.",
+      "proposed_test": "18-24 month N=48 (6 sequential cohorts x 8, 8 once-weekly 120-min sessions) on-site VAMC 2-arm pilot comparing Mechanical Restoration vs. Adaptive Recreation Control; endpoints PCL-5, DARS, PRT, HRV, EMA, 3-sample salivary CAR, Week 30 VA EBP initiation -> multi-site Phase 2 2^4 factorial (N=192-256)."
+    },
+    {
+      "hypothesis_id": "11acb928",
+      "workbench_numeric_id": "5401007823821733889",
+      "title": "Test The Chuck Protocol Using a 2x2 Factorial Pilot RCT for Veteran PTSD",
+      "mechanism_class": "embodied_vs_disembodied_visuospatial_most",
+      "workbench_primary_mechanism": "Effort-Driven Reward",
+      "rank": 4,
+      "elo_score": 1452.07,
+      "tournament_record": "8W-1L-9D (18)",
+      "review_score": 4.0,
+      "generation_round": "R3",
+      "parent_ranks": [
+        "#16 (3036336544475512833)"
+      ],
+      "proximity_cluster": "R3-Root29-MOST-2x2-ExC-CAD",
+      "target_dsm5_cluster": "Criterion D (Anhedonia) + Criterion B/E Exploratory",
+      "reflection_critique": "Predicts out-of-session Criterion-B intrusion reduction without trauma reactivation (violates Holmes/James/Kessler/Agren boundary); 8-min/wk unguided 0.1 Hz breathing is 9-35x under-dosed and confounded across all 4 arms; non-falsifiable Gate 2 (g>=0.40 vs waitlist d=+1.09); complete-case ANCOVA mislabeled ITT; Week 8 EMA/saliva overlaps Session 16; omitted PI effort (~$511K vs $450K R34 cap).",
+      "proposed_test": "24-month N=64 (n=16/cell, 4 rolling cohorts) 8-week (16 x 75-min sessions) 2x2 MOST factorial crossing Embodied Bimanual Effort (E+ physical dry 212cc/12V bench vs E- offline open-source 3D STEP CAD viewer + gauge cards) x Diagnostic Contingency (C+ concealed faults vs C- linear SOP) + 5-min 0.1 Hz breathing closure; endpoints Days 50-52 PCL-5, DARS, ISI, Polar H10 ECG-HRV, 2-day saliva, EMA prior to Session 16 VA Peer Specialist bridge."
+    },
+    {
+      "hypothesis_id": "4cdc80d6",
+      "workbench_numeric_id": "4752489477480382465",
+      "title": "Evaluating The Chuck Protocol Through a Factorial Pilot RCT in Veterans",
+      "mechanism_class": "peer_pod_autonomic_coregulation_factorial",
+      "workbench_primary_mechanism": "Effort-Driven Reward",
+      "rank": 5,
+      "elo_score": 1477.42,
+      "tournament_record": "8W-3L-7D (18)",
+      "review_score": 4.0,
+      "generation_round": "R3",
+      "parent_ranks": [
+        "#7 (8224483315206324225)",
+        "#9 (1739299851792809985)"
+      ],
+      "proximity_cluster": "R3-Root28/29-MOST-2x2-CxP-Pod",
+      "target_dsm5_cluster": "Criterion D (D5-D7 Anhedonia) + Criterion E Autonomic/Sleep Disaggregation",
+      "reflection_critique": "Calendar collisions between staggered intake windows and baseline ambulatory collections; unblinded instructor crossover risk (Falkenstrom et al., 2013, 39 RCTs); Solo rooms unsupervised; only 3 residual between-pod df (Candlish et al., 2018); flagging waking S1 only at >15 min contradicts Stalder et al. (2016); single 30-min Peer Specialist handoff mismatches Seal et al. (2021).",
+      "proposed_test": "30-month N=64 (n=16/cell, 8 Evening + 8 Morning; $381,936 direct costs, <$250/vet hardware) Preparation-Phase 2x2 MOST pilot crossing Fault-Tree Troubleshooting (C+ vs C- color-matched harnesses) x Peer Co-Action (P+ 4-vet pod vs P- STC>=45 solo room) holding dry 212cc + 12V SELV rig constant (55 min/session); endpoints PCL-5 subscales, DARS, ISI, WHODAS 2.0, Polar H10 ECG-HRV with Vagal Medication Burden Index, 2-day actigraphy+MEMS saliva, EMA, EHR-audited EBP bridge."
+    }
+  ]
+}

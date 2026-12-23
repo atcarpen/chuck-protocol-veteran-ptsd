@@ -1,0 +1,1061 @@
+{
+  "figures_300dpi": [
+    {
+      "source": "fig1_onet_mechanic_skill_signature.svg",
+      "png": "fig1_onet_mechanic_skill_signature_300dpi.png",
+      "width_px": 3917,
+      "height_px": 2334,
+      "bytes": 492802
+    },
+    {
+      "source": "fig2_nhanes_veteran_mental_health.svg",
+      "png": "fig2_nhanes_veteran_mental_health_300dpi.png",
+      "width_px": 3917,
+      "height_px": 2334,
+      "bytes": 437252
+    },
+    {
+      "source": "fig3_va_ptsd_repository_landscape.svg",
+      "png": "fig3_va_ptsd_repository_landscape_300dpi.png",
+      "width_px": 3917,
+      "height_px": 2250,
+      "bytes": 441997
+    }
+  ],
+  "nhanes_nchs_taylor_sensitivity": {
+    "design_metadata": {
+      "n_mec_design_universe": 39166,
+      "n_strata": 60,
+      "n_psus": 124,
+      "df_design": 64
+    },
+    "domain_means_taylor": {
+      "Active Mechanics (Code 20)": {
+        "phq9_total": {
+          "n": 58,
+          "beta": 1.92685,
+          "se_taylor": 0.46122,
+          "t": 4.1777,
+          "df_design": 64,
+          "p_taylor": 9.1e-05,
+          "ci_low": 1.00546,
+          "ci_high": 2.84825
+        },
+        "crit_d_anhedonia_mood": {
+          "n": 58,
+          "beta": 0.26125,
+          "se_taylor": 0.08951,
+          "t": 2.9187,
+          "df_design": 64,
+          "p_taylor": 0.004846,
+          "ci_low": 0.08243,
+          "ci_high": 0.44007
+        },
+        "anhedonia_score": {
+          "n": 58,
+          "beta": 0.12786,
+          "se_taylor": 0.04812,
+          "t": 2.6569,
+          "df_design": 64,
+          "p_taylor": 0.009946,
+          "ci_low": 0.03172,
+          "ci_high": 0.22399
+        },
+        "crit_e_arousal_sleep_conc": {
+          "n": 58,
+          "beta": 0.84621,
+          "se_taylor": 0.22417,
+          "t": 3.7749,
+          "df_design": 64,
+          "p_taylor": 0.000353,
+          "ci_low": 0.39839,
+          "ci_high": 1.29403
+        },
+        "mod_severe_distress": {
+          "n": 58,
+          "beta": 0.01443,
+          "se_taylor": 0.01035,
+          "t": 1.3944,
+          "df_design": 64,
+          "p_taylor": 0.168023,
+          "ci_low": -0.00624,
+          "ci_high": 0.03511
+        },
+        "func_impairment_any": {
+          "n": 58,
+          "beta": 0.09364,
+          "se_taylor": 0.04052,
+          "t": 2.3111,
+          "df_design": 64,
+          "p_taylor": 0.024062,
+          "ci_low": 0.0127,
+          "ci_high": 0.17459
+        }
+      },
+      "Active Other Blue-Collar": {
+        "phq9_total": {
+          "n": 297,
+          "beta": 1.87051,
+          "se_taylor": 0.21887,
+          "t": 8.546,
+          "df_design": 64,
+          "p_taylor": 0.0,
+          "ci_low": 1.43326,
+          "ci_high": 2.30776
+        },
+        "crit_d_anhedonia_mood": {
+          "n": 297,
+          "beta": 0.40364,
+          "se_taylor": 0.06775,
+          "t": 5.9575,
+          "df_design": 64,
+          "p_taylor": 0.0,
+          "ci_low": 0.26829,
+          "ci_high": 0.539
+        },
+        "anhedonia_score": {
+          "n": 297,
+          "beta": 0.19156,
+          "se_taylor": 0.0354,
+          "t": 5.4107,
+          "df_design": 64,
+          "p_taylor": 1e-06,
+          "ci_low": 0.12084,
+          "ci_high": 0.26229
+        },
+        "crit_e_arousal_sleep_conc": {
+          "n": 297,
+          "beta": 0.66592,
+          "se_taylor": 0.08498,
+          "t": 7.8358,
+          "df_design": 64,
+          "p_taylor": 0.0,
+          "ci_low": 0.49614,
+          "ci_high": 0.8357
+        },
+        "mod_severe_distress": {
+          "n": 297,
+          "beta": 0.03004,
+          "se_taylor": 0.00798,
+          "t": 3.7649,
+          "df_design": 64,
+          "p_taylor": 0.000365,
+          "ci_low": 0.0141,
+          "ci_high": 0.04599
+        },
+        "func_impairment_any": {
+          "n": 297,
+          "beta": 0.11315,
+          "se_taylor": 0.02413,
+          "t": 4.6888,
+          "df_design": 64,
+          "p_taylor": 1.5e-05,
+          "ci_low": 0.06494,
+          "ci_high": 0.16136
+        }
+      },
+      "Active White-Collar/Service": {
+        "phq9_total": {
+          "n": 533,
+          "beta": 2.02348,
+          "se_taylor": 0.17582,
+          "t": 11.509,
+          "df_design": 64,
+          "p_taylor": 0.0,
+          "ci_low": 1.67224,
+          "ci_high": 2.37472
+        },
+        "crit_d_anhedonia_mood": {
+          "n": 533,
+          "beta": 0.38008,
+          "se_taylor": 0.04678,
+          "t": 8.1257,
+          "df_design": 64,
+          "p_taylor": 0.0,
+          "ci_low": 0.28664,
+          "ci_high": 0.47353
+        },
+        "anhedonia_score": {
+          "n": 534,
+          "beta": 0.17308,
+          "se_taylor": 0.02547,
+          "t": 6.7956,
+          "df_design": 64,
+          "p_taylor": 0.0,
+          "ci_low": 0.1222,
+          "ci_high": 0.22396
+        },
+        "crit_e_arousal_sleep_conc": {
+          "n": 534,
+          "beta": 0.67941,
+          "se_taylor": 0.07764,
+          "t": 8.7502,
+          "df_design": 64,
+          "p_taylor": 0.0,
+          "ci_low": 0.52429,
+          "ci_high": 0.83452
+        },
+        "mod_severe_distress": {
+          "n": 533,
+          "beta": 0.03836,
+          "se_taylor": 0.00884,
+          "t": 4.3367,
+          "df_design": 64,
+          "p_taylor": 5.2e-05,
+          "ci_low": 0.02069,
+          "ci_high": 0.05603
+        },
+        "func_impairment_any": {
+          "n": 533,
+          "beta": 0.11187,
+          "se_taylor": 0.0175,
+          "t": 6.393,
+          "df_design": 64,
+          "p_taylor": 0.0,
+          "ci_low": 0.07691,
+          "ci_high": 0.14683
+        }
+      },
+      "Former/Non-Working Mechanics": {
+        "phq9_total": {
+          "n": 144,
+          "beta": 2.92816,
+          "se_taylor": 0.37175,
+          "t": 7.8767,
+          "df_design": 64,
+          "p_taylor": 0.0,
+          "ci_low": 2.18551,
+          "ci_high": 3.67082
+        },
+        "crit_d_anhedonia_mood": {
+          "n": 144,
+          "beta": 0.6681,
+          "se_taylor": 0.12698,
+          "t": 5.2614,
+          "df_design": 64,
+          "p_taylor": 2e-06,
+          "ci_low": 0.41443,
+          "ci_high": 0.92178
+        },
+        "anhedonia_score": {
+          "n": 144,
+          "beta": 0.37997,
+          "se_taylor": 0.07489,
+          "t": 5.074,
+          "df_design": 64,
+          "p_taylor": 4e-06,
+          "ci_low": 0.23037,
+          "ci_high": 0.52957
+        },
+        "crit_e_arousal_sleep_conc": {
+          "n": 146,
+          "beta": 1.08697,
+          "se_taylor": 0.16271,
+          "t": 6.6805,
+          "df_design": 64,
+          "p_taylor": 0.0,
+          "ci_low": 0.76193,
+          "ci_high": 1.41202
+        },
+        "mod_severe_distress": {
+          "n": 144,
+          "beta": 0.06812,
+          "se_taylor": 0.01921,
+          "t": 3.5469,
+          "df_design": 64,
+          "p_taylor": 0.000735,
+          "ci_low": 0.02975,
+          "ci_high": 0.10649
+        },
+        "func_impairment_any": {
+          "n": 146,
+          "beta": 0.25277,
+          "se_taylor": 0.0578,
+          "t": 4.3729,
+          "df_design": 64,
+          "p_taylor": 4.6e-05,
+          "ci_low": 0.1373,
+          "ci_high": 0.36825
+        }
+      }
+    },
+    "active_vs_former_mechanics_taylor": {
+      "phq9_total": {
+        "n": 202,
+        "df_design": 64,
+        "beta": -1.00131,
+        "se_taylor": 0.55402,
+        "t": -1.8074,
+        "p_taylor": 0.075408,
+        "ci_low": -2.10808,
+        "ci_high": 0.10547
+      },
+      "crit_d_anhedonia_mood": {
+        "n": 202,
+        "df_design": 64,
+        "beta": -0.40685,
+        "se_taylor": 0.15586,
+        "t": -2.6104,
+        "p_taylor": 0.011251,
+        "ci_low": -0.71821,
+        "ci_high": -0.09549
+      },
+      "anhedonia_score": {
+        "n": 202,
+        "df_design": 64,
+        "beta": -0.25211,
+        "se_taylor": 0.08746,
+        "t": -2.8825,
+        "p_taylor": 0.005366,
+        "ci_low": -0.42685,
+        "ci_high": -0.07738
+      },
+      "mod_severe_distress": {
+        "n": 202,
+        "df_design": 64,
+        "beta": -0.05369,
+        "se_taylor": 0.02356,
+        "t": -2.2788,
+        "p_taylor": 0.026024,
+        "ci_low": -0.10076,
+        "ci_high": -0.00662
+      },
+      "func_impairment_any": {
+        "n": 204,
+        "df_design": 64,
+        "beta": -0.15913,
+        "se_taylor": 0.06987,
+        "t": -2.2775,
+        "p_taylor": 0.026104,
+        "ci_low": -0.29871,
+        "ci_high": -0.01955
+      }
+    },
+    "model1_all_veterans_taylor": {
+      "phq9_total": {
+        "n_domain": 2369,
+        "n_strata": 60,
+        "n_psus": 124,
+        "df_design": 64,
+        "terms": {
+          "Intercept": {
+            "beta": 7.2829,
+            "se_taylor": 0.88536,
+            "t": 8.2259,
+            "df_design": 64,
+            "p_taylor": 0.0,
+            "ci_low": 5.51419,
+            "ci_high": 9.05161
+          },
+          "active_mechanic": {
+            "beta": -0.17608,
+            "se_taylor": 0.52288,
+            "t": -0.3367,
+            "df_design": 64,
+            "p_taylor": 0.737415,
+            "ci_low": -1.22066,
+            "ci_high": 0.86851
+          },
+          "former_mechanic": {
+            "beta": -0.11494,
+            "se_taylor": 0.428,
+            "t": -0.2685,
+            "df_design": 64,
+            "p_taylor": 0.789147,
+            "ci_low": -0.96997,
+            "ci_high": 0.7401
+          },
+          "currently_working": {
+            "beta": -1.50792,
+            "se_taylor": 0.33439,
+            "t": -4.5094,
+            "df_design": 64,
+            "p_taylor": 2.8e-05,
+            "ci_low": -2.17595,
+            "ci_high": -0.8399
+          },
+          "age": {
+            "beta": -0.04494,
+            "se_taylor": 0.00901,
+            "t": -4.9873,
+            "df_design": 64,
+            "p_taylor": 5e-06,
+            "ci_low": -0.06294,
+            "ci_high": -0.02694
+          },
+          "male": {
+            "beta": -0.84133,
+            "se_taylor": 0.44204,
+            "t": -1.9033,
+            "df_design": 64,
+            "p_taylor": 0.061504,
+            "ci_low": -1.72441,
+            "ci_high": 0.04175
+          },
+          "pir": {
+            "beta": -0.20179,
+            "se_taylor": 0.0637,
+            "t": -3.168,
+            "df_design": 64,
+            "p_taylor": 0.002353,
+            "ci_low": -0.32904,
+            "ci_high": -0.07454
+          },
+          "career_gross_physical_labor_z": {
+            "beta": 0.01931,
+            "se_taylor": 0.12887,
+            "t": 0.1499,
+            "df_design": 64,
+            "p_taylor": 0.881334,
+            "ci_low": -0.23813,
+            "ci_high": 0.27676
+          }
+        }
+      },
+      "crit_d_anhedonia_mood": {
+        "n_domain": 2377,
+        "n_strata": 60,
+        "n_psus": 124,
+        "df_design": 64,
+        "terms": {
+          "Intercept": {
+            "beta": 1.67192,
+            "se_taylor": 0.23386,
+            "t": 7.1492,
+            "df_design": 64,
+            "p_taylor": 0.0,
+            "ci_low": 1.20473,
+            "ci_high": 2.13912
+          },
+          "active_mechanic": {
+            "beta": -0.18817,
+            "se_taylor": 0.11063,
+            "t": -1.7009,
+            "df_design": 64,
+            "p_taylor": 0.093825,
+            "ci_low": -0.40918,
+            "ci_high": 0.03284
+          },
+          "former_mechanic": {
+            "beta": -0.07453,
+            "se_taylor": 0.13969,
+            "t": -0.5335,
+            "df_design": 64,
+            "p_taylor": 0.595514,
+            "ci_low": -0.3536,
+            "ci_high": 0.20454
+          },
+          "currently_working": {
+            "beta": -0.38786,
+            "se_taylor": 0.09521,
+            "t": -4.0738,
+            "df_design": 64,
+            "p_taylor": 0.00013,
+            "ci_low": -0.57805,
+            "ci_high": -0.19766
+          },
+          "age": {
+            "beta": -0.00879,
+            "se_taylor": 0.00236,
+            "t": -3.7164,
+            "df_design": 64,
+            "p_taylor": 0.000427,
+            "ci_low": -0.01351,
+            "ci_high": -0.00406
+          },
+          "male": {
+            "beta": -0.27082,
+            "se_taylor": 0.1311,
+            "t": -2.0658,
+            "df_design": 64,
+            "p_taylor": 0.042905,
+            "ci_low": -0.53273,
+            "ci_high": -0.00892
+          },
+          "pir": {
+            "beta": -0.05808,
+            "se_taylor": 0.01665,
+            "t": -3.4874,
+            "df_design": 64,
+            "p_taylor": 0.000887,
+            "ci_low": -0.09134,
+            "ci_high": -0.02481
+          },
+          "career_gross_physical_labor_z": {
+            "beta": 0.05373,
+            "se_taylor": 0.03677,
+            "t": 1.4612,
+            "df_design": 64,
+            "p_taylor": 0.14884,
+            "ci_low": -0.01973,
+            "ci_high": 0.12718
+          }
+        }
+      },
+      "crit_e_arousal_sleep_conc": {
+        "n_domain": 2378,
+        "n_strata": 60,
+        "n_psus": 124,
+        "df_design": 64,
+        "terms": {
+          "Intercept": {
+            "beta": 2.48429,
+            "se_taylor": 0.30462,
+            "t": 8.1553,
+            "df_design": 64,
+            "p_taylor": 0.0,
+            "ci_low": 1.87574,
+            "ci_high": 3.09285
+          },
+          "active_mechanic": {
+            "beta": 0.12641,
+            "se_taylor": 0.23747,
+            "t": 0.5323,
+            "df_design": 64,
+            "p_taylor": 0.596337,
+            "ci_low": -0.34798,
+            "ci_high": 0.6008
+          },
+          "former_mechanic": {
+            "beta": 0.03258,
+            "se_taylor": 0.17446,
+            "t": 0.1868,
+            "df_design": 64,
+            "p_taylor": 0.85243,
+            "ci_low": -0.31594,
+            "ci_high": 0.38111
+          },
+          "currently_working": {
+            "beta": -0.57292,
+            "se_taylor": 0.11627,
+            "t": -4.9276,
+            "df_design": 64,
+            "p_taylor": 6e-06,
+            "ci_low": -0.80519,
+            "ci_high": -0.34065
+          },
+          "age": {
+            "beta": -0.01775,
+            "se_taylor": 0.00294,
+            "t": -6.0422,
+            "df_design": 64,
+            "p_taylor": 0.0,
+            "ci_low": -0.02362,
+            "ci_high": -0.01188
+          },
+          "male": {
+            "beta": -0.13632,
+            "se_taylor": 0.16253,
+            "t": -0.8387,
+            "df_design": 64,
+            "p_taylor": 0.404751,
+            "ci_low": -0.46102,
+            "ci_high": 0.18838
+          },
+          "pir": {
+            "beta": -0.05315,
+            "se_taylor": 0.02186,
+            "t": -2.4317,
+            "df_design": 64,
+            "p_taylor": 0.017838,
+            "ci_low": -0.09681,
+            "ci_high": -0.00949
+          },
+          "career_gross_physical_labor_z": {
+            "beta": -0.00533,
+            "se_taylor": 0.048,
+            "t": -0.111,
+            "df_design": 64,
+            "p_taylor": 0.911948,
+            "ci_low": -0.10122,
+            "ci_high": 0.09056
+          }
+        }
+      },
+      "mod_severe_distress": {
+        "n_domain": 2369,
+        "n_strata": 60,
+        "n_psus": 124,
+        "df_design": 64,
+        "terms": {
+          "Intercept": {
+            "beta": 0.28845,
+            "se_taylor": 0.05138,
+            "t": 5.6145,
+            "df_design": 64,
+            "p_taylor": 0.0,
+            "ci_low": 0.18581,
+            "ci_high": 0.39108
+          },
+          "active_mechanic": {
+            "beta": -0.0291,
+            "se_taylor": 0.01584,
+            "t": -1.8377,
+            "df_design": 64,
+            "p_taylor": 0.070751,
+            "ci_low": -0.06074,
+            "ci_high": 0.00253
+          },
+          "former_mechanic": {
+            "beta": -0.02344,
+            "se_taylor": 0.02273,
+            "t": -1.031,
+            "df_design": 64,
+            "p_taylor": 0.306405,
+            "ci_low": -0.06885,
+            "ci_high": 0.02197
+          },
+          "currently_working": {
+            "beta": -0.0727,
+            "se_taylor": 0.01723,
+            "t": -4.2199,
+            "df_design": 64,
+            "p_taylor": 7.9e-05,
+            "ci_low": -0.10711,
+            "ci_high": -0.03828
+          },
+          "age": {
+            "beta": -0.00195,
+            "se_taylor": 0.00049,
+            "t": -3.9761,
+            "df_design": 64,
+            "p_taylor": 0.000181,
+            "ci_low": -0.00293,
+            "ci_high": -0.00097
+          },
+          "male": {
+            "beta": -0.04734,
+            "se_taylor": 0.02794,
+            "t": -1.6947,
+            "df_design": 64,
+            "p_taylor": 0.094995,
+            "ci_low": -0.10315,
+            "ci_high": 0.00847
+          },
+          "pir": {
+            "beta": -0.01061,
+            "se_taylor": 0.00294,
+            "t": -3.6148,
+            "df_design": 64,
+            "p_taylor": 0.000592,
+            "ci_low": -0.01647,
+            "ci_high": -0.00475
+          },
+          "career_gross_physical_labor_z": {
+            "beta": 0.0032,
+            "se_taylor": 0.00728,
+            "t": 0.4396,
+            "df_design": 64,
+            "p_taylor": 0.661675,
+            "ci_low": -0.01134,
+            "ci_high": 0.01774
+          }
+        }
+      },
+      "func_impairment_any": {
+        "n_domain": 2381,
+        "n_strata": 60,
+        "n_psus": 124,
+        "df_design": 64,
+        "terms": {
+          "Intercept": {
+            "beta": 0.50641,
+            "se_taylor": 0.06955,
+            "t": 7.2815,
+            "df_design": 64,
+            "p_taylor": 0.0,
+            "ci_low": 0.36747,
+            "ci_high": 0.64535
+          },
+          "active_mechanic": {
+            "beta": -0.04397,
+            "se_taylor": 0.05234,
+            "t": -0.84,
+            "df_design": 64,
+            "p_taylor": 0.404044,
+            "ci_low": -0.14853,
+            "ci_high": 0.0606
+          },
+          "former_mechanic": {
+            "beta": 0.05131,
+            "se_taylor": 0.0641,
+            "t": 0.8004,
+            "df_design": 64,
+            "p_taylor": 0.426422,
+            "ci_low": -0.07675,
+            "ci_high": 0.17936
+          },
+          "currently_working": {
+            "beta": -0.11497,
+            "se_taylor": 0.02506,
+            "t": -4.5871,
+            "df_design": 64,
+            "p_taylor": 2.1e-05,
+            "ci_low": -0.16505,
+            "ci_high": -0.0649
+          },
+          "age": {
+            "beta": -0.00399,
+            "se_taylor": 0.00078,
+            "t": -5.111,
+            "df_design": 64,
+            "p_taylor": 3e-06,
+            "ci_low": -0.00555,
+            "ci_high": -0.00243
+          },
+          "male": {
+            "beta": -0.01685,
+            "se_taylor": 0.04117,
+            "t": -0.4093,
+            "df_design": 64,
+            "p_taylor": 0.683711,
+            "ci_low": -0.09909,
+            "ci_high": 0.06539
+          },
+          "pir": {
+            "beta": -0.01446,
+            "se_taylor": 0.0057,
+            "t": -2.5383,
+            "df_design": 64,
+            "p_taylor": 0.013585,
+            "ci_low": -0.02585,
+            "ci_high": -0.00308
+          },
+          "career_gross_physical_labor_z": {
+            "beta": 0.00735,
+            "se_taylor": 0.01136,
+            "t": 0.6468,
+            "df_design": 64,
+            "p_taylor": 0.520054,
+            "ci_low": -0.01535,
+            "ci_high": 0.03005
+          }
+        }
+      }
+    }
+  },
+  "va_ptsd_study_clustered_sensitivity": {
+    "military_veteran_incl_mixed": {
+      "arm_n_weighted_tier_means": {
+        "Verbal Trauma-Focused Psychotherapy": {
+          "n_arms_comp": 88,
+          "total_n_comp": 5720,
+          "arm_n_weighted_completion_pct": 59.6,
+          "n_arms_es": 61,
+          "arm_n_weighted_epc_d": 1.223
+        },
+        "Visuospatial / Somatic / Dual-Task": {
+          "n_arms_comp": 25,
+          "total_n_comp": 673,
+          "arm_n_weighted_completion_pct": 82.69,
+          "n_arms_es": 26,
+          "arm_n_weighted_epc_d": 1.116
+        },
+        "Active Embodied / Physical / Skill-Based": {
+          "n_arms_comp": 20,
+          "total_n_comp": 659,
+          "arm_n_weighted_completion_pct": 72.84,
+          "n_arms_es": 20,
+          "arm_n_weighted_epc_d": 1.178
+        }
+      },
+      "completion_cr1_unweighted": {
+        "n_arms": 134,
+        "n_studies_clusters": 109,
+        "df_clusters": 108,
+        "terms": {
+          "Intercept": {
+            "beta": 63.5136,
+            "se_cr1": 2.1468,
+            "t": 29.5856,
+            "df_clusters": 108,
+            "p_cr1": 0.0,
+            "ci_low": 59.2583,
+            "ci_high": 67.7689
+          },
+          "is_visuospatial": {
+            "beta": 23.5656,
+            "se_cr1": 3.4855,
+            "t": 6.761,
+            "df_clusters": 108,
+            "p_cr1": 0.0,
+            "ci_low": 16.6567,
+            "ci_high": 30.4745
+          },
+          "is_embodied": {
+            "beta": 16.8249,
+            "se_cr1": 4.8975,
+            "t": 3.4354,
+            "df_clusters": 108,
+            "p_cr1": 0.000841,
+            "ci_low": 7.1172,
+            "ci_high": 26.5326
+          }
+        }
+      },
+      "completion_cr1_arm_n_weighted": {
+        "n_arms": 133,
+        "n_studies_clusters": 108,
+        "df_clusters": 107,
+        "terms": {
+          "Intercept": {
+            "beta": 59.5964,
+            "se_cr1": 3.0151,
+            "t": 19.7663,
+            "df_clusters": 107,
+            "p_cr1": 0.0,
+            "ci_low": 53.6194,
+            "ci_high": 65.5734
+          },
+          "is_visuospatial": {
+            "beta": 23.0915,
+            "se_cr1": 4.835,
+            "t": 4.7759,
+            "df_clusters": 107,
+            "p_cr1": 6e-06,
+            "ci_low": 13.5066,
+            "ci_high": 32.6763
+          },
+          "is_embodied": {
+            "beta": 13.2408,
+            "se_cr1": 5.8585,
+            "t": 2.2601,
+            "df_clusters": 107,
+            "p_cr1": 0.025841,
+            "ci_low": 1.6269,
+            "ci_high": 24.8546
+          }
+        }
+      },
+      "epc_d_cr1_unweighted": {
+        "n_arms": 108,
+        "n_studies_clusters": 101,
+        "df_clusters": 100,
+        "terms": {
+          "Intercept": {
+            "beta": 1.3491,
+            "se_cr1": 0.1663,
+            "t": 8.1119,
+            "df_clusters": 100,
+            "p_cr1": 0.0,
+            "ci_low": 1.0191,
+            "ci_high": 1.679
+          },
+          "is_visuospatial": {
+            "beta": -0.2536,
+            "se_cr1": 0.2591,
+            "t": -0.9789,
+            "df_clusters": 100,
+            "p_cr1": 0.329998,
+            "ci_low": -0.7677,
+            "ci_high": 0.2604
+          },
+          "is_embodied": {
+            "beta": -0.2138,
+            "se_cr1": 0.2109,
+            "t": -1.0135,
+            "df_clusters": 100,
+            "p_cr1": 0.313248,
+            "ci_low": -0.6323,
+            "ci_high": 0.2047
+          }
+        }
+      },
+      "epc_d_cr1_arm_n_weighted": {
+        "n_arms": 107,
+        "n_studies_clusters": 100,
+        "df_clusters": 99,
+        "terms": {
+          "Intercept": {
+            "beta": 1.2229,
+            "se_cr1": 0.1705,
+            "t": 7.1713,
+            "df_clusters": 99,
+            "p_cr1": 0.0,
+            "ci_low": 0.8845,
+            "ci_high": 1.5613
+          },
+          "is_visuospatial": {
+            "beta": -0.1069,
+            "se_cr1": 0.2483,
+            "t": -0.4306,
+            "df_clusters": 99,
+            "p_cr1": 0.667674,
+            "ci_low": -0.5995,
+            "ci_high": 0.3857
+          },
+          "is_embodied": {
+            "beta": -0.0444,
+            "se_cr1": 0.2199,
+            "t": -0.2019,
+            "df_clusters": 99,
+            "p_cr1": 0.840391,
+            "ci_low": -0.4808,
+            "ci_high": 0.392
+          }
+        }
+      }
+    },
+    "veteran_military_only": {
+      "arm_n_weighted_tier_means": {
+        "Verbal Trauma-Focused Psychotherapy": {
+          "n_arms_comp": 57,
+          "total_n_comp": 3557,
+          "arm_n_weighted_completion_pct": 59.22,
+          "n_arms_es": 41,
+          "arm_n_weighted_epc_d": 1.424
+        },
+        "Visuospatial / Somatic / Dual-Task": {
+          "n_arms_comp": 13,
+          "total_n_comp": 342,
+          "arm_n_weighted_completion_pct": 83.69,
+          "n_arms_es": 17,
+          "arm_n_weighted_epc_d": 1.22
+        },
+        "Active Embodied / Physical / Skill-Based": {
+          "n_arms_comp": 15,
+          "total_n_comp": 446,
+          "arm_n_weighted_completion_pct": 80.72,
+          "n_arms_es": 15,
+          "arm_n_weighted_epc_d": 1.256
+        }
+      },
+      "completion_cr1_unweighted": {
+        "n_arms": 86,
+        "n_studies_clusters": 70,
+        "df_clusters": 69,
+        "terms": {
+          "Intercept": {
+            "beta": 64.0267,
+            "se_cr1": 2.735,
+            "t": 23.4098,
+            "df_clusters": 69,
+            "p_cr1": 0.0,
+            "ci_low": 58.5704,
+            "ci_high": 69.4829
+          },
+          "is_visuospatial": {
+            "beta": 22.6598,
+            "se_cr1": 4.902,
+            "t": 4.6226,
+            "df_clusters": 69,
+            "p_cr1": 1.7e-05,
+            "ci_low": 12.8806,
+            "ci_high": 32.4389
+          },
+          "is_embodied": {
+            "beta": 21.2853,
+            "se_cr1": 4.2363,
+            "t": 5.0245,
+            "df_clusters": 69,
+            "p_cr1": 4e-06,
+            "ci_low": 12.8341,
+            "ci_high": 29.7366
+          }
+        }
+      },
+      "completion_cr1_arm_n_weighted": {
+        "n_arms": 85,
+        "n_studies_clusters": 69,
+        "df_clusters": 68,
+        "terms": {
+          "Intercept": {
+            "beta": 59.2237,
+            "se_cr1": 3.5778,
+            "t": 16.5531,
+            "df_clusters": 68,
+            "p_cr1": 0.0,
+            "ci_low": 52.0843,
+            "ci_high": 66.3631
+          },
+          "is_visuospatial": {
+            "beta": 24.4649,
+            "se_cr1": 6.8913,
+            "t": 3.5501,
+            "df_clusters": 68,
+            "p_cr1": 0.000704,
+            "ci_low": 10.7136,
+            "ci_high": 38.2162
+          },
+          "is_embodied": {
+            "beta": 21.4953,
+            "se_cr1": 4.8351,
+            "t": 4.4457,
+            "df_clusters": 68,
+            "p_cr1": 3.3e-05,
+            "ci_low": 11.8471,
+            "ci_high": 31.1435
+          }
+        }
+      },
+      "epc_d_cr1_unweighted": {
+        "n_arms": 74,
+        "n_studies_clusters": 69,
+        "df_clusters": 68,
+        "terms": {
+          "Intercept": {
+            "beta": 1.491,
+            "se_cr1": 0.2412,
+            "t": 6.1824,
+            "df_clusters": 68,
+            "p_cr1": 0.0,
+            "ci_low": 1.0098,
+            "ci_high": 1.9723
+          },
+          "is_visuospatial": {
+            "beta": -0.4226,
+            "se_cr1": 0.3503,
+            "t": -1.2063,
+            "df_clusters": 68,
+            "p_cr1": 0.231869,
+            "ci_low": -1.1215,
+            "ci_high": 0.2764
+          },
+          "is_embodied": {
+            "beta": -0.2946,
+            "se_cr1": 0.2864,
+            "t": -1.0283,
+            "df_clusters": 68,
+            "p_cr1": 0.307444,
+            "ci_low": -0.8662,
+            "ci_high": 0.277
+          }
+        }
+      },
+      "epc_d_cr1_arm_n_weighted": {
+        "n_arms": 73,
+        "n_studies_clusters": 68,
+        "df_clusters": 67,
+        "terms": {
+          "Intercept": {
+            "beta": 1.4237,
+            "se_cr1": 0.2793,
+            "t": 5.0969,
+            "df_clusters": 67,
+            "p_cr1": 3e-06,
+            "ci_low": 0.8661,
+            "ci_high": 1.9812
+          },
+          "is_visuospatial": {
+            "beta": -0.2035,
+            "se_cr1": 0.3934,
+            "t": -0.5172,
+            "df_clusters": 67,
+            "p_cr1": 0.606687,
+            "ci_low": -0.9888,
+            "ci_high": 0.5818
+          },
+          "is_embodied": {
+            "beta": -0.1672,
+            "se_cr1": 0.3378,
+            "t": -0.495,
+            "df_clusters": 67,
+            "p_cr1": 0.622222,
+            "ci_low": -0.8415,
+            "ci_high": 0.5071
+          }
+        }
+      }
+    }
+  }
+}

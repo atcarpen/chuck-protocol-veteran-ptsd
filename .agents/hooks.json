@@ -1,0 +1,39 @@
+{
+  "guard-and-lint": {
+    "PreToolUse": [
+      {
+        "matcher": "write_file|edit_file",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "python ../scripts/hooks/guard_and_lint.py",
+            "timeout": 5
+          }
+        ]
+      }
+    ]
+  },
+  "incremental-rag-sync": {
+    "PostToolUse": [
+      {
+        "matcher": "write_file|edit_file",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "python ../scripts/hooks/incremental_rag_sync.py",
+            "timeout": 20
+          }
+        ]
+      }
+    ]
+  },
+  "zero-token-session-journal": {
+    "Stop": [
+      {
+        "type": "command",
+        "command": "python ../scripts/hooks/append_session_journal.py",
+        "timeout": 5
+      }
+    ]
+  }
+}

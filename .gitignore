@@ -1,0 +1,27 @@
+# Local ephemeral runtime state & RAG vault (zero-API-cost local models/indexes)
+local/
+reference/.index/
+*.sqlite
+*.sqlite-wal
+*.sqlite-shm
+*.db
+*.db-wal
+*.db-shm
+
+# Python virtual environments & bytecode
+.venv/
+tools/local_rag_mcp/.venv/
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+
+# Raw temporary browser DOM dumps
+workbench_exports/runs/**/raw_dom.tmp
+*.tmp
+
+# Raw federal datasets (auto-downloaded deterministically by scripts/build_chuck_honor_study.py)
+data/raw/
+
+# Generated Zenodo upload zip archive (rebuilt by scripts/build_publication_prep_kit.py)
+manuscript/Zenodo_Chuck_Protocol_Replication_Bundle.zip
