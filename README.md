@@ -23,7 +23,7 @@ Across three publicly available U.S. federal and clinical datasets analyzed repr
 
 ## Key Repository Files
 
-- **Preprint Manuscript (Print-Ready PDF, 13 pages, `215`-word abstract, 3 inline 300-DPI figures):** [manuscript/The_Chuck_Protocol_Manuscript.pdf](manuscript/The_Chuck_Protocol_Manuscript.pdf) (synced identically with [manuscript/PsyArXiv_Preprint_Master.pdf](manuscript/PsyArXiv_Preprint_Master.pdf))
+- **Preprint Manuscript (Print-Ready PDF, 13 pages, `215`-word abstract, 3 inline 300-DPI figures):** [manuscript/The_Chuck_Protocol_Manuscript.pdf](manuscript/The_Chuck_Protocol_Manuscript.pdf) (permanently archived at Zenodo DOI: https://doi.org/10.5281/zenodo.25578259)
 - **Manuscript Sources:** [manuscript/The_Chuck_Protocol_Manuscript.md](manuscript/The_Chuck_Protocol_Manuscript.md) · [manuscript/The_Chuck_Protocol_Manuscript.docx](manuscript/The_Chuck_Protocol_Manuscript.docx) · [manuscript/references_verified.bib](manuscript/references_verified.bib) (`27/27` CrossRef HTTP-200 verified APA 7th references)
 - **Pre-Registered Pilot RCT Evaluation Contract (`ADR-001`):** [memory/decisions/ADR-001_chuck_protocol_evaluation_contract.md](memory/decisions/ADR-001_chuck_protocol_evaluation_contract.md)
 - **Processed Analytic & Sensitivity Datasets:** [data/processed/](data/processed/) (`6` processed CSV tables + `results_summary.json` + [sensitivity_checks_summary.json](data/processed/sensitivity_checks_summary.json); raw federal files auto-download via the pipeline script)

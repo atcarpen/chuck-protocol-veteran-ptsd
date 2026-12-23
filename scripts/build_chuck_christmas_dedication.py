@@ -555,7 +555,7 @@ def build_html(m: dict, qr_uri: str) -> str:
       <p>Thank you for your service, your craftsmanship, and your friendship, Chuck. You&rsquo;ve made a lasting mark on how I think about solving hard problems and showing up for people&mdash;and now your example is permanently archived in published veteran research for others to build on.</p>
       <div class="sig-name">Merry Christmas, with respect and gratitude &mdash; Aaron Carpenter</div>
       <div class="links">
-        <strong>Official Published Archive (Permanent DOI):</strong> https://doi.org/10.5281/zenodo.25578259 &nbsp;&bull;&nbsp; <strong>PsyArXiv:</strong> Submitted Dec 2026<br/>
+        <strong>Official Published Archive (Permanent DOI):</strong> https://doi.org/10.5281/zenodo.25578259 &nbsp;&bull;&nbsp; <strong>ORCID:</strong> 0009-0006-0733-6414<br/>
         <strong>Open Files, Charts &amp; Code:</strong> https://github.com/atcarpen/chuck-protocol-veteran-ptsd &nbsp;&bull;&nbsp; <strong>OSF:</strong> osf.io/skerx
       </div>
     </div>

@@ -8,13 +8,9 @@ against CrossRef API (cached check option), embeds 300-DPI PNG figures with
 APA 7th captions, enforces an abstract strictly < 250 words, and builds:
 
   1. manuscript/The_Chuck_Protocol_Manuscript.md          (Master Markdown)
-  2. manuscript/PsyArXiv_Preprint_Master.docx             (Unblinded Preprint DOCX w/ 3 figures)
-  3. manuscript/The_Chuck_Protocol_Manuscript.docx        (Synced alias of Preprint Master)
-  4. manuscript/PsyArXiv_Preprint_Master.pdf              (Print-CSS PDF via headless Edge)
-  5. manuscript/JVS_Title_Page.docx                       (Standalone JVS Title & Dedication Page)
-  6. manuscript/JVS_Blinded_Manuscript.docx               (Double-blind JVS DOCX w/ scrubbed metadata)
-  7. manuscript/references_verified.bib                   (27 CrossRef-200 verified BibTeX entries)
-  8. manuscript/PsyArXiv_and_JVS_Submission_Checklist.md  (Exact upload mapping)
+  2. manuscript/The_Chuck_Protocol_Manuscript.docx        (Unblinded Manuscript DOCX w/ 3 figures)
+  3. manuscript/The_Chuck_Protocol_Manuscript.pdf         (Print-CSS PDF via headless Edge)
+  4. manuscript/references_verified.bib                   (27 CrossRef-200 verified BibTeX entries)
 """
 from __future__ import annotations
 
@@ -557,7 +553,7 @@ def build_manuscript_sections(res: dict, sens: dict, onet_df: pd.DataFrame, va_s
         )
         protocol_name = "The Chuck Protocol"
         ai_author_str = "the human author"
-        repo_str = "[Blinded Open-Science Repository URL — OSF / PsyArXiv / Zenodo DOI to be unmasked upon acceptance]"
+        repo_str = "[Blinded Open-Science Repository URL — Zenodo DOI & GitHub Repository to be unmasked upon acceptance]"
     else:
         header_block = (
             "# Skilled Mechanical and Kinesthetic Engagement as a High-Retention Behavioral Bridge for U.S. Veterans "
@@ -1011,7 +1007,7 @@ def build_jvs_title_page(meta: dict) -> Path:
 
 
 # ---------------------------------------------------------------------------
-# Headless Edge Print-CSS Academic PDF Builder (PsyArXiv_Preprint_Master.pdf)
+# Headless Edge Print-CSS Academic PDF Builder (The_Chuck_Protocol_Manuscript.pdf)
 # ---------------------------------------------------------------------------
 def build_preprint_pdf(md_with_tags: str) -> Path:
     def inline_html(s: str) -> str:
@@ -1113,7 +1109,7 @@ def build_preprint_pdf(md_with_tags: str) -> Path:
 <html lang="en">
 <head>
 <meta charset="UTF-8">
-<title>The Chuck Protocol — PsyArXiv Preprint Master</title>
+<title>The Chuck Protocol — Empirical Priors &amp; Pilot RCT Blueprint</title>
 <style>
   @page {{ size: letter; margin: 0.78in 0.85in; }}
   body {{ font-family: Georgia, "Times New Roman", serif; font-size: 10.2pt; line-height: 1.42; color: #202124; margin: 0; }}
@@ -1148,7 +1144,7 @@ def build_preprint_pdf(md_with_tags: str) -> Path:
     tmp_html.parent.mkdir(parents=True, exist_ok=True)
     tmp_html.write_text(html_doc, encoding="utf-8")
 
-    out_pdf = MS_DIR / "PsyArXiv_Preprint_Master.pdf"
+    out_pdf = MS_DIR / "The_Chuck_Protocol_Manuscript.pdf"
     cmd = [
         str(EDGE_EXE),
         "--headless",
@@ -1162,45 +1158,6 @@ def build_preprint_pdf(md_with_tags: str) -> Path:
     return out_pdf
 
 
-def write_submission_checklist(meta: dict) -> Path:
-    checklist = f"""# Desk-Ready Zero-Cost (`$0`) Submission Checklist — PsyArXiv & *Journal of Veterans Studies*
-
-> **Verified Desk-Readiness:** Abstract = **`{meta['abstract_words']}` words** (`<= 250`-word *JVS* cap) · **3 embedded 300-DPI figures** with APA 7th captions · **27/27 CrossRef HTTP-200 verified APA 7th references** · Exact NCHS Taylor-linearized (`60` strata, `124` PSUs) & VA `ptsdpubs_id` study-clustered / enrollment-weighted sensitivity analyses included · **Strict double-blind *JVS* pair scrubbed of all author/metadata identifiers.**
-
----
-
-## Exact File-to-Portal Upload Map
-
-| Upload Destination | File in `manuscript/` | Notes |
-| :--- | :--- | :--- |
-| **PsyArXiv Preprint Upload (`$0` DOI)** | `PsyArXiv_Preprint_Master.pdf` *(or `.docx`)* | Unblinded, dedicated to Chuck Loukinas, all 3 300-DPI figures embedded |
-| ***Journal of Veterans Studies* — Main Manuscript (`$0` Diamond OA)** | `JVS_Blinded_Manuscript.docx` | Double-blind reviewed copy; 0 author/location/surname strings & scrubbed XML metadata |
-| ***Journal of Veterans Studies* — Separate Title Page** | `JVS_Title_Page.docx` | Author info, ORCID slot, Chuck Loukinas dedication, word counts, AI & IRB disclosures |
-| **Standalone High-DPI Figures (if portal requests separate uploads)** | `figures/fig1..fig3_300dpi.png` | 300 DPI (`~3917 × 2334` px) |
-| **BibTeX Reference Library** | `references_verified.bib` | 27/27 CrossRef HTTP-200 verified primary references |
-
----
-
-## Step 1: Reserve a Free Zenodo DOI for Data & Code (`$0`)
-1. Register a free ORCID iD (https://orcid.org) and sign in at https://zenodo.org.
-2. Upload `scripts/build_chuck_honor_study.py`, `scripts/run_publication_sensitivity_checks.py`, `scripts/build_verified_manuscript.py`, all 6 CSVs + JSON summaries in `data/processed/`, `figures/*.svg` & `*_300dpi.png`, and `workbench_exports/runs/RUN-20261222-02/audit_report.json`.
-3. Click **Reserve DOI**, paste that DOI into the `[INSERT RESERVED ZENODO / OSF DOI]` line of `PsyArXiv_Preprint_Master.docx` & `JVS_Title_Page.docx`, and publish under **CC-BY 4.0 / MIT**.
-
-## Step 2: Post the Preprint on PsyArXiv (`$0` Permanent DOI + Google Scholar)
-1. Sign in at https://psyarxiv.com (OSF account) → **Add a Preprint**.
-2. Upload **`manuscript/PsyArXiv_Preprint_Master.pdf`**.
-3. Discipline tags: `Clinical Psychology`, `Health Psychology`, `Military and Veterans Studies`, `Occupational Health`. License: `CC-BY 4.0`.
-
-## Step 3: Submit to *Journal of Veterans Studies* (`$0` Submission Fee, `$0` APC)
-1. Portal: https://journal-veterans-studies.org (Virginia Tech University Libraries, DOAJ-indexed Diamond Open Access).
-2. Upload **`manuscript/JVS_Blinded_Manuscript.docx`** as the *Article Text* and **`manuscript/JVS_Title_Page.docx`** as the *Title Page* (unblinded).
-3. Paste the `{meta['abstract_words']}`-word Abstract directly into the submission metadata box (passes the 250-word limit cleanly).
-"""
-    out = MS_DIR / "PsyArXiv_and_JVS_Submission_Checklist.md"
-    out.write_text(checklist, encoding="utf-8")
-    return out
-
-
 def main():
     res = json.loads((PROC / "results_summary.json").read_text(encoding="utf-8"))
     sens = json.loads((PROC / "sensitivity_checks_summary.json").read_text(encoding="utf-8"))
@@ -1210,20 +1167,18 @@ def main():
     bib_path = write_bibtex(VERIFIED_REFS)
     print(f"[OK] Wrote {bib_path} ({len(VERIFIED_REFS)} verified references)")
 
-    # 1. Preprint Master (Unblinded)
+    # 1. Canonical Open-Science Manuscript (Unblinded)
     preprint_tagged, meta = build_manuscript_sections(res, sens, onet_df, va_sum, VERIFIED_REFS, blinded=False)
     preprint_md = expand_md_figures(preprint_tagged)
     (MS_DIR / "The_Chuck_Protocol_Manuscript.md").write_text(preprint_md, encoding="utf-8")
     print(f"[OK] Wrote The_Chuck_Protocol_Manuscript.md (abstract={meta['abstract_words']} words, total={meta['total_words']} words)")
 
-    preprint_docx = MS_DIR / "PsyArXiv_Preprint_Master.docx"
+    preprint_docx = MS_DIR / "The_Chuck_Protocol_Manuscript.docx"
     write_docx_from_md(preprint_tagged, preprint_docx, "The Chuck Protocol — Dedicated to Chuck Loukinas", scrub_metadata=False)
-    shutil.copy2(preprint_docx, MS_DIR / "The_Chuck_Protocol_Manuscript.docx")
-    print(f"[OK] Wrote PsyArXiv_Preprint_Master.docx & synced The_Chuck_Protocol_Manuscript.docx ({preprint_docx.stat().st_size:,} bytes)")
+    print(f"[OK] Wrote The_Chuck_Protocol_Manuscript.docx ({preprint_docx.stat().st_size:,} bytes)")
 
     preprint_pdf = build_preprint_pdf(preprint_tagged)
-    shutil.copy2(preprint_pdf, MS_DIR / "The_Chuck_Protocol_Manuscript.pdf")
-    print(f"[OK] Wrote PsyArXiv_Preprint_Master.pdf & synced The_Chuck_Protocol_Manuscript.pdf ({preprint_pdf.stat().st_size:,} bytes)")
+    print(f"[OK] Wrote The_Chuck_Protocol_Manuscript.pdf ({preprint_pdf.stat().st_size:,} bytes)")
 
 
 if __name__ == "__main__":
