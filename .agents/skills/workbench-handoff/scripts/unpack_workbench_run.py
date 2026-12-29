@@ -70,13 +70,26 @@ def _validate_structure(run_dir: Path, schema: dict[str, Any]) -> tuple[list[str
         try:
             audit_data = json.loads(audit_file.read_text(encoding="utf-8"))
             counts: dict[str, int] = {}
+            settling_present = 0
             valid_tiers = set(schema.get("definitions", {}).get("verdict_tier", {}).get("enum", []))
-            for item in audit_data.get("verdicts") or []:
+            verdicts_list = audit_data.get("verdicts") or []
+            for item in verdicts_list:
+                cid = item.get("claim_id", "UNKNOWN")
                 v = str(item.get("verdict", ""))
                 if valid_tiers and v not in valid_tiers:
-                    errors.append(f"Invalid audit verdict '{v}' for claim {item.get('claim_id')}")
+                    errors.append(f"Invalid audit verdict '{v}' for claim {cid}")
+                sp = str(item.get("settling_passage") or "").strip()
+                sl = str(item.get("source_locus") or "").strip()
+                if not sp:
+                    errors.append(f"Audit verdict for {cid} missing non-empty 'settling_passage'")
+                if not sl:
+                    errors.append(f"Audit verdict for {cid} missing non-empty 'source_locus'")
+                if sp and sl:
+                    settling_present += 1
                 counts[v] = counts.get(v, 0) + 1
             summary["audit_verdicts"] = counts
+            summary["settling_passages_present"] = settling_present
+            summary["total_verdicts"] = len(verdicts_list)
         except Exception as exc:
             errors.append(f"Invalid audit_report.json: {exc}")
 

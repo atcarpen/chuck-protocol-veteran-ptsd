@@ -45,7 +45,14 @@ AUDIT_SCHEMA = {
             "type": "array",
             "items": {
                 "type": "object",
-                "required": ["claim_id", "verdict", "rationale", "independent_primary_sources"],
+                "required": [
+                    "claim_id",
+                    "verdict",
+                    "rationale",
+                    "settling_passage",
+                    "source_locus",
+                    "independent_primary_sources",
+                ],
                 "properties": {
                     "claim_id": {"type": "string"},
                     "verdict": {
@@ -53,6 +60,25 @@ AUDIT_SCHEMA = {
                         "enum": ["verified", "unverified_identifier", "unsupported_leap", "fabricated_or_refuted"],
                     },
                     "rationale": {"type": "string"},
+                    "settling_passage": {"type": "string"},
+                    "source_locus": {"type": "string"},
+                    "absence_search_proof": {
+                        "type": ["object", "null"],
+                        "properties": {
+                            "source_id": {"type": "string"},
+                            "corpus_scope": {
+                                "type": "string",
+                                "enum": [
+                                    "pmc_oa_fulltext",
+                                    "pubmed_abstract",
+                                    "crossref_openalex_abstract",
+                                    "local_artifact",
+                                ],
+                            },
+                            "text_char_length": {"type": "integer"},
+                            "term_hit_counts": {"type": "object"},
+                        },
+                    },
                     "independent_primary_sources": {"type": "integer"},
                 },
             },
@@ -76,7 +102,8 @@ INSTRUCTIONS:
 1. Query local Hybrid RAG (`uv run --project tools/local_rag_mcp python tools/local_rag_mcp/cli.py search "<query>"` and `negatives "<query>"`) and DuckDB SQL (`sql "<SELECT ...>"`) to check for contradictions with local federal/VA datasets or negative_results.
 2. Verify cited DOIs/PMIDs/NCT IDs using available bibliographic tools or search_web. Label valid resolving preprints with CrossRef 404 as `unverified_identifier`.
 3. Check co-citation independence: flag `co_citation_flag: true` and grade `unsupported_leap` if a quantitative threshold relies on <2 independent primary empirical tables or misattributes population/species context.
-4. Do NOT edit `AGENTS.md`, `memory/`, or raw files. Return your structured JSON verdict via `finish`.
+4. For EVERY claim verdict, record an exact verbatim `settling_passage` (never paraphrased) copied directly from the retrieved primary full text, table row, official abstract, or local deterministic output, plus its exact `source_locus` (identifier + section/table/key). Whenever a claim fails by omission or scope leap, populate `absence_search_proof` with deterministic `source_id`, `corpus_scope`, `text_char_length`, and `term_hit_counts`.
+5. Do NOT edit `AGENTS.md`, `memory/`, or raw files. Return your structured JSON verdict via `finish`.
 """
 
 

@@ -23,3 +23,9 @@ Classify every `claim_id` in `provenance_ledger.json` into exactly one verdict:
 2. `unverified_identifier`: Publisher/preprint page resolves legitimately, but DOI returns HTTP 404 on CrossRef (e.g., DataCite or brand-new preprint). Permitted only with explicit `[Unverified Preprint]` tag.
 3. `unsupported_leap`: Cited paper is real, but its text does not substantiate the specific claim, population, or mechanism attached to it (including habitual co-citations). Quarantine from synthesis.
 4. `fabricated_or_refuted`: Non-existent citation or contradicted by primary full text / local empirical stdout. Append immediately to `@memory/negative_results.md` and `@memory/negative_results/`.
+
+### Zero-Trust Verbatim Settling Evidence Requirement
+A resolving DOI only proves a paper exists, not that it entails the claim, and an auditor summary still asks readers to trust the auditor. Every verdict in `audit_report.json` (and companion `AUDIT_VERDICTS_*.md` ledger) MUST pair `rationale` with:
+- **`settling_passage`:** Exact character-for-character verbatim quote from the retrieved primary paper (full text, table row, or official abstract) or deterministic local output—never an auditor paraphrase. For unpinned citations with no retrievable text, quote the verbatim unresolvable citation string from `provenance_ledger.json`.
+- **`source_locus`:** Persistent identifier (DOI / PMID / PMCID / local file path) plus structural section heading, table label, or JSON key path where `settling_passage` appears.
+- **`absence_search_proof`:** Whenever a claim fails by omission or scope leap (`unsupported_leap` or `fabricated_or_refuted`), attach deterministic `source_id`, `corpus_scope`, `text_char_length`, and `term_hit_counts` computed over the retrieved primary text so any third party can reproduce the negative check without trusting the auditor.

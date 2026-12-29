@@ -28,7 +28,7 @@ Across three publicly available U.S. federal and clinical datasets analyzed repr
 - **Pre-Registered Pilot RCT Evaluation Contract (`ADR-001`):** [memory/decisions/ADR-001_chuck_protocol_evaluation_contract.md](memory/decisions/ADR-001_chuck_protocol_evaluation_contract.md)
 - **Processed Analytic & Sensitivity Datasets:** [data/processed/](data/processed/) (`6` processed CSV tables + `results_summary.json` + [sensitivity_checks_summary.json](data/processed/sensitivity_checks_summary.json); raw federal files auto-download via the pipeline script)
 - **Vector & 300-DPI Figures:** [figures/](figures/) (`SVG` & `*_300dpi.png`) · [manuscript/figures_png/](manuscript/figures_png/) (`PNG`)
-- **Independent Two-Stage Provenance Audits:** [workbench_exports/runs/RUN-20261222-01/audit_report.json](workbench_exports/runs/RUN-20261222-01/audit_report.json) · [workbench_exports/runs/RUN-20261222-02/audit_report.json](workbench_exports/runs/RUN-20261222-02/audit_report.json)
+- **Independent Two-Stage Provenance Audits (Zero-Trust Verbatim Settling Passages):** [workbench_exports/runs/RUN-20261222-02/AUDIT_VERDICTS_30_CLAIMS.md](workbench_exports/runs/RUN-20261222-02/AUDIT_VERDICTS_30_CLAIMS.md) (human-readable ledger of all `13` failed + `17` verified claims with verbatim primary-source passages & absence proofs) · [workbench_exports/runs/RUN-20261222-02/audit_report.json](workbench_exports/runs/RUN-20261222-02/audit_report.json) · [workbench_exports/runs/RUN-20261222-01/audit_report.json](workbench_exports/runs/RUN-20261222-01/audit_report.json)
 - **Interactive Browser Data Explorer:** [Chuck_Honor_Interactive_Data_Explorer.html](Chuck_Honor_Interactive_Data_Explorer.html)
 
 ---

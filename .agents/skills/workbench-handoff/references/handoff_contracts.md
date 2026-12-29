@@ -22,4 +22,5 @@
 - `provenance_ledger.json`: Maps each `claim_id` to `hypothesis_id`, `claim_text`, `source_citation` (DOI/PMID/URL), and verbatim `highlighted_span`.
 - `literature_matrix.csv`: Tabular extraction queried exclusively via DuckDB SQL (`query_tabular_sql`).
 - `era_candidates/`: Quarantined Python code variations evaluated via `era-sandbox-runner` (`Workspace: branch`).
-- `audit_report.json`: Written exclusively by `provenance-auditor` or `scripts/workflows/audit_tournament.py` using verdicts `verified`, `unverified_identifier`, `unsupported_leap`, or `fabricated_or_refuted`.
+- `audit_report.json`: Written exclusively by `provenance-auditor` or `scripts/workflows/audit_tournament.py` using verdicts `verified`, `unverified_identifier`, `unsupported_leap`, or `fabricated_or_refuted`, with required verbatim primary-source `settling_passage`, `source_locus`, and optional deterministic `absence_search_proof` beside every verdict.
+- `AUDIT_VERDICTS_*.md`: Companion human-readable zero-trust audit ledger placing quarantined/failed claims first, followed by verified claims with blockquoted verbatim `settling_passage`, `source_locus`, and reproducible term-count proofs.

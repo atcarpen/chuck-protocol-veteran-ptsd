@@ -25,3 +25,6 @@ data/raw/
 
 # Generated Zenodo upload zip archive (rebuilt by scripts/build_publication_prep_kit.py)
 manuscript/Zenodo_Chuck_Protocol_Replication_Bundle.zip
+
+# Local scientific-literature skill license notice markers
+.licenses/
