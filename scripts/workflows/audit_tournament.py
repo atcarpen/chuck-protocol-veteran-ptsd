@@ -51,32 +51,34 @@ AUDIT_SCHEMA = {
                     "rationale",
                     "settling_passage",
                     "source_locus",
+                    "search_record",
                     "independent_primary_sources",
                 ],
                 "properties": {
                     "claim_id": {"type": "string"},
                     "verdict": {
                         "type": "string",
-                        "enum": ["verified", "unverified_identifier", "unsupported_leap", "fabricated_or_refuted"],
+                        "enum": [
+                            "verified",
+                            "contradicted",
+                            "not_found",
+                            "unsupported_leap",
+                            "unverified_identifier",
+                            "fabricated_citation",
+                        ],
                     },
                     "rationale": {"type": "string"},
-                    "settling_passage": {"type": "string"},
+                    "settling_passage": {"type": ["string", "null"]},
                     "source_locus": {"type": "string"},
-                    "absence_search_proof": {
+                    "search_record": {
                         "type": ["object", "null"],
                         "properties": {
                             "source_id": {"type": "string"},
-                            "corpus_scope": {
-                                "type": "string",
-                                "enum": [
-                                    "pmc_oa_fulltext",
-                                    "pubmed_abstract",
-                                    "crossref_openalex_abstract",
-                                    "local_artifact",
-                                ],
-                            },
-                            "text_char_length": {"type": "integer"},
-                            "term_hit_counts": {"type": "object"},
+                            "fulltext_version": {"type": "string"},
+                            "sections_checked": {"type": "array", "items": {"type": "string"}},
+                            "terms_checked": {"type": "object"},
+                            "closest_passage": {"type": "string"},
+                            "closest_passage_locus": {"type": "string"},
                         },
                     },
                     "independent_primary_sources": {"type": "integer"},
@@ -100,9 +102,9 @@ LINKED INLINE CLAIMS TO VERIFY:
 
 INSTRUCTIONS:
 1. Query local Hybrid RAG (`uv run --project tools/local_rag_mcp python tools/local_rag_mcp/cli.py search "<query>"` and `negatives "<query>"`) and DuckDB SQL (`sql "<SELECT ...>"`) to check for contradictions with local federal/VA datasets or negative_results.
-2. Verify cited DOIs/PMIDs/NCT IDs using available bibliographic tools or search_web. Label valid resolving preprints with CrossRef 404 as `unverified_identifier`.
-3. Check co-citation independence: flag `co_citation_flag: true` and grade `unsupported_leap` if a quantitative threshold relies on <2 independent primary empirical tables or misattributes population/species context.
-4. For EVERY claim verdict, record an exact verbatim `settling_passage` (never paraphrased) copied directly from the retrieved primary full text, table row, official abstract, or local deterministic output, plus its exact `source_locus` (identifier + section/table/key). Whenever a claim fails by omission or scope leap, populate `absence_search_proof` with deterministic `source_id`, `corpus_scope`, `text_char_length`, and `term_hit_counts`.
+2. Verify cited DOIs/PMIDs/NCT IDs using available bibliographic tools or search_web. Classify unpinned or CrossRef-404 identifiers as `unverified_identifier` and non-existent papers as `fabricated_citation`.
+3. Keep `contradicted` (cited text directly refutes the claim) separate from `not_found` (cited paper never makes or tests the point) and `unsupported_leap` (adjacent finding extrapolated across species/population/design).
+4. Enforce the Zero-Trust Evidence Split: for `verified`, `contradicted`, and `unsupported_leap`, provide an exact verbatim `settling_passage` (never paraphrased) + `source_locus`. For `not_found`, `unverified_identifier`, and `fabricated_citation`, set `settling_passage: null` and provide a full `search_record` (`source_id`, `fulltext_version`, `sections_checked`, `terms_checked`, `closest_passage`, `closest_passage_locus`).
 5. Do NOT edit `AGENTS.md`, `memory/`, or raw files. Return your structured JSON verdict via `finish`.
 """
 
@@ -122,7 +124,14 @@ audit_results = await parallel(
 
 phase("Aggregate & Persist audit_report.json")
 flat_verdicts = []
-tier_counts = {"verified": 0, "unverified_identifier": 0, "unsupported_leap": 0, "fabricated_or_refuted": 0}
+tier_counts = {
+    "verified": 0,
+    "contradicted": 0,
+    "not_found": 0,
+    "unsupported_leap": 0,
+    "unverified_identifier": 0,
+    "fabricated_citation": 0,
+}
 for res in audit_results:
     for cv in res.get("claim_verdicts") or []:
         v = cv.get("verdict", "unsupported_leap")

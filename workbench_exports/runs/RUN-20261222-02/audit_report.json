@@ -4,9 +4,11 @@
   "hypotheses_audited": 5,
   "verdict_counts": {
     "verified": 17,
+    "contradicted": 3,
+    "not_found": 6,
+    "unsupported_leap": 3,
     "unverified_identifier": 1,
-    "unsupported_leap": 11,
-    "fabricated_or_refuted": 1
+    "fabricated_citation": 0
   },
   "hypothesis_summaries": [
     {
@@ -18,24 +20,33 @@
           "verdict": "verified",
           "settling_passage": "C-T animals had a significantly higher ratio than the NC-T rats [F(1, 28) = 5.57; p = 0.026]. || Specifically, C-T animals spent 140% more time than NC-T rats in proximity to the targeted well (see Figure 3B).",
           "source_locus": "Lambert et al. (2014), Front Behav Neurosci 8:124 | DOI 10.3389/fnbeh.2014.00124 | PMID 24808837 | PMC4009413 :: Results (Hormone Metabolites & DLM Probe Trial)",
-          "absence_search_proof": null
+          "search_record": null
         },
         {
           "claim_id": "CLM-02",
           "independent_primary_sources": 1,
           "rationale": "Both DOIs resolve CrossRef HTTP 200 and OA PMC full texts were audited: James et al. (2015), 10.1177/0956797615583071, PMID 26133572, PMCID PMC4526368 (Psychol Sci 26(8):1201-1215); Hayes, VanElzakker, & Shin (2012), 10.3389/fnint.2012.00089, PMID 23087624, PMCID PMC3466464 (Front Integr Neurosci 6:89). James et al. (2015) Experiment 2 (N=72 healthy volunteers, 64% students, experimental trauma film 24 h prior) supports only the negative boundary condition: Tetris-only (no reactivation) did not reduce intrusions vs no-task control (t(30.03)=1.01, p=.32; secondary t(68)=0.36, p=.72), whereas reactivation-plus-Tetris outperformed Tetris-only (t(27.96)=2.52, p=.02, d=0.84) and reactivation-only (t(25.68)=3.32, p=.003, d=1.11). However, neither cited paper tests or demonstrates 'acute in-session attentional absorption and rumination interruption' from 'un-cued bimanual/visuospatial engagement': PMC4526368 has 0 hits each for 'rumination', 'absorption', and 'bimanual'; PMC3466464 (a narrative review of PTSD threat-bias neurocognition) has 0 hits each for 'visuospatial', 'absorption', 'bimanual', and 'reconsolidation', and only 1 passing hit for 'rumination' (citing Williams et al., 2007 on overgeneral autobiographical memory). Also generalizes healthy trauma-film analogue to chronic PTSD. Quarantine the unsupported mechanistic attribution.",
-          "verdict": "unsupported_leap",
-          "settling_passage": "a Tetris-only group played Tetris 24 hr after trauma-film viewing without the memory-reactivation task, || or between the no-task control group and the Tetris-only group, t(30.03) = 1.01, p = .32. || reactivation-plus-Tetris group had significantly fewer intrusive memories than the Tetris-only group, t(27.96) = 2.52, p = .02, d = 0.84, as well as the reactivation-only group, t(25.68) = 3.32, p = .003, d = 1.11",
-          "source_locus": "James et al. (2015), Psychol Sci 26(8):1201-1215 | DOI 10.1177/0956797615583071 | PMID 26133572 | PMC4526368 :: Experiment 2 Method & Results (checked alongside Hayes et al., 2012, PMID 23087624, PMC3466464)",
-          "absence_search_proof": {
-            "source_id": "PMC4526368 (James et al., 2015)",
-            "corpus_scope": "pmc_oa_fulltext",
-            "text_char_length": 48169,
-            "term_hit_counts": {
+          "verdict": "not_found",
+          "settling_passage": null,
+          "source_locus": "James et al. (2015) DOI 10.1177/0956797615583071 (PMID 26133572, PMC4526368) & Hayes, VanElzakker, & Shin (2012) DOI 10.3389/fnint.2012.00089 (PMID 23087624, PMC3466464) :: Full-text negative search",
+          "search_record": {
+            "source_id": "PMC4526368 (James et al., 2015, Psychol Sci 26(8):1201-1215)",
+            "fulltext_version": "PMC Open Access BioC JSON (VoR 2015, PMID 26133572 / PMC4526368; companion PMC3466464 also audited) — 48,169 chars, retrieved 2026-12-29",
+            "sections_checked": [
+              "Title",
+              "Abstract",
+              "Introduction",
+              "Experiment 1 & 2 Methods",
+              "Experiment 1 & 2 Results",
+              "General Discussion"
+            ],
+            "terms_checked": {
               "rumination": 0,
               "absorption": 0,
               "bimanual": 0
-            }
+            },
+            "closest_passage": "a Tetris-only group played Tetris 24 hr after trauma-film viewing without the memory-reactivation task, || or between the no-task control group and the Tetris-only group, t(30.03) = 1.01, p = .32. || reactivation-plus-Tetris group had significantly fewer intrusive memories than the Tetris-only group, t(27.96) = 2.52, p = .02, d = 0.84, as well as the reactivation-only group, t(25.68) = 3.32, p = .003, d = 1.11",
+            "closest_passage_locus": "PMC4526368 (James et al., 2015) :: Experiment 2 Method & Results (negative boundary condition for Tetris-only without reactivation; zero test of rumination interruption or bimanual absorption)"
           }
         },
         {
@@ -45,7 +56,7 @@
           "verdict": "verified",
           "settling_passage": "Following participation in preparatory treatments, 94/391 (24%) of veterans engaged in a subsequent trauma-focused EBP (CPT or PE). || decreases on the PTSD Checklist for DSM-5 (PCL-5), F(1,3009) = 10.89, p = .001, and Patient Health Questionnaire-9 measure of depressive symptoms F(1,3688) = 6.74, p = .010.",
           "source_locus": "Dedert et al. (2020/2021), Psychol Serv 18(4):651-662 | DOI 10.1037/ser0000425 | PMID 32852996 | PMC8514108 :: Abstract & Results",
-          "absence_search_proof": null
+          "search_record": null
         },
         {
           "claim_id": "CLM-04",
@@ -54,44 +65,54 @@
           "verdict": "verified",
           "settling_passage": "Among 272 veterans screening positive for ≥1 MH problem(s), 45% who received veteran peer telephone motivational coaching versus 46% of control participants initiated MH treatment (primary outcome) (hazard ratio: 1.09, 95% CI: 0.76‐1.57), representing no between‐group differences.",
           "source_locus": "Seal et al. (2021), J Rural Health 37(4):788-800 | DOI 10.1111/jrh.12582 | PMID 33978989 | PMC8519064 :: Abstract (Findings)",
-          "absence_search_proof": null
+          "search_record": null
         },
         {
           "claim_id": "CLM-05",
           "independent_primary_sources": 1,
           "rationale": "Inline-unresolved identifier resolved via CrossRef/PubMed/PMC: Taibi, Landis, & Vitiello (2013), 10.5664/jcsm.2482, PMID 23493815, PMCID PMC3578686 (J Clin Sleep Med 9(3):217-225; non-OA full text—only abstract available via NCBI PMC efetch, length 3,376 chars). Abstract confirms low wake specificity in n=16 community-dwelling older women (mean age 69.4 +/- 8.1 yrs) with insomnia over 8 nights of concurrent PSG and actigraphy: sensitivity=96.1%, wake specificity=36.4% (single point estimate), agreement=75.4%, sleep PV=74.7%, wake PV=80.2% (accuracy declined below 73% sleep efficiency). However, the claimed '36%-63%' range is NOT substantiated in Taibi et al. (2013)'s abstract (0 hits for '63'; suspiciously equals the complement 100%-36.4%=63.6% wake-misclassification rate, or an uncited external study). Independently checked Marino et al. (2013, Sleep, N=77) also reports low wake specificity of 32.9%, not 63%. Additionally, Taibi et al. generalizes n=16 older women to veteran PTSD insomnia broadly, and the paywalled full-text PDF must be manually dropped to rule out any secondary threshold table containing 63%. Quarantine the '36%-63%' upper bound.",
-          "verdict": "unsupported_leap",
-          "settling_passage": "Subjects were 16 community-dwelling older women (mean age 69.4 ± 8.1) with insomnia who underwent 8 nights of concurrent actigraphy and PSG. || Epoch-by-epoch analysis showed high sensitivity (96.1%), low specificity (36.4%), and modest values on agreement (75.4%) and predictive values of sleep (74.7%) and wake (80.2%).",
-          "source_locus": "Taibi, Landis, & Vitiello (2013), J Clin Sleep Med 9(3):217-225 | DOI 10.5664/jcsm.2482 | PMID 23493815 | PMC3578686 (non-OA) :: PubMed Official Abstract",
-          "absence_search_proof": {
-            "source_id": "PMID:23493815 Abstract (Taibi et al., 2013)",
-            "corpus_scope": "pubmed_abstract",
-            "text_char_length": 1869,
-            "term_hit_counts": {
+          "verdict": "not_found",
+          "settling_passage": null,
+          "source_locus": "Taibi, Landis, & Vitiello (2013), J Clin Sleep Med 9(3):217-225 | DOI 10.5664/jcsm.2482 | PMID 23493815 (PMC3578686 non-OA) :: Abstract negative search for claimed 63% upper bound",
+          "search_record": {
+            "source_id": "PMID:23493815 (Taibi, Landis, & Vitiello, 2013, J Clin Sleep Med 9(3):217-225)",
+            "fulltext_version": "PubMed Official Abstract XML (PMID 23493815; PMC3578686 excluded from PMC Open Access subset — publisher full text paywalled) — 1,869 chars, retrieved 2026-12-29",
+            "sections_checked": [
+              "Title",
+              "PubMed Official Abstract (full text non-OA / paywalled)"
+            ],
+            "terms_checked": {
               "63%": 0,
               "63": 0,
               "veteran": 0,
               "PTSD": 0
-            }
+            },
+            "closest_passage": "Subjects were 16 community-dwelling older women (mean age 69.4 ± 8.1) with insomnia who underwent 8 nights of concurrent actigraphy and PSG. || Epoch-by-epoch analysis showed high sensitivity (96.1%), low specificity (36.4%), and modest values on agreement (75.4%) and predictive values of sleep (74.7%) and wake (80.2%).",
+            "closest_passage_locus": "PMID:23493815 (Taibi et al., 2013) :: PubMed Official Abstract (single point estimate wake specificity 36.4% in n=16 older women; no 63% upper bound)"
           }
         },
         {
           "claim_id": "CLM-06",
           "independent_primary_sources": 1,
           "rationale": "Inline-unresolved identifiers resolved via CrossRef/PubMed: Stalder et al. (2016), 10.1016/j.psyneuen.2015.10.010, PMID 26563991 (Psychoneuroendocrinology 63:414-432, isOA=N) and Stalder et al. (2022), 10.1016/j.psyneuen.2022.105946, PMID 36252387 (Psychoneuroendocrinology 146:105946, isOA=N). CO-CITATION FLAG: Neither cited paper is a primary empirical reliability table—both are consensus guidelines/updates from the same expert panel (2022 evaluates adherence to 2016). The quantitative threshold ('~6 days for CARi vs 2 days for AUCg') originates from a SINGLE uncited primary empirical study, Hellhammer et al. (2007), 10.1016/j.psyneuen.2006.10.005, PMID 17127010 (Psychoneuroendocrinology 32(1):80-86), whose abstract explicitly concludes 'from two (AUC(t)) to six (AUC(i)) days are necessary to achieve reliable trait measures.' Note also the formula terminology shift (AUC(t) -> AUCg) and that Stalder et al. (2016) recommends >=2 consecutive weekdays as a pragmatic minimum rather than mandating 6 days. Because the quantitative threshold cites two linked consensus reviews rather than >=2 independent primary empirical tables (and both consensus PDFs are paywalled), co_citation_flag is set true and this claim is graded unsupported_leap until Hellhammer (2007) plus a second independent primary empirical dataset (e.g., Segerstrom et al., 2014 / Almeida et al., 2009) are verified from full texts.",
-          "verdict": "unsupported_leap",
-          "settling_passage": "Consensus guidelines are presented on central aspects of CAR assessment, including objective control of sampling accuracy/adherence, participant instructions, covariate accounting, sampling protocols, quantification strategies as well as reporting and interpreting of CAR data. || from two (AUC(t)) to six (AUC(i)) days are necessary to achieve reliable trait measures, since state factors bias data from a single day.",
-          "source_locus": "Stalder et al. (2016) DOI 10.1016/j.psyneuen.2015.10.010 (PMID 26563991) & Stalder et al. (2022) DOI 10.1016/j.psyneuen.2022.105946 (PMID 36252387) :: PubMed Abstracts (co-citation traced to single primary study Hellhammer et al., 2007, PMID 17127010)",
-          "absence_search_proof": {
-            "source_id": "PMID:26563991 Abstract (Stalder et al., 2016)",
-            "corpus_scope": "pubmed_abstract",
-            "text_char_length": 1808,
-            "term_hit_counts": {
+          "verdict": "not_found",
+          "settling_passage": null,
+          "source_locus": "Stalder et al. (2016) DOI 10.1016/j.psyneuen.2015.10.010 (PMID 26563991) & Stalder et al. (2022) DOI 10.1016/j.psyneuen.2022.105946 (PMID 36252387) :: Abstract negative search (co-citation traced to uncited Hellhammer et al., 2007, PMID 17127010)",
+          "search_record": {
+            "source_id": "PMID:26563991 (Stalder et al., 2016, Psychoneuroendocrinology 63:414-432)",
+            "fulltext_version": "PubMed Official Abstract XML (PMID 26563991 & companion PMID 36252387; both publisher full texts paywalled) — 1,808 chars, retrieved 2026-12-29",
+            "sections_checked": [
+              "Title",
+              "PubMed Official Abstract (full text paywalled; cross-checked Hellhammer et al., 2007 PMID 17127010 abstract)"
+            ],
+            "terms_checked": {
               "6 days": 0,
               "six days": 0,
               "AUCg": 0,
               "AUCi": 0
-            }
+            },
+            "closest_passage": "Consensus guidelines are presented on central aspects of CAR assessment, including objective control of sampling accuracy/adherence, participant instructions, covariate accounting, sampling protocols, quantification strategies as well as reporting and interpreting of CAR data.",
+            "closest_passage_locus": "PMID:26563991 (Stalder et al., 2016) :: PubMed Official Abstract (consensus guideline scope; primary 2-vs-6-day figure lives in uncited Hellhammer et al., 2007, PMID 17127010)"
           }
         }
       ],
@@ -108,36 +129,52 @@
           "independent_primary_sources": 2,
           "rationale": "Unpinned Workbench reference 'PMC DSM-5 PTSD symptom dimensions [Ref 862]' provides no DOI, PMID, PMCID, or author/year and could not be located in local exports or cosci_run1_snapshot.md. The underlying PCL-5/DSM-5 Criterion D partition into Negative Affect (D1-D4) vs. Anhedonia (D5-D7: loss of interest, social detachment, restricted positive affect) IS independently supported by 2 CrossRef-verified (HTTP 200) primary studies: Liu et al. (2014), J Anxiety Disord 28(4):345-351 (10.1016/j.janxdis.2014.03.008; cross-sectional earthquake survivors) and Armour et al. (2015), J Psychiatr Res 61:106-113 (10.1016/j.jpsychires.2014.10.012; cross-sectional U.S. veterans N=1,484 and undergraduates N=497). However, because Ref 862 itself has no verifiable identifier and neither CrossRef-checked paper above establishes longitudinal veteran psychosocial impairment in primary full text, the attribution remains unverified_identifier pending explicit citation pinning and primary longitudinal verification.",
           "verdict": "unverified_identifier",
-          "settling_passage": "\"source_citation\": \"PMC DSM-5 PTSD symptom dimensions [Ref 862]\", \"doi_or_pmid\": \"Ref 862 (verify Liu et al. 2014 / Armour et al. 2015 6-factor anhedonia model)\" || Results indicated that a six-factor model comprised of intrusion, avoidance, negative affect, anhedonia, dysphoric arousal, and anxious arousal factors emerged as the best fitting model.",
-          "source_locus": "workbench_exports/runs/RUN-20261222-02/provenance_ledger.json :: CLM-07 (unpinned Workbench [Ref 862]; underlying 6-factor model independently confirmed in Liu et al., 2014, DOI 10.1016/j.janxdis.2014.03.008, PMID 24792723)",
-          "absence_search_proof": {
-            "source_id": "provenance_ledger.json (CLM-07 unpinned Ref 862)",
-            "corpus_scope": "local_artifact",
-            "text_char_length": 22184,
-            "term_hit_counts": {
+          "settling_passage": null,
+          "source_locus": "workbench_exports/runs/RUN-20261222-02/provenance_ledger.json :: CLM-07 (unpinned Workbench citation '[Ref 862]' with zero DOI/PMID/PMCID/author)",
+          "search_record": {
+            "source_id": "workbench_exports/runs/RUN-20261222-02/provenance_ledger.json (CLM-07 [Ref 862])",
+            "fulltext_version": "Local Workbench Run-02 provenance_ledger.json (captured 2026-12-22; checked against local run exports) — 22,184 chars, retrieved 2026-12-29",
+            "sections_checked": [
+              "provenance_ledger.json :: CLM-07",
+              "RUN-20261222-01/cosci_run1_snapshot.md",
+              "RUN-20261222-02/traceable_report.md"
+            ],
+            "terms_checked": {
               "PMC4": 0,
               "10.1016/j.janxdis.2014.03.008": 0,
               "24792723": 0
-            }
+            },
+            "closest_passage": "\"source_citation\": \"PMC DSM-5 PTSD symptom dimensions [Ref 862]\", \"doi_or_pmid\": \"Ref 862 (verify Liu et al. 2014 / Armour et al. 2015 6-factor anhedonia model)\"",
+            "closest_passage_locus": "workbench_exports/runs/RUN-20261222-02/provenance_ledger.json :: CLM-07 (verbatim unpinned citation string; underlying 6-factor anhedonia model confirmed separately in Liu et al., 2014, PMID 24792723)"
           }
         },
         {
           "claim_id": "CLM-08",
           "independent_primary_sources": 0,
           "rationale": "Both DOIs resolve on CrossRef (HTTP 200), but the claim fails full-text entailment and triggers co_citation_flag: (1) Jia et al. (10.1038/s41398-023-02388-4; PMID 36977676; PMC10050320) was published 2023-03-28 (NOT 2022) and is a monetary risk/ambiguity gain/loss fMRI task in N=48 male combat veterans (CAPS-IV)—NOT an effort-based reward task ('effort' appears once as generic prose; 'quadratic' appears 0 times). In ventral striatum, Jia et al. found a shift from monotonic value-encoding in controls (t(28)=3.4, p<0.01) to U-shaped saliency-encoding in PTSD (t(18)=2.7, p<0.05; 'enhanced representations of the saliency of gains and losses'), rather than simple blunting; diminished activity occurred in vmPFC during uncertain-option valuation, driven by numbing/anhedonia symptoms. (2) Hayes, VanElzakker & Shin (2012; 10.3389/fnint.2012.00089; PMC3466464) is a secondary review citing Elman et al. (2005; 10.1016/j.psychres.2005.04.002, HTTP 200) and Elman et al. (2009)—not a primary empirical table. Thus, 0 independent primary empirical tables in the cited pair substantiate effort discounting or quadratic effort discounting.",
-          "verdict": "unsupported_leap",
-          "settling_passage": "made a series of choices between sure and uncertain monetary gains and losses. || Activity in the ventromedial prefrontal cortex (vmPFC) during valuation of uncertain options was associated with PTSD symptoms, an effect which was consistent for gains and losses, and specifically driven by numbing",
-          "source_locus": "Jia et al. (2023), Transl Psychiatry 13:103 | DOI 10.1038/s41398-023-02388-4 | PMID 36977676 | PMC10050320 :: Abstract & Results (monetary risk/ambiguity fMRI task, not effort discounting)",
-          "absence_search_proof": {
-            "source_id": "PMC10050320 (Jia et al., 2023)",
-            "corpus_scope": "pmc_oa_fulltext",
-            "text_char_length": 47246,
-            "term_hit_counts": {
+          "verdict": "not_found",
+          "settling_passage": null,
+          "source_locus": "Jia et al. (2023), Transl Psychiatry 13:103 | DOI 10.1038/s41398-023-02388-4 | PMID 36977676 | PMC10050320 :: Full-text negative search for effort discounting",
+          "search_record": {
+            "source_id": "PMC10050320 (Jia et al., 2023, Transl Psychiatry 13:103)",
+            "fulltext_version": "PMC Open Access BioC JSON (VoR 2023-03-28, PMID 36977676 / PMC10050320) — 47,246 chars, retrieved 2026-12-29",
+            "sections_checked": [
+              "Title",
+              "Abstract",
+              "Introduction",
+              "Materials and Methods",
+              "Results",
+              "Discussion",
+              "Tables & Figures"
+            ],
+            "terms_checked": {
               "quadratic": 0,
               "effort discounting": 0,
               "effort-based": 0,
               "willingness to expend": 0
-            }
+            },
+            "closest_passage": "made a series of choices between sure and uncertain monetary gains and losses. || Activity in the ventromedial prefrontal cortex (vmPFC) during valuation of uncertain options was associated with PTSD symptoms, an effect which was consistent for gains and losses, and specifically driven by numbing",
+            "closest_passage_locus": "PMC10050320 (Jia et al., 2023) :: Abstract & Results (monetary risk/ambiguity choice fMRI task — not an effort-discounting paradigm)"
           }
         },
         {
@@ -146,15 +183,24 @@
           "rationale": "DOI mismatch and causal/population leap: (1) Cited DOI 10.3389/fpsyt.2023.1207633 returns CrossRef HTTP 404 (wrong journal code 'fpsyt'); the valid DOI is 10.3389/fpsyg.2023.1207633 (HTTP 200; Front Psychol, PMID 37492451, PMC10363688, Walter et al., 2023). Full text of PMC10363688 confirms PCL-5 rebound in n=20 probable-PTSD veterans (of N=74) after the 1-week NVSSC (estimated marginal means controlling for medication: 43.15 pre -> 19.39 post, MD=-23.76, p<0.001 -> 41.57 at 3 months, rebound MD=+22.18, p=0.005; pre-to-3mo MD=-1.58, p=1.00). (2) Walter et al. (2023b) is BMC Psychiatry 23 (2023-02-17), 10.1186/s12888-022-04452-7 (HTTP 200; PMC9936467; PMID 36805672)—not Frontiers or JAMA Network Open—and enrolled N=96 U.S. active-duty service members with primary MDD (not veterans; Otis et al., 2024, 10.1037/tra0001673, analyzed the comorbid MDD-PTSD subgroup n=58/95). PMC9936467 confirms n=38/96 (39.6%) completed a second round during follow-up (28 repeated, 10 switched). However, because the cited DOI is HTTP 404, the population shifts from veterans/PTSD to active-duty MDD, and linking 38/96 repeat sessions to 3-month maintenance is undermined by the trial's own null follow-up session-dose models (see CLM-10), this claim is graded unsupported_leap and must be quarantined pending correction.",
           "verdict": "unsupported_leap",
           "settling_passage": "For both groups, significant benefits were shown during the program but rebounded by the 3-month follow-up. || Among those who participated in a second round of intervention during the follow-up period (n = 38), 28 repeated their randomized intervention (25 surf; 3 hike) and 10 selected their non-randomized intervention (8 switched to surf; 2 switched to hike).",
-          "source_locus": "Walter et al. (2023a) valid DOI 10.3389/fpsyg.2023.1207633 (cited fpsyt 404) | PMID 37492451 | PMC10363688 :: Abstract (Results) & Walter et al. (2023b) DOI 10.1186/s12888-022-04452-7 | PMID 36805672 | PMC9936467 :: Results (MDD active-duty sample)",
-          "absence_search_proof": {
-            "source_id": "PMC9936467 (Walter et al., 2023b MDD RCT)",
-            "corpus_scope": "pmc_oa_fulltext",
-            "text_char_length": 53538,
-            "term_hit_counts": {
+          "source_locus": "Walter et al. (2023a) valid DOI 10.3389/fpsyg.2023.1207633 (cited fpsyt 404) | PMID 37492451 | PMC10363688 :: Abstract (Results) & Walter et al. (2023b) DOI 10.1186/s12888-022-04452-7 | PMID 36805672 | PMC9936467 :: Results (active-duty MDD sample, not veteran PTSD)",
+          "search_record": {
+            "source_id": "PMC9936467 (Walter et al., 2023b, BMC Psychiatry 23 — active-duty MDD RCT)",
+            "fulltext_version": "PMC Open Access BioC JSON (VoR 2023, PMID 36805672 / PMC9936467; companion PMC10363688 also audited) — 53,538 chars, retrieved 2026-12-29",
+            "sections_checked": [
+              "Title",
+              "Abstract",
+              "Methods",
+              "Results",
+              "Tables 1-4",
+              "Discussion"
+            ],
+            "terms_checked": {
               "PCL-5": 0,
               "10.3389/fpsyt.2023.1207633": 0
-            }
+            },
+            "closest_passage": "This study compared two activity-based interventions, Surf Therapy and Hike Therapy, on depression outcomes among 96 active duty service members with MDD.",
+            "closest_passage_locus": "PMC9936467 (Walter et al., 2023b) :: Abstract (Methods — active-duty MDD primary endpoint; zero PCL-5 measurement)"
           }
         },
         {
@@ -164,7 +210,7 @@
           "verdict": "verified",
           "settling_passage": "Time × Sessions Attended −1.56 [−3.06, −0.05] .043 −0.42 [−1.72, 0.88] .518 || Time × Sessions Attended −0.58 [−1.46, 0.30] .191 −0.13 [−0.83, 0.57] .702",
           "source_locus": "Walter et al. (2023b), BMC Psychiatry 23 | DOI 10.1186/s12888-022-04452-7 | PMID 36805672 | PMC9936467 :: Table 2 (MADRS) & Table 3 (PHQ-9), Postprogram to 3-Month Follow-Up",
-          "absence_search_proof": null
+          "search_record": null
         },
         {
           "claim_id": "CLM-11",
@@ -173,23 +219,33 @@
           "verdict": "verified",
           "settling_passage": "Shaping the physical world to our ends through the left PF technical-cognition area || Technical reasoning refers to the ability of reasoning about the physical properties of objects and is nurtured by implicit mechanical knowledge acquired through interactions with objects.",
           "source_locus": "Osiurak et al. (2025), eLife (preprint 10.1101/2024.01.02.573935; VoR 10.7554/eLife.94578) | PMID 40243287 | PMC12005713 :: Title & Introduction",
-          "absence_search_proof": null
+          "search_record": null
         },
         {
           "claim_id": "CLM-12",
           "independent_primary_sources": 0,
           "rationale": "All 4 DOIs return CrossRef HTTP 200 (with year error: Jo & Baek is May 2024, Heliyon 10(9):e30861, NOT 2023), but the comparative claim is directly REFUTED by primary full texts: (1) Tekavec et al. (2024; PMC11300662; 10.1038/s41598-024-68846-1) is a serum biomarker case series in n=92 HAVS patients with 0 occurrences of 'sleep' or 'insomnia' (only 1 staging question mentioning nocturnal finger numbness/tingling). (2) Heo et al. (2013; PMC3923362; 10.1186/2052-4374-25-41; N=7,112 KWCS) Table 2 shows vibration is NON-SIGNIFICANT (3.9% vs 3.1%, p=0.127), noise is significant (4.3% vs 3.0%, p=0.005), and ORGANIC SOLVENTS have a LARGER bivariate sleep-disturbance difference (6.0% vs 3.1%, p=0.001); Table 3 pools physical factors together (vibration+noise+heat+cold; Model III OR=1.47, 95% CI 1.05-2.07; Model II NS OR=1.31) and chemical factors together (Model III OR=1.13, 0.77-1.64 NS), without isolating noise or vibration against solvents. (3) Sun et al. (2024; PMC10976002; 10.3390/toxics12030222; N=4,131 NHANES adults) reports POSITIVE, statistically significant associations between urinary VOC/solvent metabolites (top hit AMCC, a DMF solvent metabolite) and both short sleep duration (OR=1.47, 95% CI 1.08-2.02) and trouble sleeping (OR=1.69, 95% CI 1.28-2.22), confirmed in WQS/QGC mixture models. (4) Jo & Baek (2024; PMC11107223; 10.1016/j.heliyon.2024.e30861; N=1,285 workers) tests chronic noise-induced hearing loss (NIHL)->sleep disorder (beta=0.263, p<0.001), not acute manual-tool acoustic exposure. Cross-study ranking is invalid and contradicts primary tables; recommend immediate entry in memory/negative_results.md (not edited by auditor).",
-          "verdict": "fabricated_or_refuted",
-          "settling_passage": "This study was of case series design and involved 92 patients diagnosed with hand-arm vibration injury. || Vibration Unexposed 5324 74.9 5158 96.9 166 3.1 0.127 Exposed 1786 25.1 1717 96.1 69 3.9 Noise Unexposed 5288 74.4 5131 97.0 157 3.0 0.005 || Organic solvents Unexposed 6645 93.4 6437 96.9 208 3.1 0.001 Exposed 466 6.6 438 94.0 28 6.0",
-          "source_locus": "Tekavec et al. (2024) DOI 10.1038/s41598-024-68846-1 (PMID 39103464, PMC11300662 :: Methods) & Heo et al. (2013) DOI 10.1186/2052-4374-25-41 (PMID 24472113, PMC3923362 :: Table 2, Bivariate Sleep Disturbance by Exposure)",
-          "absence_search_proof": {
-            "source_id": "PMC11300662 (Tekavec et al., 2024 HAVS)",
-            "corpus_scope": "pmc_oa_fulltext",
-            "text_char_length": 35697,
-            "term_hit_counts": {
+          "verdict": "contradicted",
+          "settling_passage": "Vibration Unexposed 5324 74.9 5158 96.9 166 3.1 0.127 Exposed 1786 25.1 1717 96.1 69 3.9 Noise Unexposed 5288 74.4 5131 97.0 157 3.0 0.005 || Organic solvents Unexposed 6645 93.4 6437 96.9 208 3.1 0.001 Exposed 466 6.6 438 94.0 28 6.0",
+          "source_locus": "Heo et al. (2013), Ann Occup Environ Med 25:41 | DOI 10.1186/2052-4374-25-41 | PMID 24472113 | PMC3923362 :: Table 2 (vibration p=0.127 non-significant vs. organic solvents 6.0% vs. 3.1%, p=0.001 — direct reversal of claimed ranking)",
+          "search_record": {
+            "source_id": "PMC11300662 (Tekavec et al., 2024, Sci Rep — companion cited HAVS biomarker series)",
+            "fulltext_version": "PMC Open Access BioC JSON (VoR 2024, PMID 39103464 / PMC11300662) — 35,697 chars, retrieved 2026-12-29",
+            "sections_checked": [
+              "Title",
+              "Abstract",
+              "Introduction",
+              "Methods",
+              "Results",
+              "Tables",
+              "Discussion"
+            ],
+            "terms_checked": {
               "sleep": 0,
               "insomnia": 0
-            }
+            },
+            "closest_passage": "This study was of case series design and involved 92 patients diagnosed with hand-arm vibration injury.",
+            "closest_passage_locus": "PMC11300662 (Tekavec et al., 2024) :: Methods (serum biomarker case series in n=92 HAVS patients; zero sleep or insomnia outcomes)"
           }
         }
       ],
@@ -208,7 +264,7 @@
           "verdict": "verified",
           "settling_passage": "7200 Automotive service technicians and mechanics 64.8 (57.4–72.3)† 7000–7630 Installation, Maintenance, and Repair 36.9 (34.6–39.3)† || Installation, Maintenance, and Repair (males = 46.0; females = 26.6); || or a diagnosis of posttraumatic stress disorder (1.24; 95% CI, 1.03 to 1.50) was more likely to contribute to IMR worker suicide compared with other occupations.",
           "source_locus": "Peterson et al. (2020) MMWR DOI 10.15585/mmwr.mm6903a1 (PMID 31971929, PMC7367035 :: Table 2); Sussell et al. (2023) MMWR DOI 10.15585/mmwr.mm7250a2 (PMID 38096122, PMC10727139 :: Results); Soupene et al. (2023) DOI 10.1097/JOM.0000000000002789 (PMID 36727910 :: Abstract)",
-          "absence_search_proof": null
+          "search_record": null
         },
         {
           "claim_id": "CLM-14",
@@ -217,25 +273,34 @@
           "verdict": "verified",
           "settling_passage": "The expression of Cyp17a1 is regulated by methylation, typically showing marked interspecies differences, including repression of Cyp17a1 expression in the adrenal gland of rodents. || by the absence of 17 alpha-hydroxylase cytochrome P450 (P450c17) in adrenal glands of these rodents.",
           "source_locus": "Ohtsuki et al. (2025) Gen Comp Endocrinol DOI 10.1016/j.ygcen.2025.114661 (PMID 39761705 :: Abstract) corroborated by Keeney, Jenkins, & Waterman (1995) Endocrinology DOI 10.1210/endo.136.11.7588219 (PMID 7588219 :: Abstract)",
-          "absence_search_proof": null
+          "search_record": null
         },
         {
           "claim_id": "CLM-15",
           "independent_primary_sources": 1,
           "rationale": "WRONG PAPER / WRONG DOI MISATTRIBUTION. The cited identifier [Ref 108] (10.1101/2024.01.02.573935) returns HTTP 200 on CrossRef and OpenAlex (NOT a CrossRef 404 preprint); it is the bioRxiv preprint of Osiurak, Federico, Fournel et al. (2025), eLife, DOI 10.7554/eLife.94578 (PMID 40243287; PMC12005713), titled \"Shaping the physical world to our ends through the left PF technical-cognition area.\" Full-text audit of PMC12005713 finds 0 hits for \"delegat\", 0 hits for \"disengag\", 0 hits for \"dorsolateral/dlPFC\", and 5 hits for \"dorsal premotor\" (dPMC). Thus the cited paper does NOT substantiate the claim. The actual finding originates from a DIFFERENT, uncited 2025 paper by the same lead author: Osiurak, Bryche, Metaireau, Bluet, Gramaje, et al. (2025), NeuroImage, DOI 10.1016/j.neuroimage.2025.121527 (PMID 41106646, CrossRef HTTP 200), \"The neural basis of transactive technical cognition\" (behavioral n=30, fMRI n=29), whose abstract states that delegating a technical task to an expert partially disengages the technical reasoning network (left area PF, left IFG, dlPFC). However, the NeuroImage abstract does not explicitly confirm the exclusion clause \"rather than dorsal premotor cortex\" (paywalled; full text unavailable for check). Re-cite to DOI 10.1016/j.neuroimage.2025.121527 and remove/verify the unverified dorsal premotor exclusion clause.",
-          "verdict": "unsupported_leap",
-          "settling_passage": "Here we show that, when individuals delegate a technical task to an expert, they partially disengage the technical reasoning network (left area PF, left inferior frontal gyrus, dorsolateral prefrontal cortex) they recruit when planning to perform",
-          "source_locus": "Misattributed to cited DOI 10.1101/2024.01.02.573935 / eLife PMC12005713 (PMID 40243287); actual uncited paper is Osiurak et al. (2025), NeuroImage DOI 10.1016/j.neuroimage.2025.121527 (PMID 41106646 :: PubMed Official Abstract)",
-          "absence_search_proof": {
-            "source_id": "PMC12005713 (cited Osiurak eLife paper)",
-            "corpus_scope": "pmc_oa_fulltext",
-            "text_char_length": 132071,
-            "term_hit_counts": {
+          "verdict": "not_found",
+          "settling_passage": null,
+          "source_locus": "Cited DOI 10.1101/2024.01.02.573935 -> VoR Osiurak et al. (2025) eLife DOI 10.7554/eLife.94578 (PMID 40243287, PMC12005713) :: Wrong paper cited (delegation finding is absent from PMC12005713; lives in uncited NeuroImage DOI 10.1016/j.neuroimage.2025.121527, PMID 41106646)",
+          "search_record": {
+            "source_id": "PMC12005713 (cited Osiurak et al., 2025 eLife VoR of bioRxiv 10.1101/2024.01.02.573935)",
+            "fulltext_version": "PMC Open Access BioC JSON (eLife VoR 2025, PMID 40243287 / PMC12005713) — 132,071 chars, retrieved 2026-12-29",
+            "sections_checked": [
+              "Title",
+              "Abstract",
+              "Introduction",
+              "Results",
+              "Discussion",
+              "Materials and Methods"
+            ],
+            "terms_checked": {
               "delegat": 0,
               "disengag": 0,
               "dlPFC": 0,
               "dorsolateral": 0
-            }
+            },
+            "closest_passage": "Shaping the physical world to our ends through the left PF technical-cognition area || Technical reasoning refers to the ability of reasoning about the physical properties of objects and is nurtured by implicit mechanical knowledge acquired through interactions with objects.",
+            "closest_passage_locus": "PMC12005713 (cited Osiurak et al., 2025 eLife) :: Title & Introduction (closest passage in the actually cited paper; zero delegation/dlPFC disengagement test — that finding lives in uncited NeuroImage PMID 41106646)"
           }
         },
         {
@@ -245,7 +310,7 @@
           "verdict": "verified",
           "settling_passage": "the validity of CAR measurement critically relies on participants closely following a timed sampling schedule, beginning with the moment of awakening. || Disappointingly, results reveal little improvement in the implementation of central recommendations (especially objective time verification) in recent research.",
           "source_locus": "Stalder et al. (2016) DOI 10.1016/j.psyneuen.2015.10.010 (PMID 26563991 :: Abstract) & Stalder et al. (2022) DOI 10.1016/j.psyneuen.2022.105946 (PMID 36252387 :: Abstract)",
-          "absence_search_proof": null
+          "search_record": null
         },
         {
           "claim_id": "CLM-17",
@@ -254,16 +319,21 @@
           "verdict": "unsupported_leap",
           "settling_passage": "SRC animals were trained for 10 days on a skilled reaching task while URC animals were trained on a simple bar pressing task. After training, microelectrode stimulation was used to derive high resolution maps of the forelimb and hindlimb representations within the motor cortex. || We conclude that repetitive motor activity alone does not produce functional reorganization of cortical maps. Instead, we propose that motor skill acquisition, or motor learning, is a prerequisite factor in driving representational plasticity in M1.",
           "source_locus": "Kleim, Barbay, & Nudo (1998) J Neurophysiol DOI 10.1152/jn.1998.80.6.3321 (PMID 9862925 :: Abstract, adult rats) & Plautz, Milliken, & Nudo (2000) DOI 10.1006/nlme.1999.3934 (PMID 10873519 :: Abstract, adult squirrel monkeys)",
-          "absence_search_proof": {
-            "source_id": "PMID:9862925 Abstract (Kleim et al., 1998)",
-            "corpus_scope": "pubmed_abstract",
-            "text_char_length": 1059,
-            "term_hit_counts": {
+          "search_record": {
+            "source_id": "PMID:9862925 (Kleim, Barbay, & Nudo, 1998, J Neurophysiol 80:3321-3325)",
+            "fulltext_version": "PubMed Official Abstract XML (PMID 9862925 & companion PMID 10873519; publisher full texts paywalled) — 1,059 chars, retrieved 2026-12-29",
+            "sections_checked": [
+              "Title",
+              "PubMed Official Abstract (animal ICMS studies; zero human/clinical sample)"
+            ],
+            "terms_checked": {
               "human": 0,
               "veteran": 0,
               "PTSD": 0,
               "weekly": 0
-            }
+            },
+            "closest_passage": "These results demonstrate that motor skill learning is associated with a reorganization of movement representations within the rodent motor cortex.",
+            "closest_passage_locus": "PMID:9862925 (Kleim et al., 1998) :: PubMed Official Abstract (explicitly rodent ICMS motor cortex)"
           }
         },
         {
@@ -272,16 +342,25 @@
           "rationale": "SEVERE SPECIES AND POPULATION MISATTRIBUTION. Claim cites \"Iturra-Mena et al. (2023)\" (no DOI/PMID supplied) for \"PRT bias mixed/null in veteran PTSD.\" Exhaustive PubMed, CrossRef, OpenAlex, and PMC audits show ZERO PTSD or veteran PRT papers by Iturra-Mena (PubMed \"Iturra-Mena[Author] AND PTSD\" = 0 hits). Both 2023 papers by Iturra-Mena are PRECLINICAL RODENT studies: (1) Iturra-Mena, Kangas, Luc, Potter, & Pizzagalli (2023), Neuropsychopharmacology 48:700-709 (DOI 10.1038/s41386-023-01532-4; PMID 36646816; PMC9938210), testing 11 rats with deep ACC/NAc electrodes on a rodent touchscreen PRT — 0 hits for \"PTSD/veteran/trauma\" and rats showed the EXPECTED reward-responsivity profile; (2) Iturra-Mena, Kangas, & Pizzagalli (2023), Int J Neuropsychopharmacol (DOI 10.1093/ijnp/pyad031; PMID 37338443; PMC10388382), testing nociceptin receptor antagonist J-113397 in rats (modulating ERP markers without altering response bias). OpenAlex check shows Der-Avakian et al. (2025, PMID 40849367, PMC12375130) matched \"veteran\" only via VA affiliation/disclosure, using a probabilistic reversal learning task. For actual human veteran reward-learning evidence, Eskelund, Karstoft, & Andersen (2018), Eur J Psychotraumatol (DOI 10.1080/20008198.2018.1446616; PMID 29707167, N=61 Danish treatment-seeking veterans on a signal-detection PRT variant) found depression-anhedonia significantly correlated with behavioral reward learning (r=-0.28, p=.032), while PTSD anhedonia cluster (r=0.29, p=.023) and emotional numbing (r=0.38, p=.003) correlated with FRN (not behavioral learning) — a nuanced cluster dissociation, not null PRT reliability. (Myers et al., 2013, PMID 24015254 used probabilistic classification, not Pizzagalli PRT.) Replace Iturra-Mena et al. (2023) immediately with primary human veteran studies and report exact cluster-level findings.",
           "verdict": "unsupported_leap",
           "settling_passage": "We trained 11 rats (5 females and 6 males) on the rodent touchscreen-based PRT and subsequently implanted them with deep electrodes in the anterior cingulate cortex (ACC) and nucleus accumbens (NAc) for local field potentials recordings during the PRT. || Relative to vehicle, the NOP antagonist modulated electrophysiological markers of reward processing but did not affect response bias toward a more frequently rewarded stimulus.",
-          "source_locus": "Iturra-Mena et al. (2023a) Neuropsychopharmacology DOI 10.1038/s41386-023-01532-4 (PMID 36646816 :: Abstract, n=11 rats) & Iturra-Mena et al. (2023b) Int J Neuropsychopharmacol DOI 10.1093/ijnp/pyad031 (PMID 37338443, PMC10388382 :: Abstract, rats)",
-          "absence_search_proof": {
-            "source_id": "PMC10388382 (Iturra-Mena et al., 2023b)",
-            "corpus_scope": "pmc_oa_fulltext",
-            "text_char_length": 13784,
-            "term_hit_counts": {
+          "source_locus": "Iturra-Mena et al. (2023a) Neuropsychopharmacology DOI 10.1038/s41386-023-01532-4 (PMID 36646816 :: Abstract, n=11 rats) & Iturra-Mena et al. (2023b) Int J Neuropsychopharmacol DOI 10.1093/ijnp/pyad031 (PMID 37338443, PMC10388382 :: Abstract, rats — misattributed to human veteran PTSD)",
+          "search_record": {
+            "source_id": "PMC10388382 (Iturra-Mena et al., 2023b, Int J Neuropsychopharmacol)",
+            "fulltext_version": "PMC Open Access BioC JSON (VoR 2023, PMID 37338443 / PMC10388382; companion PMID 36646816 abstract audited) — 13,784 chars, retrieved 2026-12-29",
+            "sections_checked": [
+              "Title",
+              "Abstract",
+              "Introduction",
+              "Methods",
+              "Results",
+              "Discussion"
+            ],
+            "terms_checked": {
               "veteran": 0,
               "PTSD": 0,
               "posttraumatic": 0
-            }
+            },
+            "closest_passage": "Relative to vehicle, the NOP antagonist modulated electrophysiological markers of reward processing but did not affect response bias toward a more frequently rewarded stimulus.",
+            "closest_passage_locus": "PMC10388382 (Iturra-Mena et al., 2023b) :: Abstract (rat pharmacology study; zero human veterans or PTSD participants)"
           }
         }
       ],
@@ -297,19 +376,27 @@
           "claim_id": "CLM-19",
           "independent_primary_sources": 1,
           "rationale": "Stage 1: All cited DOIs resolve HTTP 200 on CrossRef and OpenAlex (non-retracted) — James et al. 2015 (10.1177/0956797615583071; PMID 26133572; PMC4526368), Kessler et al. 2018 (10.1037/ccp0000340; PMID 30507232), and Singh et al. 2022 (10.1016/j.conctc.2022.100884; PMID 35036626; PMC8752164; epub 2022-01-12, Apr 2022, not 2021). However, Singh 2022 is a STUDY PROTOCOL with zero empirical outcome data (separate exploratory pilot Singh 2021 is 10.2196/27473, not cited), and PubMed yields 0 hits for Agren on visuospatial/Tetris/trauma-film/flashback tasks (Agren 2015-2017 studied human fear-extinction reconsolidation). Stage 2: James 2015 Experiment 2 (n=72 healthy UK adults, 64% students, analogue trauma film) directly supports requiring both reactivation and Tetris (reactivation+Tetris vs Tetris-only d=0.84, p=.02; vs reactivation-only d=1.11, p=.003; vs no-task d=1.00, p=.007; Tetris-only vs no-task p=.32), whereas Kessler 2018 (N=20 complex-PTSD inpatients) is an open-label AB series comparing targeted vs never-targeted intrusions without a Tetris-only control. Crucially, the '-6.98 episodes/week across 5 RCTs (n=359)' estimate in summary.md is NOT from Singh 2022; it comes verbatim from Allahim et al. (2026, Front Psychiatry, 10.3389/fpsyt.2026.1925949, PMID 42947909, PMC13710394; admin author correction 10.3389/fpsyt.2026.2054891), pooling Iyadurai 2018, Horsch 2017, Kanstrup 2021, Iyadurai 2023, and Kanstrup 2024 (MD=-6.98, 95% CI -9.84 to -4.13, I2=21.9%). CO-CITATION FAILURE: ALL 5/5 pooled RCTs in Allahim 2026 are senior-authored by Emily A. Holmes (1 single-lab research group, not >=2 independent groups), 0/5 enroll veterans or chronic combat PTSD (acute ED/C-section/COVID-19 healthcare staff), and 1/5 (Horsch 2017) lacked an explicit MR cue (MD=-4.45, 95% CI -10.06 to 1.16 vs 4 cued RCTs MD=-7.65, 95% CI -11.01 to -4.29; Allahim warns k=1 precludes formal subgroup testing). Verdict: unsupported_leap due to protocol misattribution, Agren domain mismatch, acute-to-veteran extrapolation, and single-lab co-citation concentration.",
-          "verdict": "unsupported_leap",
-          "settling_passage": "A first remotely-delivered guided brief intervention to reduce intrusive memories of psychological trauma for healthcare staff working during the ongoing COVID-19 pandemic: Study protocol for a randomised controlled trial || This study aimed to test a novel and simple intervention, inspired by the concepts of concurrent task interference and memory reconsolidation, to reduce the occurrence of intrusive memories among inpatients with complex PTSD.",
-          "source_locus": "Singh et al. (2022) Contemp Clin Trials Commun DOI 10.1016/j.conctc.2022.100884 (PMID 35036626, PMC8752164 :: Title — study protocol with zero trial outcomes) & Kessler et al. (2018) DOI 10.1037/ccp0000340 (PMID 30507232 :: Abstract, open-label inpatient study)",
-          "absence_search_proof": {
-            "source_id": "PMC8752164 (Singh et al., 2022 protocol)",
-            "corpus_scope": "pmc_oa_fulltext",
-            "text_char_length": 79206,
-            "term_hit_counts": {
+          "verdict": "not_found",
+          "settling_passage": null,
+          "source_locus": "Singh et al. (2022) Contemp Clin Trials Commun DOI 10.1016/j.conctc.2022.100884 (PMID 35036626, PMC8752164 — study protocol with zero trial outcomes) & Kessler et al. (2018) DOI 10.1037/ccp0000340 (PMID 30507232) :: Negative search for claimed -6.98 across 5 RCTs (n=359)",
+          "search_record": {
+            "source_id": "PMC8752164 (Singh et al., 2022, Contemp Clin Trials Commun — study protocol)",
+            "fulltext_version": "PMC Open Access BioC JSON (VoR Apr 2022, PMID 35036626 / PMC8752164; companion PMID 30507232 abstract audited) — 79,206 chars, retrieved 2026-12-29",
+            "sections_checked": [
+              "Title",
+              "Abstract",
+              "Introduction",
+              "Methods / Study Protocol",
+              "Discussion"
+            ],
+            "terms_checked": {
               "6.98": 0,
               "5 RCTs": 0,
               "n=359": 0,
               "veteran": 0
-            }
+            },
+            "closest_passage": "A first remotely-delivered guided brief intervention to reduce intrusive memories of psychological trauma for healthcare staff working during the ongoing COVID-19 pandemic: Study protocol for a randomised controlled trial || This study aimed to test a novel and simple intervention, inspired by the concepts of concurrent task interference and memory reconsolidation, to reduce the occurrence of intrusive memories among inpatients with complex PTSD.",
+            "closest_passage_locus": "PMC8752164 (Singh et al., 2022) :: Title (study protocol with zero empirical results) & PMID 30507232 (Kessler et al., 2018) :: Abstract (open-label inpatient case series, not a 5-RCT meta-analysis)"
           }
         },
         {
@@ -319,7 +406,7 @@
           "verdict": "verified",
           "settling_passage": "Participants (N = 61) were recruited among Danish treatment-seeking veterans at the Department of Military Psychology in the Danish Defence. || Anhedonia as conceptualized in depression correlated with behavioural learning (r = -0.28, p = .032). Neither anhedonia nor behavioural learning correlated with FRN. However, the anhedonia symptom cluster of PTSD did correlate with FRN (r = 0.29, p = .023). Extending upon this in an exploratory analysis, the specific PTSD-symptom emotional numbing was found to correlate moderately with FRN (r = 0.38, p = .003).",
           "source_locus": "Eskelund, Karstoft, & Andersen (2018), Eur J Psychotraumatol 9(1):1446616 | DOI 10.1080/20008198.2018.1446616 | PMID 29707167 | PMC5912443 :: Abstract (Methods & Result)",
-          "absence_search_proof": null
+          "search_record": null
         },
         {
           "claim_id": "CLM-21",
@@ -328,7 +415,7 @@
           "verdict": "verified",
           "settling_passage": "The majority of patients with PTSD, about 50–70%, suffer from recurrent distressing nightmares (see Table 1 for an overview of the most frequently occurring sleep disorders in PTSD, their characteristics, ways of assessment and treatment). || Moreover, sleep disturbances often persist after trauma-focused therapy. For example, Walters et al. recently showed that prolonged exposure therapy improved daytime PTSD symptoms, but did not ameliorate insomnia and nightmares in veterans with PTSD.",
           "source_locus": "Lancel et al. (2021), Front Psychiatry 12:767760 | DOI 10.3389/fpsyt.2021.767760 | PMID 34899428 | PMC8654347 :: PTSD and Sleep Disturbances",
-          "absence_search_proof": null
+          "search_record": null
         },
         {
           "claim_id": "CLM-22",
@@ -337,25 +424,35 @@
           "verdict": "verified",
           "settling_passage": "In Study 1, 138 personnel also completed a memory span task and a 2-back task using colored words in which Stroop interference was introduced via the semantic content of the words. In Study 2, a separate group of 211 personnel completed measures of perceived imagery vividness and spontaneous use of visual imagery. || However, ANCOVA and structural equation modelling revealed that PTSD-intrusions were associated with poorer working memory whereas PTSD-arousal was associated with spontaneous use of visual imagery.",
           "source_locus": "Russell & Mussap (2023), Current Psychology | DOI 10.1007/s12144-023-04338-1 | PMID 36845204 | PMC9942044 :: Abstract",
-          "absence_search_proof": null
+          "search_record": null
         },
         {
           "claim_id": "CLM-23",
           "independent_primary_sources": 0,
           "rationale": "Stage 1: DOI 10.1073/pnas.2413808122 resolves HTTP 200 on CrossRef and OpenAlex (PMID 39899711, PMC11831115, non-retracted), Sabat M, de Dampierre C, Tallon-Baudry C, PNAS 122(6):e2413808122. Year error: published 2025 (epub 2025-02-03, issue 2025-02-11), NOT 2024 (2024 was the bioRxiv preprint year). Stage 2: Partial factual mismatch / unsupported insertion. Table 1 (ALE meta-analysis excluding ROI studies) genuinely shows 'arousal in sleep' is right-lateralized in dorsal anterior insula Id7 (+ right AI, (+) unstable preSMA, - left AI), thus lacking bilateral AI overlap, whereas 'arousal in stress disorders' is left-lateralized (- right AI, + preSMA, + left AI). HOWEVER: (1) 'reward' appears 0 times and 'effort' appears 0 times in the entire 71,431-character PNAS full text — Sabat et al. studied 7 semantic varieties of arousal, NOT reward/effort circuitry (0 primary sources support the reward/effort overlap claim); (2) 'sleep disorders' had insufficient whole-brain data (n=6), and when ROI studies were included (n=16), sleep disorders activated the LEFT anterior insula (same hemisphere as stress disorders); and (3) healthy sleep-transition arousal is conflated with clinical PTSD sleep disturbance. Verdict: unsupported_leap.",
-          "verdict": "unsupported_leap",
+          "verdict": "contradicted",
           "settling_passage": "As detailed in Table 1, cognitive, emotional, and physiological arousal converge on all three nodes of the cortical arousal network, but left and right anterior insula differ when it comes to other types of arousal: Sexual arousal and arousal in sleep appear in the right anterior insula, and arousal in stress disorders in the left anterior insula.",
-          "source_locus": "Sabat, de Dampierre, & Tallon-Baudry (2025), PNAS 122(6):e2413808122 | DOI 10.1073/pnas.2413808122 | PMID 39899711 | PMC11831115 :: Results (Table 1 Cortical Arousal Network)",
-          "absence_search_proof": {
-            "source_id": "PMC11831115 (Sabat et al., 2025 PNAS)",
-            "corpus_scope": "pmc_oa_fulltext",
-            "text_char_length": 57968,
-            "term_hit_counts": {
+          "source_locus": "Sabat, de Dampierre, & Tallon-Baudry (2025), PNAS 122(6):e2413808122 | DOI 10.1073/pnas.2413808122 | PMID 39899711 | PMC11831115 :: Results (Table 1 — directly contradicts 'lacks anterior insula' for sleep arousal, which appears in right anterior insula; also never tests reward/effort circuitry)",
+          "search_record": {
+            "source_id": "PMC11831115 (Sabat, de Dampierre, & Tallon-Baudry, 2025, PNAS 122(6):e2413808122)",
+            "fulltext_version": "PMC Open Access BioC JSON (VoR 2025-02-11, PMID 39899711 / PMC11831115) — 57,968 chars, retrieved 2026-12-29",
+            "sections_checked": [
+              "Title",
+              "Significance",
+              "Abstract",
+              "Results",
+              "Table 1",
+              "Discussion",
+              "Materials and Methods"
+            ],
+            "terms_checked": {
               "effort": 0,
               "reward circuitry": 0,
               "effort circuitry": 0,
               "anhedonia": 0
-            }
+            },
+            "closest_passage": "Sexual arousal and arousal in sleep appear in the right anterior insula, and arousal in stress disorders in the left anterior insula.",
+            "closest_passage_locus": "PMC11831115 (Sabat et al., 2025) :: Results (Table 1 discussion — arousal meta-analysis only; zero reward/effort circuitry analysis)"
           }
         },
         {
@@ -365,7 +462,7 @@
           "verdict": "verified",
           "settling_passage": "Analyses were based on all 916 randomized participants (730 [79.7%] men and 186 [20.3%] women; mean [range] age 45.2 [21–80] years), || Treatment dropout was higher in PE (254 participants [55.8%]) than in CPT (215 participants [46.6%]; P < .01).",
           "source_locus": "Schnurr et al. (2022), JAMA Netw Open 5(1):e2136921 | DOI 10.1001/jamanetworkopen.2021.36921 | PMID 35044471 | PMC8771295 :: Abstract (Results)",
-          "absence_search_proof": null
+          "search_record": null
         }
       ],
       "co_citation_flag": true,
@@ -380,18 +477,26 @@
           "claim_id": "CLM-25",
           "independent_primary_sources": 1,
           "rationale": "Secondary-source distortion / attribution failure. Antos et al. (2024), Diseases 12(9):216 (DOI 10.3390/diseases12090216, PMID 39329885, PMC11431799; CrossRef HTTP 200) resolves and summarizes Davis et al. (2020), BUT full-text XML inspection shows Antos (2024) misstates session frequency as \"twice a week for 16 weeks\" (not weekly) and omits \"90-minute\" (the sole \"90-minute\" match in PMC11431799 refers to VR-GET [Ref 65]). Thus Ref 976 does not substantiate the \"weekly 90-minute\" claim. Checking the primary trial directly—Davis et al. (2020), Psychol Trauma 12(8):904-912 (DOI 10.1037/tra0000564, PMID 32309986; CrossRef HTTP 200; paywalled abstract only) plus ClinicalTrials.gov NCT02234622—confirms the underlying facts: N=209 (91.4% veterans), 16-week 90-minute weekly HYP vs WLP, significant post-treatment gains (CAPS-5 MD=-5.4, d=0.46, p<.001; PCL-5 MD=-6.0, p=.001) lost at 7-month follow-up (CAPS-5 MD=-0.9, p=.603; PCL-5 MD=-1.0, p=.682). Must replace secondary review Ref 976 with primary Davis et al. (2020) / NCT02234622; also note single primary trial (n=1).",
-          "verdict": "unsupported_leap",
+          "verdict": "contradicted",
           "settling_passage": "Davis et al. conducted a study involving 209 participants, mostly veterans, who had been diagnosed with PTSD. They were randomly assigned to either a yoga program (HYP) or a walking and teaching program (WLP), attending sessions twice a week for 16 weeks. || significantly more than the WLP at treatment end (mean difference = -5.4, effect size = 0.46, p < .001), but not at 7-month follow up (mean difference = -0.9, p = .603).",
-          "source_locus": "Cited secondary review Antos et al. (2024) Diseases 12(9):216 DOI 10.3390/diseases12090216 (PMID 39329885, PMC11431799 :: Body — misstates 'twice a week' and omits '90-minute') vs. uncited primary RCT Davis et al. (2020) DOI 10.1037/tra0000564 (PMID 32309986 :: Abstract)",
-          "absence_search_proof": {
-            "source_id": "PMC11431799 (Antos et al., 2024 secondary review)",
-            "corpus_scope": "pmc_oa_fulltext",
-            "text_char_length": 162679,
-            "term_hit_counts": {
+          "source_locus": "Cited secondary review Antos et al. (2024) Diseases 12(9):216 DOI 10.3390/diseases12090216 (PMID 39329885, PMC11431799 :: Body — directly states 'twice a week for 16 weeks', contradicting claimed 'weekly 90-minute') vs. uncited primary RCT Davis et al. (2020) DOI 10.1037/tra0000564 (PMID 32309986 :: Abstract)",
+          "search_record": {
+            "source_id": "PMC11431799 (Antos et al., 2024, Diseases 12(9):216 — cited secondary review)",
+            "fulltext_version": "PMC Open Access BioC JSON (VoR Sep 2024, PMID 39329885 / PMC11431799) — 162,679 chars, retrieved 2026-12-29",
+            "sections_checked": [
+              "Title",
+              "Abstract",
+              "Body (Yoga / Complementary Therapies)",
+              "Tables",
+              "References"
+            ],
+            "terms_checked": {
               "90-min yoga": 0,
               "weekly 90-minute": 1,
               "twice a week for 16 weeks": 1
-            }
+            },
+            "closest_passage": "They were randomly assigned to either a yoga program (HYP) or a walking and teaching program (WLP), attending sessions twice a week for 16 weeks.",
+            "closest_passage_locus": "PMC11431799 (Antos et al., 2024) :: Body (secondary distortion of Davis et al., 2020 schedule; sole 'weekly 90-minute' hit refers to VR-GET, not yoga)"
           }
         },
         {
@@ -401,7 +506,7 @@
           "verdict": "verified",
           "settling_passage": "Among 272 veterans screening positive for ≥1 MH problem(s), 45% who received veteran peer telephone motivational coaching versus 46% of control participants initiated MH treatment (primary outcome) (hazard ratio: 1.09, 95% CI: 0.76‐1.57), representing no between‐group differences.",
           "source_locus": "Seal et al. (2021), J Rural Health 37(4):788-800 | DOI 10.1111/jrh.12582 | PMID 33978989 | PMC8519064 :: Abstract (Findings)",
-          "absence_search_proof": null
+          "search_record": null
         },
         {
           "claim_id": "CLM-27",
@@ -410,7 +515,7 @@
           "verdict": "verified",
           "settling_passage": "As several authors have noted, the “crossed” design raises additional problems: contamination between treatments, and differential therapist allegiance to the treatments. || Only one (3%) of 39 studies measured therapist treatment allegiance.",
           "source_locus": "Falkenstrom et al. (2013), J Clin Psychiatry 74(5):482-491 | DOI 10.4088/JCP.12r07848 | PMID 23146326 | PMC3683365 :: Introduction & Results",
-          "absence_search_proof": null
+          "search_record": null
         },
         {
           "claim_id": "CLM-28",
@@ -419,7 +524,7 @@
           "verdict": "verified",
           "settling_passage": "However, with few clusters (3–6), small cluster sizes (5–10), and small ICC (≤0.05) this model underestimates Type I error rates and there is no optimal model. || provided good control of Type I error rates (model 3: mean Type I error 0.045 (SD 0.016) and model 4: mean Type I error 0.044 (SD 0.014))",
           "source_locus": "Candlish et al. (2018), BMC Med Res Methodol 18(1):105 | DOI 10.1186/s12874-018-0559-x | PMID 30314463 | PMC6186141 :: Abstract & Results (Type I Error)",
-          "absence_search_proof": null
+          "search_record": null
         },
         {
           "claim_id": "CLM-29",
@@ -428,7 +533,7 @@
           "verdict": "verified",
           "settling_passage": "Intent-to-treat linear mixed-effects models showed no significant differences between the PA and nPA conditions on change in PTSD severity. || At post-treatment, 80.0% in the PA, and 82.7% in the nPA condition no longer met the diagnostic criteria for PTSD. || PTSD symptom severity decreased over time (p < .0001); however, there were no significant differences between the experimental conditions.",
           "source_locus": "Voorendonk et al. (2023) Front Psychol DOI 10.3389/fpsyg.2023.1215250 (PMID 37546473, PMC10400339 :: Abstract Results) & Young-McCaughan et al. (2022) Cogn Behav Ther DOI 10.1080/16506073.2021.2001689 (PMID 35001842 :: Abstract)",
-          "absence_search_proof": null
+          "search_record": null
         },
         {
           "claim_id": "CLM-30",
@@ -437,7 +542,7 @@
           "verdict": "verified",
           "settling_passage": "\"curr_mechanic\": { \"beta\": -0.49339, \"se\": 0.21846, \"t\": -2.2585, \"p\": 0.023932, \"ci_low\": -0.92157, \"ci_high\": -0.06521 } || \"vet_x_mech\": { \"beta\": 0.29825, \"se\": 0.52455, \"t\": 0.5686, \"p\": 0.569646, \"ci_low\": -0.72986, \"ci_high\": 1.32636 } || \"curr_gross_physical_labor_z\": { \"beta\": 0.15226, \"se\": 0.04623, \"t\": 3.2938, \"p\": 0.000991, \"ci_low\": 0.06166, \"ci_high\": 0.24287 }",
           "source_locus": "data/processed/results_summary.json :: nhanes_summary.model4_all_employed_adults_vet_x_mech.phq9_total_weighted (n = 12,732)",
-          "absence_search_proof": null
+          "search_record": null
         }
       ],
       "co_citation_flag": true,
@@ -456,25 +561,34 @@
       "verdict": "verified",
       "settling_passage": "C-T animals had a significantly higher ratio than the NC-T rats [F(1, 28) = 5.57; p = 0.026]. || Specifically, C-T animals spent 140% more time than NC-T rats in proximity to the targeted well (see Figure 3B).",
       "source_locus": "Lambert et al. (2014), Front Behav Neurosci 8:124 | DOI 10.3389/fnbeh.2014.00124 | PMID 24808837 | PMC4009413 :: Results (Hormone Metabolites & DLM Probe Trial)",
-      "absence_search_proof": null
+      "search_record": null
     },
     {
       "hypothesis_id": "f18805e8",
       "claim_id": "CLM-02",
       "independent_primary_sources": 1,
       "rationale": "Both DOIs resolve CrossRef HTTP 200 and OA PMC full texts were audited: James et al. (2015), 10.1177/0956797615583071, PMID 26133572, PMCID PMC4526368 (Psychol Sci 26(8):1201-1215); Hayes, VanElzakker, & Shin (2012), 10.3389/fnint.2012.00089, PMID 23087624, PMCID PMC3466464 (Front Integr Neurosci 6:89). James et al. (2015) Experiment 2 (N=72 healthy volunteers, 64% students, experimental trauma film 24 h prior) supports only the negative boundary condition: Tetris-only (no reactivation) did not reduce intrusions vs no-task control (t(30.03)=1.01, p=.32; secondary t(68)=0.36, p=.72), whereas reactivation-plus-Tetris outperformed Tetris-only (t(27.96)=2.52, p=.02, d=0.84) and reactivation-only (t(25.68)=3.32, p=.003, d=1.11). However, neither cited paper tests or demonstrates 'acute in-session attentional absorption and rumination interruption' from 'un-cued bimanual/visuospatial engagement': PMC4526368 has 0 hits each for 'rumination', 'absorption', and 'bimanual'; PMC3466464 (a narrative review of PTSD threat-bias neurocognition) has 0 hits each for 'visuospatial', 'absorption', 'bimanual', and 'reconsolidation', and only 1 passing hit for 'rumination' (citing Williams et al., 2007 on overgeneral autobiographical memory). Also generalizes healthy trauma-film analogue to chronic PTSD. Quarantine the unsupported mechanistic attribution.",
-      "verdict": "unsupported_leap",
-      "settling_passage": "a Tetris-only group played Tetris 24 hr after trauma-film viewing without the memory-reactivation task, || or between the no-task control group and the Tetris-only group, t(30.03) = 1.01, p = .32. || reactivation-plus-Tetris group had significantly fewer intrusive memories than the Tetris-only group, t(27.96) = 2.52, p = .02, d = 0.84, as well as the reactivation-only group, t(25.68) = 3.32, p = .003, d = 1.11",
-      "source_locus": "James et al. (2015), Psychol Sci 26(8):1201-1215 | DOI 10.1177/0956797615583071 | PMID 26133572 | PMC4526368 :: Experiment 2 Method & Results (checked alongside Hayes et al., 2012, PMID 23087624, PMC3466464)",
-      "absence_search_proof": {
-        "source_id": "PMC4526368 (James et al., 2015)",
-        "corpus_scope": "pmc_oa_fulltext",
-        "text_char_length": 48169,
-        "term_hit_counts": {
+      "verdict": "not_found",
+      "settling_passage": null,
+      "source_locus": "James et al. (2015) DOI 10.1177/0956797615583071 (PMID 26133572, PMC4526368) & Hayes, VanElzakker, & Shin (2012) DOI 10.3389/fnint.2012.00089 (PMID 23087624, PMC3466464) :: Full-text negative search",
+      "search_record": {
+        "source_id": "PMC4526368 (James et al., 2015, Psychol Sci 26(8):1201-1215)",
+        "fulltext_version": "PMC Open Access BioC JSON (VoR 2015, PMID 26133572 / PMC4526368; companion PMC3466464 also audited) — 48,169 chars, retrieved 2026-12-29",
+        "sections_checked": [
+          "Title",
+          "Abstract",
+          "Introduction",
+          "Experiment 1 & 2 Methods",
+          "Experiment 1 & 2 Results",
+          "General Discussion"
+        ],
+        "terms_checked": {
           "rumination": 0,
           "absorption": 0,
           "bimanual": 0
-        }
+        },
+        "closest_passage": "a Tetris-only group played Tetris 24 hr after trauma-film viewing without the memory-reactivation task, || or between the no-task control group and the Tetris-only group, t(30.03) = 1.01, p = .32. || reactivation-plus-Tetris group had significantly fewer intrusive memories than the Tetris-only group, t(27.96) = 2.52, p = .02, d = 0.84, as well as the reactivation-only group, t(25.68) = 3.32, p = .003, d = 1.11",
+        "closest_passage_locus": "PMC4526368 (James et al., 2015) :: Experiment 2 Method & Results (negative boundary condition for Tetris-only without reactivation; zero test of rumination interruption or bimanual absorption)"
       }
     },
     {
@@ -485,7 +599,7 @@
       "verdict": "verified",
       "settling_passage": "Following participation in preparatory treatments, 94/391 (24%) of veterans engaged in a subsequent trauma-focused EBP (CPT or PE). || decreases on the PTSD Checklist for DSM-5 (PCL-5), F(1,3009) = 10.89, p = .001, and Patient Health Questionnaire-9 measure of depressive symptoms F(1,3688) = 6.74, p = .010.",
       "source_locus": "Dedert et al. (2020/2021), Psychol Serv 18(4):651-662 | DOI 10.1037/ser0000425 | PMID 32852996 | PMC8514108 :: Abstract & Results",
-      "absence_search_proof": null
+      "search_record": null
     },
     {
       "hypothesis_id": "f18805e8",
@@ -495,26 +609,31 @@
       "verdict": "verified",
       "settling_passage": "Among 272 veterans screening positive for ≥1 MH problem(s), 45% who received veteran peer telephone motivational coaching versus 46% of control participants initiated MH treatment (primary outcome) (hazard ratio: 1.09, 95% CI: 0.76‐1.57), representing no between‐group differences.",
       "source_locus": "Seal et al. (2021), J Rural Health 37(4):788-800 | DOI 10.1111/jrh.12582 | PMID 33978989 | PMC8519064 :: Abstract (Findings)",
-      "absence_search_proof": null
+      "search_record": null
     },
     {
       "hypothesis_id": "f18805e8",
       "claim_id": "CLM-05",
       "independent_primary_sources": 1,
       "rationale": "Inline-unresolved identifier resolved via CrossRef/PubMed/PMC: Taibi, Landis, & Vitiello (2013), 10.5664/jcsm.2482, PMID 23493815, PMCID PMC3578686 (J Clin Sleep Med 9(3):217-225; non-OA full text—only abstract available via NCBI PMC efetch, length 3,376 chars). Abstract confirms low wake specificity in n=16 community-dwelling older women (mean age 69.4 +/- 8.1 yrs) with insomnia over 8 nights of concurrent PSG and actigraphy: sensitivity=96.1%, wake specificity=36.4% (single point estimate), agreement=75.4%, sleep PV=74.7%, wake PV=80.2% (accuracy declined below 73% sleep efficiency). However, the claimed '36%-63%' range is NOT substantiated in Taibi et al. (2013)'s abstract (0 hits for '63'; suspiciously equals the complement 100%-36.4%=63.6% wake-misclassification rate, or an uncited external study). Independently checked Marino et al. (2013, Sleep, N=77) also reports low wake specificity of 32.9%, not 63%. Additionally, Taibi et al. generalizes n=16 older women to veteran PTSD insomnia broadly, and the paywalled full-text PDF must be manually dropped to rule out any secondary threshold table containing 63%. Quarantine the '36%-63%' upper bound.",
-      "verdict": "unsupported_leap",
-      "settling_passage": "Subjects were 16 community-dwelling older women (mean age 69.4 ± 8.1) with insomnia who underwent 8 nights of concurrent actigraphy and PSG. || Epoch-by-epoch analysis showed high sensitivity (96.1%), low specificity (36.4%), and modest values on agreement (75.4%) and predictive values of sleep (74.7%) and wake (80.2%).",
-      "source_locus": "Taibi, Landis, & Vitiello (2013), J Clin Sleep Med 9(3):217-225 | DOI 10.5664/jcsm.2482 | PMID 23493815 | PMC3578686 (non-OA) :: PubMed Official Abstract",
-      "absence_search_proof": {
-        "source_id": "PMID:23493815 Abstract (Taibi et al., 2013)",
-        "corpus_scope": "pubmed_abstract",
-        "text_char_length": 1869,
-        "term_hit_counts": {
+      "verdict": "not_found",
+      "settling_passage": null,
+      "source_locus": "Taibi, Landis, & Vitiello (2013), J Clin Sleep Med 9(3):217-225 | DOI 10.5664/jcsm.2482 | PMID 23493815 (PMC3578686 non-OA) :: Abstract negative search for claimed 63% upper bound",
+      "search_record": {
+        "source_id": "PMID:23493815 (Taibi, Landis, & Vitiello, 2013, J Clin Sleep Med 9(3):217-225)",
+        "fulltext_version": "PubMed Official Abstract XML (PMID 23493815; PMC3578686 excluded from PMC Open Access subset — publisher full text paywalled) — 1,869 chars, retrieved 2026-12-29",
+        "sections_checked": [
+          "Title",
+          "PubMed Official Abstract (full text non-OA / paywalled)"
+        ],
+        "terms_checked": {
           "63%": 0,
           "63": 0,
           "veteran": 0,
           "PTSD": 0
-        }
+        },
+        "closest_passage": "Subjects were 16 community-dwelling older women (mean age 69.4 ± 8.1) with insomnia who underwent 8 nights of concurrent actigraphy and PSG. || Epoch-by-epoch analysis showed high sensitivity (96.1%), low specificity (36.4%), and modest values on agreement (75.4%) and predictive values of sleep (74.7%) and wake (80.2%).",
+        "closest_passage_locus": "PMID:23493815 (Taibi et al., 2013) :: PubMed Official Abstract (single point estimate wake specificity 36.4% in n=16 older women; no 63% upper bound)"
       }
     },
     {
@@ -522,19 +641,24 @@
       "claim_id": "CLM-06",
       "independent_primary_sources": 1,
       "rationale": "Inline-unresolved identifiers resolved via CrossRef/PubMed: Stalder et al. (2016), 10.1016/j.psyneuen.2015.10.010, PMID 26563991 (Psychoneuroendocrinology 63:414-432, isOA=N) and Stalder et al. (2022), 10.1016/j.psyneuen.2022.105946, PMID 36252387 (Psychoneuroendocrinology 146:105946, isOA=N). CO-CITATION FLAG: Neither cited paper is a primary empirical reliability table—both are consensus guidelines/updates from the same expert panel (2022 evaluates adherence to 2016). The quantitative threshold ('~6 days for CARi vs 2 days for AUCg') originates from a SINGLE uncited primary empirical study, Hellhammer et al. (2007), 10.1016/j.psyneuen.2006.10.005, PMID 17127010 (Psychoneuroendocrinology 32(1):80-86), whose abstract explicitly concludes 'from two (AUC(t)) to six (AUC(i)) days are necessary to achieve reliable trait measures.' Note also the formula terminology shift (AUC(t) -> AUCg) and that Stalder et al. (2016) recommends >=2 consecutive weekdays as a pragmatic minimum rather than mandating 6 days. Because the quantitative threshold cites two linked consensus reviews rather than >=2 independent primary empirical tables (and both consensus PDFs are paywalled), co_citation_flag is set true and this claim is graded unsupported_leap until Hellhammer (2007) plus a second independent primary empirical dataset (e.g., Segerstrom et al., 2014 / Almeida et al., 2009) are verified from full texts.",
-      "verdict": "unsupported_leap",
-      "settling_passage": "Consensus guidelines are presented on central aspects of CAR assessment, including objective control of sampling accuracy/adherence, participant instructions, covariate accounting, sampling protocols, quantification strategies as well as reporting and interpreting of CAR data. || from two (AUC(t)) to six (AUC(i)) days are necessary to achieve reliable trait measures, since state factors bias data from a single day.",
-      "source_locus": "Stalder et al. (2016) DOI 10.1016/j.psyneuen.2015.10.010 (PMID 26563991) & Stalder et al. (2022) DOI 10.1016/j.psyneuen.2022.105946 (PMID 36252387) :: PubMed Abstracts (co-citation traced to single primary study Hellhammer et al., 2007, PMID 17127010)",
-      "absence_search_proof": {
-        "source_id": "PMID:26563991 Abstract (Stalder et al., 2016)",
-        "corpus_scope": "pubmed_abstract",
-        "text_char_length": 1808,
-        "term_hit_counts": {
+      "verdict": "not_found",
+      "settling_passage": null,
+      "source_locus": "Stalder et al. (2016) DOI 10.1016/j.psyneuen.2015.10.010 (PMID 26563991) & Stalder et al. (2022) DOI 10.1016/j.psyneuen.2022.105946 (PMID 36252387) :: Abstract negative search (co-citation traced to uncited Hellhammer et al., 2007, PMID 17127010)",
+      "search_record": {
+        "source_id": "PMID:26563991 (Stalder et al., 2016, Psychoneuroendocrinology 63:414-432)",
+        "fulltext_version": "PubMed Official Abstract XML (PMID 26563991 & companion PMID 36252387; both publisher full texts paywalled) — 1,808 chars, retrieved 2026-12-29",
+        "sections_checked": [
+          "Title",
+          "PubMed Official Abstract (full text paywalled; cross-checked Hellhammer et al., 2007 PMID 17127010 abstract)"
+        ],
+        "terms_checked": {
           "6 days": 0,
           "six days": 0,
           "AUCg": 0,
           "AUCi": 0
-        }
+        },
+        "closest_passage": "Consensus guidelines are presented on central aspects of CAR assessment, including objective control of sampling accuracy/adherence, participant instructions, covariate accounting, sampling protocols, quantification strategies as well as reporting and interpreting of CAR data.",
+        "closest_passage_locus": "PMID:26563991 (Stalder et al., 2016) :: PubMed Official Abstract (consensus guideline scope; primary 2-vs-6-day figure lives in uncited Hellhammer et al., 2007, PMID 17127010)"
       }
     },
     {
@@ -543,17 +667,23 @@
       "independent_primary_sources": 2,
       "rationale": "Unpinned Workbench reference 'PMC DSM-5 PTSD symptom dimensions [Ref 862]' provides no DOI, PMID, PMCID, or author/year and could not be located in local exports or cosci_run1_snapshot.md. The underlying PCL-5/DSM-5 Criterion D partition into Negative Affect (D1-D4) vs. Anhedonia (D5-D7: loss of interest, social detachment, restricted positive affect) IS independently supported by 2 CrossRef-verified (HTTP 200) primary studies: Liu et al. (2014), J Anxiety Disord 28(4):345-351 (10.1016/j.janxdis.2014.03.008; cross-sectional earthquake survivors) and Armour et al. (2015), J Psychiatr Res 61:106-113 (10.1016/j.jpsychires.2014.10.012; cross-sectional U.S. veterans N=1,484 and undergraduates N=497). However, because Ref 862 itself has no verifiable identifier and neither CrossRef-checked paper above establishes longitudinal veteran psychosocial impairment in primary full text, the attribution remains unverified_identifier pending explicit citation pinning and primary longitudinal verification.",
       "verdict": "unverified_identifier",
-      "settling_passage": "\"source_citation\": \"PMC DSM-5 PTSD symptom dimensions [Ref 862]\", \"doi_or_pmid\": \"Ref 862 (verify Liu et al. 2014 / Armour et al. 2015 6-factor anhedonia model)\" || Results indicated that a six-factor model comprised of intrusion, avoidance, negative affect, anhedonia, dysphoric arousal, and anxious arousal factors emerged as the best fitting model.",
-      "source_locus": "workbench_exports/runs/RUN-20261222-02/provenance_ledger.json :: CLM-07 (unpinned Workbench [Ref 862]; underlying 6-factor model independently confirmed in Liu et al., 2014, DOI 10.1016/j.janxdis.2014.03.008, PMID 24792723)",
-      "absence_search_proof": {
-        "source_id": "provenance_ledger.json (CLM-07 unpinned Ref 862)",
-        "corpus_scope": "local_artifact",
-        "text_char_length": 22184,
-        "term_hit_counts": {
+      "settling_passage": null,
+      "source_locus": "workbench_exports/runs/RUN-20261222-02/provenance_ledger.json :: CLM-07 (unpinned Workbench citation '[Ref 862]' with zero DOI/PMID/PMCID/author)",
+      "search_record": {
+        "source_id": "workbench_exports/runs/RUN-20261222-02/provenance_ledger.json (CLM-07 [Ref 862])",
+        "fulltext_version": "Local Workbench Run-02 provenance_ledger.json (captured 2026-12-22; checked against local run exports) — 22,184 chars, retrieved 2026-12-29",
+        "sections_checked": [
+          "provenance_ledger.json :: CLM-07",
+          "RUN-20261222-01/cosci_run1_snapshot.md",
+          "RUN-20261222-02/traceable_report.md"
+        ],
+        "terms_checked": {
           "PMC4": 0,
           "10.1016/j.janxdis.2014.03.008": 0,
           "24792723": 0
-        }
+        },
+        "closest_passage": "\"source_citation\": \"PMC DSM-5 PTSD symptom dimensions [Ref 862]\", \"doi_or_pmid\": \"Ref 862 (verify Liu et al. 2014 / Armour et al. 2015 6-factor anhedonia model)\"",
+        "closest_passage_locus": "workbench_exports/runs/RUN-20261222-02/provenance_ledger.json :: CLM-07 (verbatim unpinned citation string; underlying 6-factor anhedonia model confirmed separately in Liu et al., 2014, PMID 24792723)"
       }
     },
     {
@@ -561,19 +691,29 @@
       "claim_id": "CLM-08",
       "independent_primary_sources": 0,
       "rationale": "Both DOIs resolve on CrossRef (HTTP 200), but the claim fails full-text entailment and triggers co_citation_flag: (1) Jia et al. (10.1038/s41398-023-02388-4; PMID 36977676; PMC10050320) was published 2023-03-28 (NOT 2022) and is a monetary risk/ambiguity gain/loss fMRI task in N=48 male combat veterans (CAPS-IV)—NOT an effort-based reward task ('effort' appears once as generic prose; 'quadratic' appears 0 times). In ventral striatum, Jia et al. found a shift from monotonic value-encoding in controls (t(28)=3.4, p<0.01) to U-shaped saliency-encoding in PTSD (t(18)=2.7, p<0.05; 'enhanced representations of the saliency of gains and losses'), rather than simple blunting; diminished activity occurred in vmPFC during uncertain-option valuation, driven by numbing/anhedonia symptoms. (2) Hayes, VanElzakker & Shin (2012; 10.3389/fnint.2012.00089; PMC3466464) is a secondary review citing Elman et al. (2005; 10.1016/j.psychres.2005.04.002, HTTP 200) and Elman et al. (2009)—not a primary empirical table. Thus, 0 independent primary empirical tables in the cited pair substantiate effort discounting or quadratic effort discounting.",
-      "verdict": "unsupported_leap",
-      "settling_passage": "made a series of choices between sure and uncertain monetary gains and losses. || Activity in the ventromedial prefrontal cortex (vmPFC) during valuation of uncertain options was associated with PTSD symptoms, an effect which was consistent for gains and losses, and specifically driven by numbing",
-      "source_locus": "Jia et al. (2023), Transl Psychiatry 13:103 | DOI 10.1038/s41398-023-02388-4 | PMID 36977676 | PMC10050320 :: Abstract & Results (monetary risk/ambiguity fMRI task, not effort discounting)",
-      "absence_search_proof": {
-        "source_id": "PMC10050320 (Jia et al., 2023)",
-        "corpus_scope": "pmc_oa_fulltext",
-        "text_char_length": 47246,
-        "term_hit_counts": {
+      "verdict": "not_found",
+      "settling_passage": null,
+      "source_locus": "Jia et al. (2023), Transl Psychiatry 13:103 | DOI 10.1038/s41398-023-02388-4 | PMID 36977676 | PMC10050320 :: Full-text negative search for effort discounting",
+      "search_record": {
+        "source_id": "PMC10050320 (Jia et al., 2023, Transl Psychiatry 13:103)",
+        "fulltext_version": "PMC Open Access BioC JSON (VoR 2023-03-28, PMID 36977676 / PMC10050320) — 47,246 chars, retrieved 2026-12-29",
+        "sections_checked": [
+          "Title",
+          "Abstract",
+          "Introduction",
+          "Materials and Methods",
+          "Results",
+          "Discussion",
+          "Tables & Figures"
+        ],
+        "terms_checked": {
           "quadratic": 0,
           "effort discounting": 0,
           "effort-based": 0,
           "willingness to expend": 0
-        }
+        },
+        "closest_passage": "made a series of choices between sure and uncertain monetary gains and losses. || Activity in the ventromedial prefrontal cortex (vmPFC) during valuation of uncertain options was associated with PTSD symptoms, an effect which was consistent for gains and losses, and specifically driven by numbing",
+        "closest_passage_locus": "PMC10050320 (Jia et al., 2023) :: Abstract & Results (monetary risk/ambiguity choice fMRI task — not an effort-discounting paradigm)"
       }
     },
     {
@@ -583,15 +723,24 @@
       "rationale": "DOI mismatch and causal/population leap: (1) Cited DOI 10.3389/fpsyt.2023.1207633 returns CrossRef HTTP 404 (wrong journal code 'fpsyt'); the valid DOI is 10.3389/fpsyg.2023.1207633 (HTTP 200; Front Psychol, PMID 37492451, PMC10363688, Walter et al., 2023). Full text of PMC10363688 confirms PCL-5 rebound in n=20 probable-PTSD veterans (of N=74) after the 1-week NVSSC (estimated marginal means controlling for medication: 43.15 pre -> 19.39 post, MD=-23.76, p<0.001 -> 41.57 at 3 months, rebound MD=+22.18, p=0.005; pre-to-3mo MD=-1.58, p=1.00). (2) Walter et al. (2023b) is BMC Psychiatry 23 (2023-02-17), 10.1186/s12888-022-04452-7 (HTTP 200; PMC9936467; PMID 36805672)—not Frontiers or JAMA Network Open—and enrolled N=96 U.S. active-duty service members with primary MDD (not veterans; Otis et al., 2024, 10.1037/tra0001673, analyzed the comorbid MDD-PTSD subgroup n=58/95). PMC9936467 confirms n=38/96 (39.6%) completed a second round during follow-up (28 repeated, 10 switched). However, because the cited DOI is HTTP 404, the population shifts from veterans/PTSD to active-duty MDD, and linking 38/96 repeat sessions to 3-month maintenance is undermined by the trial's own null follow-up session-dose models (see CLM-10), this claim is graded unsupported_leap and must be quarantined pending correction.",
       "verdict": "unsupported_leap",
       "settling_passage": "For both groups, significant benefits were shown during the program but rebounded by the 3-month follow-up. || Among those who participated in a second round of intervention during the follow-up period (n = 38), 28 repeated their randomized intervention (25 surf; 3 hike) and 10 selected their non-randomized intervention (8 switched to surf; 2 switched to hike).",
-      "source_locus": "Walter et al. (2023a) valid DOI 10.3389/fpsyg.2023.1207633 (cited fpsyt 404) | PMID 37492451 | PMC10363688 :: Abstract (Results) & Walter et al. (2023b) DOI 10.1186/s12888-022-04452-7 | PMID 36805672 | PMC9936467 :: Results (MDD active-duty sample)",
-      "absence_search_proof": {
-        "source_id": "PMC9936467 (Walter et al., 2023b MDD RCT)",
-        "corpus_scope": "pmc_oa_fulltext",
-        "text_char_length": 53538,
-        "term_hit_counts": {
+      "source_locus": "Walter et al. (2023a) valid DOI 10.3389/fpsyg.2023.1207633 (cited fpsyt 404) | PMID 37492451 | PMC10363688 :: Abstract (Results) & Walter et al. (2023b) DOI 10.1186/s12888-022-04452-7 | PMID 36805672 | PMC9936467 :: Results (active-duty MDD sample, not veteran PTSD)",
+      "search_record": {
+        "source_id": "PMC9936467 (Walter et al., 2023b, BMC Psychiatry 23 — active-duty MDD RCT)",
+        "fulltext_version": "PMC Open Access BioC JSON (VoR 2023, PMID 36805672 / PMC9936467; companion PMC10363688 also audited) — 53,538 chars, retrieved 2026-12-29",
+        "sections_checked": [
+          "Title",
+          "Abstract",
+          "Methods",
+          "Results",
+          "Tables 1-4",
+          "Discussion"
+        ],
+        "terms_checked": {
           "PCL-5": 0,
           "10.3389/fpsyt.2023.1207633": 0
-        }
+        },
+        "closest_passage": "This study compared two activity-based interventions, Surf Therapy and Hike Therapy, on depression outcomes among 96 active duty service members with MDD.",
+        "closest_passage_locus": "PMC9936467 (Walter et al., 2023b) :: Abstract (Methods — active-duty MDD primary endpoint; zero PCL-5 measurement)"
       }
     },
     {
@@ -602,7 +751,7 @@
       "verdict": "verified",
       "settling_passage": "Time × Sessions Attended −1.56 [−3.06, −0.05] .043 −0.42 [−1.72, 0.88] .518 || Time × Sessions Attended −0.58 [−1.46, 0.30] .191 −0.13 [−0.83, 0.57] .702",
       "source_locus": "Walter et al. (2023b), BMC Psychiatry 23 | DOI 10.1186/s12888-022-04452-7 | PMID 36805672 | PMC9936467 :: Table 2 (MADRS) & Table 3 (PHQ-9), Postprogram to 3-Month Follow-Up",
-      "absence_search_proof": null
+      "search_record": null
     },
     {
       "hypothesis_id": "939c2375",
@@ -612,24 +761,34 @@
       "verdict": "verified",
       "settling_passage": "Shaping the physical world to our ends through the left PF technical-cognition area || Technical reasoning refers to the ability of reasoning about the physical properties of objects and is nurtured by implicit mechanical knowledge acquired through interactions with objects.",
       "source_locus": "Osiurak et al. (2025), eLife (preprint 10.1101/2024.01.02.573935; VoR 10.7554/eLife.94578) | PMID 40243287 | PMC12005713 :: Title & Introduction",
-      "absence_search_proof": null
+      "search_record": null
     },
     {
       "hypothesis_id": "939c2375",
       "claim_id": "CLM-12",
       "independent_primary_sources": 0,
       "rationale": "All 4 DOIs return CrossRef HTTP 200 (with year error: Jo & Baek is May 2024, Heliyon 10(9):e30861, NOT 2023), but the comparative claim is directly REFUTED by primary full texts: (1) Tekavec et al. (2024; PMC11300662; 10.1038/s41598-024-68846-1) is a serum biomarker case series in n=92 HAVS patients with 0 occurrences of 'sleep' or 'insomnia' (only 1 staging question mentioning nocturnal finger numbness/tingling). (2) Heo et al. (2013; PMC3923362; 10.1186/2052-4374-25-41; N=7,112 KWCS) Table 2 shows vibration is NON-SIGNIFICANT (3.9% vs 3.1%, p=0.127), noise is significant (4.3% vs 3.0%, p=0.005), and ORGANIC SOLVENTS have a LARGER bivariate sleep-disturbance difference (6.0% vs 3.1%, p=0.001); Table 3 pools physical factors together (vibration+noise+heat+cold; Model III OR=1.47, 95% CI 1.05-2.07; Model II NS OR=1.31) and chemical factors together (Model III OR=1.13, 0.77-1.64 NS), without isolating noise or vibration against solvents. (3) Sun et al. (2024; PMC10976002; 10.3390/toxics12030222; N=4,131 NHANES adults) reports POSITIVE, statistically significant associations between urinary VOC/solvent metabolites (top hit AMCC, a DMF solvent metabolite) and both short sleep duration (OR=1.47, 95% CI 1.08-2.02) and trouble sleeping (OR=1.69, 95% CI 1.28-2.22), confirmed in WQS/QGC mixture models. (4) Jo & Baek (2024; PMC11107223; 10.1016/j.heliyon.2024.e30861; N=1,285 workers) tests chronic noise-induced hearing loss (NIHL)->sleep disorder (beta=0.263, p<0.001), not acute manual-tool acoustic exposure. Cross-study ranking is invalid and contradicts primary tables; recommend immediate entry in memory/negative_results.md (not edited by auditor).",
-      "verdict": "fabricated_or_refuted",
-      "settling_passage": "This study was of case series design and involved 92 patients diagnosed with hand-arm vibration injury. || Vibration Unexposed 5324 74.9 5158 96.9 166 3.1 0.127 Exposed 1786 25.1 1717 96.1 69 3.9 Noise Unexposed 5288 74.4 5131 97.0 157 3.0 0.005 || Organic solvents Unexposed 6645 93.4 6437 96.9 208 3.1 0.001 Exposed 466 6.6 438 94.0 28 6.0",
-      "source_locus": "Tekavec et al. (2024) DOI 10.1038/s41598-024-68846-1 (PMID 39103464, PMC11300662 :: Methods) & Heo et al. (2013) DOI 10.1186/2052-4374-25-41 (PMID 24472113, PMC3923362 :: Table 2, Bivariate Sleep Disturbance by Exposure)",
-      "absence_search_proof": {
-        "source_id": "PMC11300662 (Tekavec et al., 2024 HAVS)",
-        "corpus_scope": "pmc_oa_fulltext",
-        "text_char_length": 35697,
-        "term_hit_counts": {
+      "verdict": "contradicted",
+      "settling_passage": "Vibration Unexposed 5324 74.9 5158 96.9 166 3.1 0.127 Exposed 1786 25.1 1717 96.1 69 3.9 Noise Unexposed 5288 74.4 5131 97.0 157 3.0 0.005 || Organic solvents Unexposed 6645 93.4 6437 96.9 208 3.1 0.001 Exposed 466 6.6 438 94.0 28 6.0",
+      "source_locus": "Heo et al. (2013), Ann Occup Environ Med 25:41 | DOI 10.1186/2052-4374-25-41 | PMID 24472113 | PMC3923362 :: Table 2 (vibration p=0.127 non-significant vs. organic solvents 6.0% vs. 3.1%, p=0.001 — direct reversal of claimed ranking)",
+      "search_record": {
+        "source_id": "PMC11300662 (Tekavec et al., 2024, Sci Rep — companion cited HAVS biomarker series)",
+        "fulltext_version": "PMC Open Access BioC JSON (VoR 2024, PMID 39103464 / PMC11300662) — 35,697 chars, retrieved 2026-12-29",
+        "sections_checked": [
+          "Title",
+          "Abstract",
+          "Introduction",
+          "Methods",
+          "Results",
+          "Tables",
+          "Discussion"
+        ],
+        "terms_checked": {
           "sleep": 0,
           "insomnia": 0
-        }
+        },
+        "closest_passage": "This study was of case series design and involved 92 patients diagnosed with hand-arm vibration injury.",
+        "closest_passage_locus": "PMC11300662 (Tekavec et al., 2024) :: Methods (serum biomarker case series in n=92 HAVS patients; zero sleep or insomnia outcomes)"
       }
     },
     {
@@ -640,7 +799,7 @@
       "verdict": "verified",
       "settling_passage": "7200 Automotive service technicians and mechanics 64.8 (57.4–72.3)† 7000–7630 Installation, Maintenance, and Repair 36.9 (34.6–39.3)† || Installation, Maintenance, and Repair (males = 46.0; females = 26.6); || or a diagnosis of posttraumatic stress disorder (1.24; 95% CI, 1.03 to 1.50) was more likely to contribute to IMR worker suicide compared with other occupations.",
       "source_locus": "Peterson et al. (2020) MMWR DOI 10.15585/mmwr.mm6903a1 (PMID 31971929, PMC7367035 :: Table 2); Sussell et al. (2023) MMWR DOI 10.15585/mmwr.mm7250a2 (PMID 38096122, PMC10727139 :: Results); Soupene et al. (2023) DOI 10.1097/JOM.0000000000002789 (PMID 36727910 :: Abstract)",
-      "absence_search_proof": null
+      "search_record": null
     },
     {
       "hypothesis_id": "03c8ebf3",
@@ -650,26 +809,35 @@
       "verdict": "verified",
       "settling_passage": "The expression of Cyp17a1 is regulated by methylation, typically showing marked interspecies differences, including repression of Cyp17a1 expression in the adrenal gland of rodents. || by the absence of 17 alpha-hydroxylase cytochrome P450 (P450c17) in adrenal glands of these rodents.",
       "source_locus": "Ohtsuki et al. (2025) Gen Comp Endocrinol DOI 10.1016/j.ygcen.2025.114661 (PMID 39761705 :: Abstract) corroborated by Keeney, Jenkins, & Waterman (1995) Endocrinology DOI 10.1210/endo.136.11.7588219 (PMID 7588219 :: Abstract)",
-      "absence_search_proof": null
+      "search_record": null
     },
     {
       "hypothesis_id": "03c8ebf3",
       "claim_id": "CLM-15",
       "independent_primary_sources": 1,
       "rationale": "WRONG PAPER / WRONG DOI MISATTRIBUTION. The cited identifier [Ref 108] (10.1101/2024.01.02.573935) returns HTTP 200 on CrossRef and OpenAlex (NOT a CrossRef 404 preprint); it is the bioRxiv preprint of Osiurak, Federico, Fournel et al. (2025), eLife, DOI 10.7554/eLife.94578 (PMID 40243287; PMC12005713), titled \"Shaping the physical world to our ends through the left PF technical-cognition area.\" Full-text audit of PMC12005713 finds 0 hits for \"delegat\", 0 hits for \"disengag\", 0 hits for \"dorsolateral/dlPFC\", and 5 hits for \"dorsal premotor\" (dPMC). Thus the cited paper does NOT substantiate the claim. The actual finding originates from a DIFFERENT, uncited 2025 paper by the same lead author: Osiurak, Bryche, Metaireau, Bluet, Gramaje, et al. (2025), NeuroImage, DOI 10.1016/j.neuroimage.2025.121527 (PMID 41106646, CrossRef HTTP 200), \"The neural basis of transactive technical cognition\" (behavioral n=30, fMRI n=29), whose abstract states that delegating a technical task to an expert partially disengages the technical reasoning network (left area PF, left IFG, dlPFC). However, the NeuroImage abstract does not explicitly confirm the exclusion clause \"rather than dorsal premotor cortex\" (paywalled; full text unavailable for check). Re-cite to DOI 10.1016/j.neuroimage.2025.121527 and remove/verify the unverified dorsal premotor exclusion clause.",
-      "verdict": "unsupported_leap",
-      "settling_passage": "Here we show that, when individuals delegate a technical task to an expert, they partially disengage the technical reasoning network (left area PF, left inferior frontal gyrus, dorsolateral prefrontal cortex) they recruit when planning to perform",
-      "source_locus": "Misattributed to cited DOI 10.1101/2024.01.02.573935 / eLife PMC12005713 (PMID 40243287); actual uncited paper is Osiurak et al. (2025), NeuroImage DOI 10.1016/j.neuroimage.2025.121527 (PMID 41106646 :: PubMed Official Abstract)",
-      "absence_search_proof": {
-        "source_id": "PMC12005713 (cited Osiurak eLife paper)",
-        "corpus_scope": "pmc_oa_fulltext",
-        "text_char_length": 132071,
-        "term_hit_counts": {
+      "verdict": "not_found",
+      "settling_passage": null,
+      "source_locus": "Cited DOI 10.1101/2024.01.02.573935 -> VoR Osiurak et al. (2025) eLife DOI 10.7554/eLife.94578 (PMID 40243287, PMC12005713) :: Wrong paper cited (delegation finding is absent from PMC12005713; lives in uncited NeuroImage DOI 10.1016/j.neuroimage.2025.121527, PMID 41106646)",
+      "search_record": {
+        "source_id": "PMC12005713 (cited Osiurak et al., 2025 eLife VoR of bioRxiv 10.1101/2024.01.02.573935)",
+        "fulltext_version": "PMC Open Access BioC JSON (eLife VoR 2025, PMID 40243287 / PMC12005713) — 132,071 chars, retrieved 2026-12-29",
+        "sections_checked": [
+          "Title",
+          "Abstract",
+          "Introduction",
+          "Results",
+          "Discussion",
+          "Materials and Methods"
+        ],
+        "terms_checked": {
           "delegat": 0,
           "disengag": 0,
           "dlPFC": 0,
           "dorsolateral": 0
-        }
+        },
+        "closest_passage": "Shaping the physical world to our ends through the left PF technical-cognition area || Technical reasoning refers to the ability of reasoning about the physical properties of objects and is nurtured by implicit mechanical knowledge acquired through interactions with objects.",
+        "closest_passage_locus": "PMC12005713 (cited Osiurak et al., 2025 eLife) :: Title & Introduction (closest passage in the actually cited paper; zero delegation/dlPFC disengagement test — that finding lives in uncited NeuroImage PMID 41106646)"
       }
     },
     {
@@ -680,7 +848,7 @@
       "verdict": "verified",
       "settling_passage": "the validity of CAR measurement critically relies on participants closely following a timed sampling schedule, beginning with the moment of awakening. || Disappointingly, results reveal little improvement in the implementation of central recommendations (especially objective time verification) in recent research.",
       "source_locus": "Stalder et al. (2016) DOI 10.1016/j.psyneuen.2015.10.010 (PMID 26563991 :: Abstract) & Stalder et al. (2022) DOI 10.1016/j.psyneuen.2022.105946 (PMID 36252387 :: Abstract)",
-      "absence_search_proof": null
+      "search_record": null
     },
     {
       "hypothesis_id": "03c8ebf3",
@@ -690,16 +858,21 @@
       "verdict": "unsupported_leap",
       "settling_passage": "SRC animals were trained for 10 days on a skilled reaching task while URC animals were trained on a simple bar pressing task. After training, microelectrode stimulation was used to derive high resolution maps of the forelimb and hindlimb representations within the motor cortex. || We conclude that repetitive motor activity alone does not produce functional reorganization of cortical maps. Instead, we propose that motor skill acquisition, or motor learning, is a prerequisite factor in driving representational plasticity in M1.",
       "source_locus": "Kleim, Barbay, & Nudo (1998) J Neurophysiol DOI 10.1152/jn.1998.80.6.3321 (PMID 9862925 :: Abstract, adult rats) & Plautz, Milliken, & Nudo (2000) DOI 10.1006/nlme.1999.3934 (PMID 10873519 :: Abstract, adult squirrel monkeys)",
-      "absence_search_proof": {
-        "source_id": "PMID:9862925 Abstract (Kleim et al., 1998)",
-        "corpus_scope": "pubmed_abstract",
-        "text_char_length": 1059,
-        "term_hit_counts": {
+      "search_record": {
+        "source_id": "PMID:9862925 (Kleim, Barbay, & Nudo, 1998, J Neurophysiol 80:3321-3325)",
+        "fulltext_version": "PubMed Official Abstract XML (PMID 9862925 & companion PMID 10873519; publisher full texts paywalled) — 1,059 chars, retrieved 2026-12-29",
+        "sections_checked": [
+          "Title",
+          "PubMed Official Abstract (animal ICMS studies; zero human/clinical sample)"
+        ],
+        "terms_checked": {
           "human": 0,
           "veteran": 0,
           "PTSD": 0,
           "weekly": 0
-        }
+        },
+        "closest_passage": "These results demonstrate that motor skill learning is associated with a reorganization of movement representations within the rodent motor cortex.",
+        "closest_passage_locus": "PMID:9862925 (Kleim et al., 1998) :: PubMed Official Abstract (explicitly rodent ICMS motor cortex)"
       }
     },
     {
@@ -709,16 +882,25 @@
       "rationale": "SEVERE SPECIES AND POPULATION MISATTRIBUTION. Claim cites \"Iturra-Mena et al. (2023)\" (no DOI/PMID supplied) for \"PRT bias mixed/null in veteran PTSD.\" Exhaustive PubMed, CrossRef, OpenAlex, and PMC audits show ZERO PTSD or veteran PRT papers by Iturra-Mena (PubMed \"Iturra-Mena[Author] AND PTSD\" = 0 hits). Both 2023 papers by Iturra-Mena are PRECLINICAL RODENT studies: (1) Iturra-Mena, Kangas, Luc, Potter, & Pizzagalli (2023), Neuropsychopharmacology 48:700-709 (DOI 10.1038/s41386-023-01532-4; PMID 36646816; PMC9938210), testing 11 rats with deep ACC/NAc electrodes on a rodent touchscreen PRT — 0 hits for \"PTSD/veteran/trauma\" and rats showed the EXPECTED reward-responsivity profile; (2) Iturra-Mena, Kangas, & Pizzagalli (2023), Int J Neuropsychopharmacol (DOI 10.1093/ijnp/pyad031; PMID 37338443; PMC10388382), testing nociceptin receptor antagonist J-113397 in rats (modulating ERP markers without altering response bias). OpenAlex check shows Der-Avakian et al. (2025, PMID 40849367, PMC12375130) matched \"veteran\" only via VA affiliation/disclosure, using a probabilistic reversal learning task. For actual human veteran reward-learning evidence, Eskelund, Karstoft, & Andersen (2018), Eur J Psychotraumatol (DOI 10.1080/20008198.2018.1446616; PMID 29707167, N=61 Danish treatment-seeking veterans on a signal-detection PRT variant) found depression-anhedonia significantly correlated with behavioral reward learning (r=-0.28, p=.032), while PTSD anhedonia cluster (r=0.29, p=.023) and emotional numbing (r=0.38, p=.003) correlated with FRN (not behavioral learning) — a nuanced cluster dissociation, not null PRT reliability. (Myers et al., 2013, PMID 24015254 used probabilistic classification, not Pizzagalli PRT.) Replace Iturra-Mena et al. (2023) immediately with primary human veteran studies and report exact cluster-level findings.",
       "verdict": "unsupported_leap",
       "settling_passage": "We trained 11 rats (5 females and 6 males) on the rodent touchscreen-based PRT and subsequently implanted them with deep electrodes in the anterior cingulate cortex (ACC) and nucleus accumbens (NAc) for local field potentials recordings during the PRT. || Relative to vehicle, the NOP antagonist modulated electrophysiological markers of reward processing but did not affect response bias toward a more frequently rewarded stimulus.",
-      "source_locus": "Iturra-Mena et al. (2023a) Neuropsychopharmacology DOI 10.1038/s41386-023-01532-4 (PMID 36646816 :: Abstract, n=11 rats) & Iturra-Mena et al. (2023b) Int J Neuropsychopharmacol DOI 10.1093/ijnp/pyad031 (PMID 37338443, PMC10388382 :: Abstract, rats)",
-      "absence_search_proof": {
-        "source_id": "PMC10388382 (Iturra-Mena et al., 2023b)",
-        "corpus_scope": "pmc_oa_fulltext",
-        "text_char_length": 13784,
-        "term_hit_counts": {
+      "source_locus": "Iturra-Mena et al. (2023a) Neuropsychopharmacology DOI 10.1038/s41386-023-01532-4 (PMID 36646816 :: Abstract, n=11 rats) & Iturra-Mena et al. (2023b) Int J Neuropsychopharmacol DOI 10.1093/ijnp/pyad031 (PMID 37338443, PMC10388382 :: Abstract, rats — misattributed to human veteran PTSD)",
+      "search_record": {
+        "source_id": "PMC10388382 (Iturra-Mena et al., 2023b, Int J Neuropsychopharmacol)",
+        "fulltext_version": "PMC Open Access BioC JSON (VoR 2023, PMID 37338443 / PMC10388382; companion PMID 36646816 abstract audited) — 13,784 chars, retrieved 2026-12-29",
+        "sections_checked": [
+          "Title",
+          "Abstract",
+          "Introduction",
+          "Methods",
+          "Results",
+          "Discussion"
+        ],
+        "terms_checked": {
           "veteran": 0,
           "PTSD": 0,
           "posttraumatic": 0
-        }
+        },
+        "closest_passage": "Relative to vehicle, the NOP antagonist modulated electrophysiological markers of reward processing but did not affect response bias toward a more frequently rewarded stimulus.",
+        "closest_passage_locus": "PMC10388382 (Iturra-Mena et al., 2023b) :: Abstract (rat pharmacology study; zero human veterans or PTSD participants)"
       }
     },
     {
@@ -726,19 +908,27 @@
       "claim_id": "CLM-19",
       "independent_primary_sources": 1,
       "rationale": "Stage 1: All cited DOIs resolve HTTP 200 on CrossRef and OpenAlex (non-retracted) — James et al. 2015 (10.1177/0956797615583071; PMID 26133572; PMC4526368), Kessler et al. 2018 (10.1037/ccp0000340; PMID 30507232), and Singh et al. 2022 (10.1016/j.conctc.2022.100884; PMID 35036626; PMC8752164; epub 2022-01-12, Apr 2022, not 2021). However, Singh 2022 is a STUDY PROTOCOL with zero empirical outcome data (separate exploratory pilot Singh 2021 is 10.2196/27473, not cited), and PubMed yields 0 hits for Agren on visuospatial/Tetris/trauma-film/flashback tasks (Agren 2015-2017 studied human fear-extinction reconsolidation). Stage 2: James 2015 Experiment 2 (n=72 healthy UK adults, 64% students, analogue trauma film) directly supports requiring both reactivation and Tetris (reactivation+Tetris vs Tetris-only d=0.84, p=.02; vs reactivation-only d=1.11, p=.003; vs no-task d=1.00, p=.007; Tetris-only vs no-task p=.32), whereas Kessler 2018 (N=20 complex-PTSD inpatients) is an open-label AB series comparing targeted vs never-targeted intrusions without a Tetris-only control. Crucially, the '-6.98 episodes/week across 5 RCTs (n=359)' estimate in summary.md is NOT from Singh 2022; it comes verbatim from Allahim et al. (2026, Front Psychiatry, 10.3389/fpsyt.2026.1925949, PMID 42947909, PMC13710394; admin author correction 10.3389/fpsyt.2026.2054891), pooling Iyadurai 2018, Horsch 2017, Kanstrup 2021, Iyadurai 2023, and Kanstrup 2024 (MD=-6.98, 95% CI -9.84 to -4.13, I2=21.9%). CO-CITATION FAILURE: ALL 5/5 pooled RCTs in Allahim 2026 are senior-authored by Emily A. Holmes (1 single-lab research group, not >=2 independent groups), 0/5 enroll veterans or chronic combat PTSD (acute ED/C-section/COVID-19 healthcare staff), and 1/5 (Horsch 2017) lacked an explicit MR cue (MD=-4.45, 95% CI -10.06 to 1.16 vs 4 cued RCTs MD=-7.65, 95% CI -11.01 to -4.29; Allahim warns k=1 precludes formal subgroup testing). Verdict: unsupported_leap due to protocol misattribution, Agren domain mismatch, acute-to-veteran extrapolation, and single-lab co-citation concentration.",
-      "verdict": "unsupported_leap",
-      "settling_passage": "A first remotely-delivered guided brief intervention to reduce intrusive memories of psychological trauma for healthcare staff working during the ongoing COVID-19 pandemic: Study protocol for a randomised controlled trial || This study aimed to test a novel and simple intervention, inspired by the concepts of concurrent task interference and memory reconsolidation, to reduce the occurrence of intrusive memories among inpatients with complex PTSD.",
-      "source_locus": "Singh et al. (2022) Contemp Clin Trials Commun DOI 10.1016/j.conctc.2022.100884 (PMID 35036626, PMC8752164 :: Title — study protocol with zero trial outcomes) & Kessler et al. (2018) DOI 10.1037/ccp0000340 (PMID 30507232 :: Abstract, open-label inpatient study)",
-      "absence_search_proof": {
-        "source_id": "PMC8752164 (Singh et al., 2022 protocol)",
-        "corpus_scope": "pmc_oa_fulltext",
-        "text_char_length": 79206,
-        "term_hit_counts": {
+      "verdict": "not_found",
+      "settling_passage": null,
+      "source_locus": "Singh et al. (2022) Contemp Clin Trials Commun DOI 10.1016/j.conctc.2022.100884 (PMID 35036626, PMC8752164 — study protocol with zero trial outcomes) & Kessler et al. (2018) DOI 10.1037/ccp0000340 (PMID 30507232) :: Negative search for claimed -6.98 across 5 RCTs (n=359)",
+      "search_record": {
+        "source_id": "PMC8752164 (Singh et al., 2022, Contemp Clin Trials Commun — study protocol)",
+        "fulltext_version": "PMC Open Access BioC JSON (VoR Apr 2022, PMID 35036626 / PMC8752164; companion PMID 30507232 abstract audited) — 79,206 chars, retrieved 2026-12-29",
+        "sections_checked": [
+          "Title",
+          "Abstract",
+          "Introduction",
+          "Methods / Study Protocol",
+          "Discussion"
+        ],
+        "terms_checked": {
           "6.98": 0,
           "5 RCTs": 0,
           "n=359": 0,
           "veteran": 0
-        }
+        },
+        "closest_passage": "A first remotely-delivered guided brief intervention to reduce intrusive memories of psychological trauma for healthcare staff working during the ongoing COVID-19 pandemic: Study protocol for a randomised controlled trial || This study aimed to test a novel and simple intervention, inspired by the concepts of concurrent task interference and memory reconsolidation, to reduce the occurrence of intrusive memories among inpatients with complex PTSD.",
+        "closest_passage_locus": "PMC8752164 (Singh et al., 2022) :: Title (study protocol with zero empirical results) & PMID 30507232 (Kessler et al., 2018) :: Abstract (open-label inpatient case series, not a 5-RCT meta-analysis)"
       }
     },
     {
@@ -749,7 +939,7 @@
       "verdict": "verified",
       "settling_passage": "Participants (N = 61) were recruited among Danish treatment-seeking veterans at the Department of Military Psychology in the Danish Defence. || Anhedonia as conceptualized in depression correlated with behavioural learning (r = -0.28, p = .032). Neither anhedonia nor behavioural learning correlated with FRN. However, the anhedonia symptom cluster of PTSD did correlate with FRN (r = 0.29, p = .023). Extending upon this in an exploratory analysis, the specific PTSD-symptom emotional numbing was found to correlate moderately with FRN (r = 0.38, p = .003).",
       "source_locus": "Eskelund, Karstoft, & Andersen (2018), Eur J Psychotraumatol 9(1):1446616 | DOI 10.1080/20008198.2018.1446616 | PMID 29707167 | PMC5912443 :: Abstract (Methods & Result)",
-      "absence_search_proof": null
+      "search_record": null
     },
     {
       "hypothesis_id": "11acb928",
@@ -759,7 +949,7 @@
       "verdict": "verified",
       "settling_passage": "The majority of patients with PTSD, about 50–70%, suffer from recurrent distressing nightmares (see Table 1 for an overview of the most frequently occurring sleep disorders in PTSD, their characteristics, ways of assessment and treatment). || Moreover, sleep disturbances often persist after trauma-focused therapy. For example, Walters et al. recently showed that prolonged exposure therapy improved daytime PTSD symptoms, but did not ameliorate insomnia and nightmares in veterans with PTSD.",
       "source_locus": "Lancel et al. (2021), Front Psychiatry 12:767760 | DOI 10.3389/fpsyt.2021.767760 | PMID 34899428 | PMC8654347 :: PTSD and Sleep Disturbances",
-      "absence_search_proof": null
+      "search_record": null
     },
     {
       "hypothesis_id": "11acb928",
@@ -769,26 +959,36 @@
       "verdict": "verified",
       "settling_passage": "In Study 1, 138 personnel also completed a memory span task and a 2-back task using colored words in which Stroop interference was introduced via the semantic content of the words. In Study 2, a separate group of 211 personnel completed measures of perceived imagery vividness and spontaneous use of visual imagery. || However, ANCOVA and structural equation modelling revealed that PTSD-intrusions were associated with poorer working memory whereas PTSD-arousal was associated with spontaneous use of visual imagery.",
       "source_locus": "Russell & Mussap (2023), Current Psychology | DOI 10.1007/s12144-023-04338-1 | PMID 36845204 | PMC9942044 :: Abstract",
-      "absence_search_proof": null
+      "search_record": null
     },
     {
       "hypothesis_id": "11acb928",
       "claim_id": "CLM-23",
       "independent_primary_sources": 0,
       "rationale": "Stage 1: DOI 10.1073/pnas.2413808122 resolves HTTP 200 on CrossRef and OpenAlex (PMID 39899711, PMC11831115, non-retracted), Sabat M, de Dampierre C, Tallon-Baudry C, PNAS 122(6):e2413808122. Year error: published 2025 (epub 2025-02-03, issue 2025-02-11), NOT 2024 (2024 was the bioRxiv preprint year). Stage 2: Partial factual mismatch / unsupported insertion. Table 1 (ALE meta-analysis excluding ROI studies) genuinely shows 'arousal in sleep' is right-lateralized in dorsal anterior insula Id7 (+ right AI, (+) unstable preSMA, - left AI), thus lacking bilateral AI overlap, whereas 'arousal in stress disorders' is left-lateralized (- right AI, + preSMA, + left AI). HOWEVER: (1) 'reward' appears 0 times and 'effort' appears 0 times in the entire 71,431-character PNAS full text — Sabat et al. studied 7 semantic varieties of arousal, NOT reward/effort circuitry (0 primary sources support the reward/effort overlap claim); (2) 'sleep disorders' had insufficient whole-brain data (n=6), and when ROI studies were included (n=16), sleep disorders activated the LEFT anterior insula (same hemisphere as stress disorders); and (3) healthy sleep-transition arousal is conflated with clinical PTSD sleep disturbance. Verdict: unsupported_leap.",
-      "verdict": "unsupported_leap",
+      "verdict": "contradicted",
       "settling_passage": "As detailed in Table 1, cognitive, emotional, and physiological arousal converge on all three nodes of the cortical arousal network, but left and right anterior insula differ when it comes to other types of arousal: Sexual arousal and arousal in sleep appear in the right anterior insula, and arousal in stress disorders in the left anterior insula.",
-      "source_locus": "Sabat, de Dampierre, & Tallon-Baudry (2025), PNAS 122(6):e2413808122 | DOI 10.1073/pnas.2413808122 | PMID 39899711 | PMC11831115 :: Results (Table 1 Cortical Arousal Network)",
-      "absence_search_proof": {
-        "source_id": "PMC11831115 (Sabat et al., 2025 PNAS)",
-        "corpus_scope": "pmc_oa_fulltext",
-        "text_char_length": 57968,
-        "term_hit_counts": {
+      "source_locus": "Sabat, de Dampierre, & Tallon-Baudry (2025), PNAS 122(6):e2413808122 | DOI 10.1073/pnas.2413808122 | PMID 39899711 | PMC11831115 :: Results (Table 1 — directly contradicts 'lacks anterior insula' for sleep arousal, which appears in right anterior insula; also never tests reward/effort circuitry)",
+      "search_record": {
+        "source_id": "PMC11831115 (Sabat, de Dampierre, & Tallon-Baudry, 2025, PNAS 122(6):e2413808122)",
+        "fulltext_version": "PMC Open Access BioC JSON (VoR 2025-02-11, PMID 39899711 / PMC11831115) — 57,968 chars, retrieved 2026-12-29",
+        "sections_checked": [
+          "Title",
+          "Significance",
+          "Abstract",
+          "Results",
+          "Table 1",
+          "Discussion",
+          "Materials and Methods"
+        ],
+        "terms_checked": {
           "effort": 0,
           "reward circuitry": 0,
           "effort circuitry": 0,
           "anhedonia": 0
-        }
+        },
+        "closest_passage": "Sexual arousal and arousal in sleep appear in the right anterior insula, and arousal in stress disorders in the left anterior insula.",
+        "closest_passage_locus": "PMC11831115 (Sabat et al., 2025) :: Results (Table 1 discussion — arousal meta-analysis only; zero reward/effort circuitry analysis)"
       }
     },
     {
@@ -799,25 +999,33 @@
       "verdict": "verified",
       "settling_passage": "Analyses were based on all 916 randomized participants (730 [79.7%] men and 186 [20.3%] women; mean [range] age 45.2 [21–80] years), || Treatment dropout was higher in PE (254 participants [55.8%]) than in CPT (215 participants [46.6%]; P < .01).",
       "source_locus": "Schnurr et al. (2022), JAMA Netw Open 5(1):e2136921 | DOI 10.1001/jamanetworkopen.2021.36921 | PMID 35044471 | PMC8771295 :: Abstract (Results)",
-      "absence_search_proof": null
+      "search_record": null
     },
     {
       "hypothesis_id": "4cdc80d6",
       "claim_id": "CLM-25",
       "independent_primary_sources": 1,
       "rationale": "Secondary-source distortion / attribution failure. Antos et al. (2024), Diseases 12(9):216 (DOI 10.3390/diseases12090216, PMID 39329885, PMC11431799; CrossRef HTTP 200) resolves and summarizes Davis et al. (2020), BUT full-text XML inspection shows Antos (2024) misstates session frequency as \"twice a week for 16 weeks\" (not weekly) and omits \"90-minute\" (the sole \"90-minute\" match in PMC11431799 refers to VR-GET [Ref 65]). Thus Ref 976 does not substantiate the \"weekly 90-minute\" claim. Checking the primary trial directly—Davis et al. (2020), Psychol Trauma 12(8):904-912 (DOI 10.1037/tra0000564, PMID 32309986; CrossRef HTTP 200; paywalled abstract only) plus ClinicalTrials.gov NCT02234622—confirms the underlying facts: N=209 (91.4% veterans), 16-week 90-minute weekly HYP vs WLP, significant post-treatment gains (CAPS-5 MD=-5.4, d=0.46, p<.001; PCL-5 MD=-6.0, p=.001) lost at 7-month follow-up (CAPS-5 MD=-0.9, p=.603; PCL-5 MD=-1.0, p=.682). Must replace secondary review Ref 976 with primary Davis et al. (2020) / NCT02234622; also note single primary trial (n=1).",
-      "verdict": "unsupported_leap",
+      "verdict": "contradicted",
       "settling_passage": "Davis et al. conducted a study involving 209 participants, mostly veterans, who had been diagnosed with PTSD. They were randomly assigned to either a yoga program (HYP) or a walking and teaching program (WLP), attending sessions twice a week for 16 weeks. || significantly more than the WLP at treatment end (mean difference = -5.4, effect size = 0.46, p < .001), but not at 7-month follow up (mean difference = -0.9, p = .603).",
-      "source_locus": "Cited secondary review Antos et al. (2024) Diseases 12(9):216 DOI 10.3390/diseases12090216 (PMID 39329885, PMC11431799 :: Body — misstates 'twice a week' and omits '90-minute') vs. uncited primary RCT Davis et al. (2020) DOI 10.1037/tra0000564 (PMID 32309986 :: Abstract)",
-      "absence_search_proof": {
-        "source_id": "PMC11431799 (Antos et al., 2024 secondary review)",
-        "corpus_scope": "pmc_oa_fulltext",
-        "text_char_length": 162679,
-        "term_hit_counts": {
+      "source_locus": "Cited secondary review Antos et al. (2024) Diseases 12(9):216 DOI 10.3390/diseases12090216 (PMID 39329885, PMC11431799 :: Body — directly states 'twice a week for 16 weeks', contradicting claimed 'weekly 90-minute') vs. uncited primary RCT Davis et al. (2020) DOI 10.1037/tra0000564 (PMID 32309986 :: Abstract)",
+      "search_record": {
+        "source_id": "PMC11431799 (Antos et al., 2024, Diseases 12(9):216 — cited secondary review)",
+        "fulltext_version": "PMC Open Access BioC JSON (VoR Sep 2024, PMID 39329885 / PMC11431799) — 162,679 chars, retrieved 2026-12-29",
+        "sections_checked": [
+          "Title",
+          "Abstract",
+          "Body (Yoga / Complementary Therapies)",
+          "Tables",
+          "References"
+        ],
+        "terms_checked": {
           "90-min yoga": 0,
           "weekly 90-minute": 1,
           "twice a week for 16 weeks": 1
-        }
+        },
+        "closest_passage": "They were randomly assigned to either a yoga program (HYP) or a walking and teaching program (WLP), attending sessions twice a week for 16 weeks.",
+        "closest_passage_locus": "PMC11431799 (Antos et al., 2024) :: Body (secondary distortion of Davis et al., 2020 schedule; sole 'weekly 90-minute' hit refers to VR-GET, not yoga)"
       }
     },
     {
@@ -828,7 +1036,7 @@
       "verdict": "verified",
       "settling_passage": "Among 272 veterans screening positive for ≥1 MH problem(s), 45% who received veteran peer telephone motivational coaching versus 46% of control participants initiated MH treatment (primary outcome) (hazard ratio: 1.09, 95% CI: 0.76‐1.57), representing no between‐group differences.",
       "source_locus": "Seal et al. (2021), J Rural Health 37(4):788-800 | DOI 10.1111/jrh.12582 | PMID 33978989 | PMC8519064 :: Abstract (Findings)",
-      "absence_search_proof": null
+      "search_record": null
     },
     {
       "hypothesis_id": "4cdc80d6",
@@ -838,7 +1046,7 @@
       "verdict": "verified",
       "settling_passage": "As several authors have noted, the “crossed” design raises additional problems: contamination between treatments, and differential therapist allegiance to the treatments. || Only one (3%) of 39 studies measured therapist treatment allegiance.",
       "source_locus": "Falkenstrom et al. (2013), J Clin Psychiatry 74(5):482-491 | DOI 10.4088/JCP.12r07848 | PMID 23146326 | PMC3683365 :: Introduction & Results",
-      "absence_search_proof": null
+      "search_record": null
     },
     {
       "hypothesis_id": "4cdc80d6",
@@ -848,7 +1056,7 @@
       "verdict": "verified",
       "settling_passage": "However, with few clusters (3–6), small cluster sizes (5–10), and small ICC (≤0.05) this model underestimates Type I error rates and there is no optimal model. || provided good control of Type I error rates (model 3: mean Type I error 0.045 (SD 0.016) and model 4: mean Type I error 0.044 (SD 0.014))",
       "source_locus": "Candlish et al. (2018), BMC Med Res Methodol 18(1):105 | DOI 10.1186/s12874-018-0559-x | PMID 30314463 | PMC6186141 :: Abstract & Results (Type I Error)",
-      "absence_search_proof": null
+      "search_record": null
     },
     {
       "hypothesis_id": "4cdc80d6",
@@ -858,7 +1066,7 @@
       "verdict": "verified",
       "settling_passage": "Intent-to-treat linear mixed-effects models showed no significant differences between the PA and nPA conditions on change in PTSD severity. || At post-treatment, 80.0% in the PA, and 82.7% in the nPA condition no longer met the diagnostic criteria for PTSD. || PTSD symptom severity decreased over time (p < .0001); however, there were no significant differences between the experimental conditions.",
       "source_locus": "Voorendonk et al. (2023) Front Psychol DOI 10.3389/fpsyg.2023.1215250 (PMID 37546473, PMC10400339 :: Abstract Results) & Young-McCaughan et al. (2022) Cogn Behav Ther DOI 10.1080/16506073.2021.2001689 (PMID 35001842 :: Abstract)",
-      "absence_search_proof": null
+      "search_record": null
     },
     {
       "hypothesis_id": "4cdc80d6",
@@ -868,7 +1076,7 @@
       "verdict": "verified",
       "settling_passage": "\"curr_mechanic\": { \"beta\": -0.49339, \"se\": 0.21846, \"t\": -2.2585, \"p\": 0.023932, \"ci_low\": -0.92157, \"ci_high\": -0.06521 } || \"vet_x_mech\": { \"beta\": 0.29825, \"se\": 0.52455, \"t\": 0.5686, \"p\": 0.569646, \"ci_low\": -0.72986, \"ci_high\": 1.32636 } || \"curr_gross_physical_labor_z\": { \"beta\": 0.15226, \"se\": 0.04623, \"t\": 3.2938, \"p\": 0.000991, \"ci_low\": 0.06166, \"ci_high\": 0.24287 }",
       "source_locus": "data/processed/results_summary.json :: nhanes_summary.model4_all_employed_adults_vet_x_mech.phq9_total_weighted (n = 12,732)",
-      "absence_search_proof": null
+      "search_record": null
     }
   ]
 }

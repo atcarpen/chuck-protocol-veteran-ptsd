@@ -71,24 +71,42 @@ def _validate_structure(run_dir: Path, schema: dict[str, Any]) -> tuple[list[str
             audit_data = json.loads(audit_file.read_text(encoding="utf-8"))
             counts: dict[str, int] = {}
             settling_present = 0
+            search_records_present = 0
             valid_tiers = set(schema.get("definitions", {}).get("verdict_tier", {}).get("enum", []))
+            passage_required = {"verified", "contradicted", "unsupported_leap"}
+            search_only = {"not_found", "unverified_identifier", "fabricated_citation"}
             verdicts_list = audit_data.get("verdicts") or []
             for item in verdicts_list:
                 cid = item.get("claim_id", "UNKNOWN")
                 v = str(item.get("verdict", ""))
                 if valid_tiers and v not in valid_tiers:
                     errors.append(f"Invalid audit verdict '{v}' for claim {cid}")
-                sp = str(item.get("settling_passage") or "").strip()
+                sp_raw = item.get("settling_passage")
                 sl = str(item.get("source_locus") or "").strip()
-                if not sp:
-                    errors.append(f"Audit verdict for {cid} missing non-empty 'settling_passage'")
+                sr = item.get("search_record")
                 if not sl:
                     errors.append(f"Audit verdict for {cid} missing non-empty 'source_locus'")
-                if sp and sl:
-                    settling_present += 1
+                if v in passage_required:
+                    if not isinstance(sp_raw, str) or not sp_raw.strip():
+                        errors.append(f"Audit verdict {cid} ({v}) requires non-empty 'settling_passage'")
+                    else:
+                        settling_present += 1
+                elif v in search_only:
+                    if sp_raw is not None:
+                        errors.append(f"Audit verdict {cid} ({v}) must set 'settling_passage' to null")
+                    if not isinstance(sr, dict):
+                        errors.append(f"Audit verdict {cid} ({v}) requires a 'search_record' object")
+                if isinstance(sr, dict):
+                    req_sr = ("source_id", "fulltext_version", "sections_checked", "terms_checked", "closest_passage", "closest_passage_locus")
+                    missing_sr = [k for k in req_sr if not sr.get(k)]
+                    if missing_sr or not isinstance(sr.get("sections_checked"), list) or not isinstance(sr.get("terms_checked"), dict):
+                        errors.append(f"Audit verdict {cid} has incomplete 'search_record' (missing: {missing_sr})")
+                    else:
+                        search_records_present += 1
                 counts[v] = counts.get(v, 0) + 1
             summary["audit_verdicts"] = counts
             summary["settling_passages_present"] = settling_present
+            summary["search_records_present"] = search_records_present
             summary["total_verdicts"] = len(verdicts_list)
         except Exception as exc:
             errors.append(f"Invalid audit_report.json: {exc}")
